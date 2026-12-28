@@ -12,6 +12,10 @@ B=$(cd "$(dirname "$0")" && pwd)          # targets/starfire-6000/build
 ROOT=$(cd "$B/../../.." && pwd)       # repo root
 python3 "$ROOT/tools/gen_layout.py" link
 
+# prefer the validated native toolchain (18/18 objects byte-identical to the container)
+TC=/scratch/opendeere/tools/gcc-8-2019q3/xpack-arm-none-eabi-gcc-8.3.1-1.4/bin
+[ -d "$TC" ] && PATH="$TC:$PATH"
+
 if command -v arm-none-eabi-gcc >/dev/null 2>&1; then
   bash "$B/in_container.sh"
 else
