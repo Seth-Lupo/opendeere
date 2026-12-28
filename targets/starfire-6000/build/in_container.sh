@@ -37,4 +37,7 @@ shopt -u nullglob
 
 "$CC" $LDFLAGS -o "$OUT/out.elf" "${OBJS[@]}"
 arm-none-eabi-objcopy -O binary --gap-fill=0xff "$OUT/out.elf" "$B/out.raw.bin"
-arm-none-eabi-readelf -lW "$OUT/out.elf" | awk '/^  LOAD/ {print $4}' | sort -n | head -1 > "$B/lma.txt"
+# objcopy -O binary starts at the lowest section LMA, not at the first PT_LOAD
+# (whose paddr is page-aligned down to include the ELF headers), so take the
+# base from the __od_image_base symbol gen_layout.py emits.
+arm-none-eabi-nm "$OUT/out.elf" | awk '$3 == "__od_image_base" {print "0x" $1}' > "$B/lma.txt"
