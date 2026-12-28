@@ -1,0 +1,17 @@
+# Deere firmware binaries are NEVER committed — source-only release policy.
+# Reference images live in ~/deere-archive (Mac) and /scratch/opendeere/ref (node),
+# pinned by sha256 in targets/*/MANIFEST.md.
+*.PRC
+*.prc
+*.zip
+*.exe
+*.bin
+*.hex
+*.s19
+*.rom
+
+# build artifacts
+targets/*/build/
+out/
+*.o
+*.a

@@ -1,0 +1,16 @@
+# check.toml — matcher config for starfire-6000
+# Function ranges are added as the P1 catalog grows. Offsets are file offsets
+# into the unpacked reference image (see MANIFEST.md).
+
+[reference]
+path = "/scratch/opendeere/ref/starfire6000_4.60H.bin"
+
+[build]
+output = "build/out.bin"
+# container = "localhost/opendeere-toolchain:latest"   # set after P0
+
+[functions]
+# example:
+# [functions.CanMessageHandler_Task]
+# offset = "0x40100"
+# size = "0x840"
