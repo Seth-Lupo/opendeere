@@ -16,6 +16,7 @@ side-by-side listing of a DIFF.
 import fcntl
 import hashlib
 import json
+import os
 import re
 import subprocess
 import sys
@@ -47,15 +48,18 @@ def add_callees(log):
     return add
 
 
-def report_overlaps(log, names):
+def find_overlaps(log):
     """A section that starts before another but runs into it is too big for its slot."""
     bad = {}
     for n1, a1, b1, n2, a2, b2 in OVERLAP_RE.findall(log):
         s1, e1, s2, e2 = int(a1, 16), int(b1, 16), int(a2, 16), int(b2, 16)
         big, start, end, nxt = (n1, s1, e1, s2) if s1 < s2 else (n2, s2, e2, s1)
         bad[big] = (end - start, nxt - start)  # compiled bytes, slot bytes
-    if not bad:
-        return 0
+    return bad
+
+
+def report_overlaps(bad):
+    """Write OVERFLOW rows so the authors get exact 'over by N bytes' feedback."""
     with open(ROOT / "out" / "reports.jsonl", "a") as rep:
         for name, (compiled, slot) in sorted(bad.items()):
             rep.write(json.dumps({"function": name, "status": "OVERFLOW", "match_bytes": 0,
@@ -63,7 +67,7 @@ def report_overlaps(log, names):
                                   "over_bytes": compiled - slot,
                                   "notes": "larger than its address slot; shrink or use naked transcription"})
                      + "\n")
-            print("%s OVERFLOW compiled=%d slot=%d over=%d -- whole-image link blocked until shrunk"
+            print("%s OVERFLOW compiled=%d slot=%d over=%d (excluded from this link)"
                   % (name, compiled, slot, compiled - slot))
     return len(bad)
 
@@ -80,26 +84,42 @@ def main(argv):
                        capture_output=True, text=True)
     if r.returncode:
         sys.exit("mark_symbols failed: %s" % r.stderr[-500:])
-    for attempt in (1, 2):
+    skip = set()
+    for attempt in (1, 2, 3):
+        env = dict(os.environ)
+        if skip:
+            env["OD_SKIP_FUNCS"] = ",".join(sorted(skip))
         r = subprocess.run(["bash", str(T / "build" / "build.sh"), "batch"],
-                           capture_output=True, text=True)
+                           capture_output=True, text=True, env=env)
         if r.returncode == 0:
             break
         log = r.stdout + r.stderr
-        added = add_callees(log) if attempt == 1 else []
+        bad = find_overlaps(log)
+        if bad:
+            # one oversized function must not block the wave: report it, stub it, relink
+            report_overlaps(bad)
+            skip |= set(bad)
+            print("attempt %d: excluding %d oversized function(s) and retrying" % (attempt, len(bad)))
+            continue
+        added = add_callees(log)
         print("build failed (attempt %d)%s" % (attempt, ", added callees %s" % [a["name"] for a in added] if added else ""))
         if not added:
-            if report_overlaps(log, names):
-                return 1
             for line in log.splitlines():
                 if "error" in line.lower() or "multiple definition" in line:
                     print("  " + line[:200])
             return 1
     ref = Path(cfg["reference"]["path"]).read_bytes()
     built = (T / cfg.get("build", {}).get("output", "build/out.bin")).read_bytes()
+    broken = [l.strip() for l in (r.stdout + r.stderr).splitlines() if "BROKEN:" in l]
+    if broken:
+        print("WARNING: %d source file(s) failed to compile and were excluded (their functions show as DIFF):" % len(set(broken)))
+        for l in sorted(set(broken))[:10]:
+            print("  " + l)
     ok_all = True
     with open(ROOT / "out" / "reports.jsonl", "a") as rep:
         for name in names:
+            if name in skip:
+                continue  # already reported as OVERFLOW above
             f = cfg["functions"].get(name)
             if f is None:
                 print("%s: not in check.toml" % name)

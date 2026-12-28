@@ -3,6 +3,10 @@
 # Runs natively when arm-none-eabi-gcc is on PATH, otherwise inside the pinned
 # toolchain container (targets/starfire-6000/toolchain/Dockerfile). Invoked by
 # tools/check.py as: build.sh <FUNCTION>
+#
+# OD_JOBS (parallel compiles, default 32) and OD_SKIP_FUNCS (comma-separated
+# functions to exclude from the link, see in_container.sh) are passed into the
+# container.
 set -euo pipefail
 B=$(cd "$(dirname "$0")" && pwd)          # targets/starfire-6000/build
 ROOT=$(cd "$B/../../.." && pwd)       # repo root
@@ -12,6 +16,7 @@ if command -v arm-none-eabi-gcc >/dev/null 2>&1; then
   bash "$B/in_container.sh"
 else
   podman run --rm --cgroup-manager=cgroupfs \
+    -e OD_JOBS -e OD_SKIP_FUNCS \
     -v "$ROOT:$ROOT" -w "$ROOT" \
     localhost/opendeere-toolchain:latest bash "$B/in_container.sh"
 fi
