@@ -137,7 +137,7 @@ def generate(off, size):
             m = re.search(r":(\d+): Error", e.stderr)
             if not m:
                 break
-            ln = int(m.group(1)) - 5  # account for the 5-line header
+            ln = int(m.group(1)) - 6  # account for the 5-line header
             addr_of_line = {}
             k = 0
             for a in sorted(lines):
