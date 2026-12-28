@@ -53,7 +53,9 @@ def cmd_link():
     # a mark without a definition in src must keep its weak callee stub, or the
     # orphan .text.od_callee_* section defines the symbol at the image tail
     src = "".join(p.read_text() for p in (T / "src").rglob("*.c"))
-    defined = set(n for n in placed if re.search(r"\b%s\b\s*\(" % re.escape(n), src))
+    # one pass over src (was one regex scan per placed symbol: ~5 min at 8k marks)
+    called = set(re.findall(r"\b(\w+)\s*\(", src))
+    defined = set(n for n in placed if n in called)
     # zero-size callee stubs written by gen_accessors.py --thumb1 (build/t1_callees.json):
     # give unreconstructed callees their address + instruction state so `bl`
     # relocs resolve without interworking veneers
