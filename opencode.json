@@ -5,9 +5,19 @@
   "share": "disabled",
   "permission": {
     "edit": { "*": "allow", "~/.config/containers/*": "allow", "/scratch/opendeere/*": "allow" },
+    "read": "allow",
+    "glob": "allow",
+    "grep": "allow",
+    "list": "allow",
+    "task": "allow",
+    "lsp": "allow",
     "external_directory": { "*": "allow" },
     "bash": { "*": "allow" },
-    "webfetch": "allow"
+    "todowrite": "allow",
+    "question": "allow",
+    "webfetch": "allow",
+    "websearch": "allow",
+    "doom_loop": "allow"
   },
   "experimental": {
     "autocompact": true
