@@ -44,6 +44,17 @@ Ghidra headless analysis, podman builds, and check.py all run node-side.
 - Agents never merge to main; CI + human review gate everything.
 - Legal: release source only; never commit Deere binaries; no Deere trademarks in naming.
 
+## Progress tracking — MANDATORY, read docs/PROTOCOL.md first
+Your work is invisible unless you log it. Before doing anything:
+- `python3 tools/status.py` — see the live dashboard (claims, journal, match-%)
+- `python3 tools/status.py --claimable` — pick an unclaimed function, then **claim it**
+  in `out/claims.json` (with a heartbeat you refresh ~every 10 min; stale >30 min = stealable)
+- Append **every** significant action to `out/journal.jsonl` (decompile/reconstruct/
+  compile/check/claim/release/note/phase) — it is the shared memory of the entire swarm
+- Every check.py run appends to `out/scoreboard.jsonl` — this is the public metric
+Other agents (and humans) reconstruct all state from these files at any time.
+If it's not in the journal, it didn't happen.
+
 ## Priorities right now (P0)
 1. Unpack the 4.60H update container (`ref/`), identify inner image layout.
 2. Fingerprint architecture + compiler (`binwalk`, `strings`, `.comment`).
