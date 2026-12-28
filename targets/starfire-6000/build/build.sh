@@ -10,6 +10,9 @@
 set -euo pipefail
 B=$(cd "$(dirname "$0")" && pwd)          # targets/starfire-6000/build
 ROOT=$(cd "$B/../../.." && pwd)       # repo root
+# serialize all builds inside this tree (iso trees are shared by paired subagents;
+# check.py -> build.sh bypasses iso_wave.sh's lock otherwise)
+exec 8>"$B/.tree.lock"; flock 8
 python3 "$ROOT/tools/gen_layout.py" link
 
 # prefer the validated native toolchain (18/18 objects byte-identical to the container)
