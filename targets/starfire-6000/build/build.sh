@@ -5,8 +5,7 @@
 # tools/check.py as: build.sh <FUNCTION>
 set -euo pipefail
 B=$(cd "$(dirname "$0")" && pwd)          # targets/starfire-6000/build
-ROOT=$(cd "$B/../.." && pwd)
-
+ROOT=$(cd "$B/../../.." && pwd)       # repo root
 python3 "$ROOT/tools/gen_layout.py" link
 
 if command -v arm-none-eabi-gcc >/dev/null 2>&1; then
@@ -19,7 +18,7 @@ fi
 
 # objcopy output starts at the lowest load address; pad it down to the reference
 # image layout (file offset == flash address) so check.py can slice directly.
-python3 - "$B/out/out.raw.bin" "$B/lma.txt" "$B/out.bin" <<'EOF'
+python3 - "$B/out.raw.bin" "$B/lma.txt" "$B/out.bin" <<'EOF'
 import sys
 raw, lma, out = sys.argv[1:4]
 base = int(open(lma).read().strip(), 16)
