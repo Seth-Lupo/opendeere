@@ -56,7 +56,10 @@ Ghidra headless analysis, podman builds, and check.py all run node-side.
 ## PARALLEL EXECUTION — you are the orchestrator (mandatory)
 Measured on this node: your context compacts every ~2-3 min (65K window, ~36K/turn), so deep
 per-function work done in YOUR context is lost constantly. The GLM server has 48 slots and a
-~367K-token KV pool: run **up to 6 subagents concurrently** via the `task` tool and keep going.
+~367K-token KV pool: run **10 subagents concurrently** via the `task` tool (12 only if their
+contexts stay <30K) and keep going. Builds are ~28s each and serialized by `out/build.lock`, so
+the lock — not GLM — is the bottleneck: run **ONE `wave_check.py` per wave** with all the wave's
+function names, never one per subagent.
 - **You** (orchestrator): claim, dispatch, verify with check.py, commit, journal. Nothing deeper.
 - **Fan out in ONE message**: spawn all 6 subagents together, each with a self-contained brief —
   exact function names, exact file paths (decomp/disasm), the loop to run (decompile → natural C
@@ -69,9 +72,15 @@ per-function work done in YOUR context is lost constantly. The GLM server has 48
   function or the same source file.
 - **Keep your own context lean**: cap every tool output (`| tail -n 20`, `| grep -c`, `>/dev/null`).
   Never cat a full build log, scoreboard or decompilation — read those inside subagents.
-- **Wave loop**: dispatch 6 → wait for all → `batch_check` → commit → journal one summary line →
-  dispatch the next wave from `status.py --claimable`. Pipelines (gen_accessors → gen_layout →
-  build → batch_check) are YOUR batch steps; individual functions are the subagents' work.
+- **Wave loop (one wave = one iteration round)**: dispatch 10 subagents → each decompiles,
+  analyses, writes its source and keeps its notes in `out/waves/notes/<fn>.md` ( survives
+  compaction) → returns `ready` + compact table → you run ONE `wave_check.py` with every name →
+  write per-function `asm_diff.py` output to `out/waves/diff/<fn>.txt` → next wave's subagents
+  start from those diffs. Subagents never call `wave_check.py` themselves. Journal one line per
+  wave: `wave N: k subagents, fns ...`. Pipelines (gen_accessors → gen_layout → build →
+  batch_check) are YOUR batch steps.
+- **Subagents compact every ~4 turns** if they read whole decompilations — the brief must cap
+  reads (decomp excerpt ≤150 lines, `asm_diff.py NAME max_lines`) and forbid catting whole files.
 
 ## Hard rules
 - Byte-identical is the only success. No refactors, no "improvements".

@@ -8,11 +8,16 @@
 # src/thumb1/*.c             -> Thumb-1-only target (-march=armv5te): use when the
 #                              reference uses no 32-bit Thumb-2 instructions
 #                              (GCC otherwise fuses shifts into add.w etc.)
+#
+# Compiles run in parallel (OD_JOBS workers, default 32). The object order on
+# the link command line is identical to the serial version, so out.bin bytes
+# are unchanged. Set OD_JOBS=1 for the old serial behaviour.
 set -euo pipefail
 B=$(cd "$(dirname "$0")" && pwd)
 T=$(dirname "$B")
 SRC="$T/src"
 OUT="$B/out"
+JOBS=${OD_JOBS:-32}
 mkdir -p "$OUT/arm" "$OUT/thumb" "$OUT/thumb1"
 
 CC=${OD_CC:-arm-none-eabi-gcc}
@@ -25,38 +30,45 @@ CXXFLAGS=${OD_CXXFLAGS:--mcpu=cortex-a9 -marm -mfpu=vfpv3 -mfloat-abi=softfp -Os
 THUMB1FLAGS=${OD_T1FLAGS:--mthumb -march=armv5te -mfloat-abi=softfp -Os -ffreestanding -ffunction-sections -fdata-sections -fno-common -fno-ipa-icf -fno-schedule-insns2 -Wall}
 LDFLAGS=${OD_LDFLAGS:--nostdlib -nostartfiles -Wl,--no-warn-mismatch -Wl,--build-id=none -Wl,-T,"$B/link.ld"}
 
-compile() {  # compile <compiler> <flags> <src> <objdir>
-  local cc=$1 flags=$2 f=$3 objdir=$4
-  local o="$objdir/$(basename "$f")"
-  o="${o%.*}.o"
-  "$cc" $flags -c "$f" -o "$o"
-  OBJS+=("$o")
-}
-
-OBJS=()
+# Build the compile job list: one job per line, tab-separated
+# <compiler> <flags> <src> <objdir>, in the exact order of the serial version.
+CMDS="$OUT/compile.cmds"
+: > "$CMDS"
+add() { printf '%s\t%s\t%s\t%s\n' "$1" "$2" "$3" "$4" >> "$CMDS"; }
 shopt -s nullglob
 for f in "$SRC"/arm/*.c; do
   # the vldr/vstr double accessors are returned in d0 only with the hard ABI
-  if [ "$(basename "$f")" = accessors_a2v.c ]; then
-    compile "$CC" "${CFLAGS/-mfloat-abi=softfp/-mfloat-abi=hard}" "$f" "$OUT/arm"
-  elif [ "$(basename "$f")" = accessors_a2m.c ]; then
-    compile "$CC" "${CFLAGS/-mfpu=vfpv3/-mfpu=neon}" "$f" "$OUT/arm"
-  else
-    compile "$CC" "$CFLAGS" "$f" "$OUT/arm"
-  fi
+  case "$(basename "$f")" in
+    accessors_a2v.c) add "$CC" "${CFLAGS/-mfloat-abi=softfp/-mfloat-abi=hard}" "$f" "$OUT/arm" ;;
+    accessors_a2m.c) add "$CC" "${CFLAGS/-mfpu=vfpv3/-mfpu=neon}" "$f" "$OUT/arm" ;;
+    *)               add "$CC" "$CFLAGS" "$f" "$OUT/arm" ;;
+  esac
 done
-for f in "$SRC"/arm/*.cpp; do compile "$CXX" "$CXXFLAGS" "$f" "$OUT/arm"; done
-for f in "$SRC"/thumb/*.c;   do compile "$CC"  "$CFLAGS -mthumb"   "$f" "$OUT/thumb"; done
-for f in "$SRC"/thumb/*.cpp; do compile "$CXX" "$CXXFLAGS -mthumb" "$f" "$OUT/thumb"; done
-for f in "$SRC"/thumb1/*.c;  do
+for f in "$SRC"/arm/*.cpp; do add "$CXX" "$CXXFLAGS" "$f" "$OUT/arm"; done
+for f in "$SRC"/thumb/*.c;   do add "$CC" "$CFLAGS -mthumb"   "$f" "$OUT/thumb"; done
+for f in "$SRC"/thumb/*.cpp; do add "$CXX" "$CXXFLAGS -mthumb" "$f" "$OUT/thumb"; done
+for f in "$SRC"/thumb1/*.c; do
   # the t_idx_scale leaves need the scheduler (load before shift, as armcc orders them)
-  if [ "$(basename "$f")" = accessors_t1_idx.c ]; then
-    compile "$CC" "${THUMB1FLAGS/-fno-schedule-insns2/}" "$f" "$OUT/thumb1"
-  else
-    compile "$CC" "$THUMB1FLAGS" "$f" "$OUT/thumb1"
-  fi
+  case "$(basename "$f")" in
+    accessors_t1_idx.c) add "$CC" "${THUMB1FLAGS/-fno-schedule-insns2/}" "$f" "$OUT/thumb1" ;;
+    *)                  add "$CC" "$THUMB1FLAGS" "$f" "$OUT/thumb1" ;;
+  esac
 done
 shopt -u nullglob
+
+# Object list for the link, same order as the job list (= serial order).
+OBJS=()
+while IFS=$'\t' read -r _cc _flags f objdir; do
+  o="$objdir/$(basename "$f")"
+  OBJS+=("${o%.*}.o")
+done < "$CMDS"
+
+# Compile: one worker per job, at most JOBS at a time. $0 holds the tab-separated line.
+xargs -P "$JOBS" -d '\n' -I{} bash -c '
+  IFS=$'"'"'\t'"'"' read -r cc flags f objdir <<< "$0"
+  o="$objdir/$(basename "$f")"; o="${o%.*}.o"
+  "$cc" $flags -c "$f" -o "$o"
+' {} < "$CMDS"
 
 "$CC" $LDFLAGS -o "$OUT/out.elf" "${OBJS[@]}"
 arm-none-eabi-objcopy -O binary --gap-fill=0xff "$OUT/out.elf" "$B/out.raw.bin"
