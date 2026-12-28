@@ -13,8 +13,9 @@ already have a `symbol` are skipped.
 The manifest (build/accessors_manifest.json) lists every generated function
 and its shape so failures can be pruned without re-classifying.
 """
-import json
 import bisect
+import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -541,8 +542,12 @@ ARM2_SHAPES = [
 _ARM_SAFE = set("""mov mvn add sub rsb and orr eor bic mul mla umull smull lsl lsr asr ror
 cmp tst cmn teq ldr ldrb ldrh ldrsb ldrsh str strb strh push pop b bl blx bx movw movt
 clz rev rev16 revsh bfi bfc ubfx sbfx sdiv udiv ldrd strd mrc mcr mrs
-vldr vstr vmov vmrs vabs vneg vcvt""".split())
+vldr vstr vmov vmrs vabs vneg vcvt vadd vsub vmul vmla vmls vnmul vnmla vnmls vfma vfms
+vdiv vsqrt vcmp vcmpe vmsr vpush vpop vldm vstm vldmia vstmia vldmdb vstmdb vmov.f64 vmov.f32
+vmov.f32 vmov.64 svc cpsie cpsid cps""".split())
 _COND = re.compile(r"(eq|ne|cs|hs|cc|lo|mi|pl|vs|vc|hi|ls|ge|lt|gt|le|al)$")
+# gas rejects conditional byte/halfword transfers under the default -march
+_ARM_NOCOND = set("ldrb strb ldrh strh ldrsb ldrsh".split())
 
 
 def arm2_match(lines):
@@ -560,9 +565,12 @@ def arm2_match(lines):
     return None, {}
 
 
+ARM2_MAX = int(os.environ.get("ARM2_MAX", "16"))
+
+
 def scan_arm2():
-    """ARM (non-thumb) catalog entries <=16B without a symbol: natural shape or
-    naked-asm fallback.  Returns (natural, naked, skipped)."""
+    """ARM (non-thumb) catalog entries <=ARM2_MAX bytes (16 by default) without a
+    symbol: natural shape or naked-asm fallback.  Returns (natural, naked, skipped)."""
     cfg = check.load_config("starfire-6000")
     ref = Path(cfg["reference"]["path"]).read_bytes()
     md = capstone.Cs(capstone.CS_ARCH_ARM, capstone.CS_MODE_ARM)
@@ -583,7 +591,7 @@ def scan_arm2():
             size = min(int(f["size"], 0), starts[i] - start)
         else:
             size = int(f["size"], 0)
-        if size % 4 or not 4 <= size <= 16:
+        if size % 4 or not 4 <= size <= ARM2_MAX:
             continue
         insns = list(md.disasm(ref[start:start + size], start))
         if sum(i.size for i in insns) != size:
@@ -600,6 +608,8 @@ def scan_arm2():
         for i in insns:
             base = _COND.sub("", i.mnemonic)
             if i.mnemonic not in _ARM_SAFE and base not in _ARM_SAFE:
+                ok = False
+            if base != i.mnemonic and base in _ARM_NOCOND:
                 ok = False
         if ok:
             naked.append((name, insns, ref[start:start + size]))
