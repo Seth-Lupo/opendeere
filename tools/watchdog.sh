@@ -28,7 +28,8 @@ NUDGE_EVERY=1800                   # TUI nudges at most every 30 min
 INJECT_EVERY=5400                  # CLI injections into the parent at most every 90 min
 GLM_LAUNCH_EVERY=1200
 export PATH=$(dirname $OC):$TC:$PATH PYTHONPATH=/tmp/opencode/py
-export OPENCODE_CONFIG=$REPO/opencode.json XDG_DATA_HOME=$R/oc-state/data XDG_CACHE_HOME=$R/oc-state/cache XDG_STATE_HOME=$R/oc-state/state
+export OPENCODE_CONFIG=$REPO/opencode.json XDG_DATA_HOME=$R/oc-state/data XDG_CACHE_HOME=$R/oc-state/cache XDG_STATE_HOME=$R/oc-state/state XDG_CONFIG_HOME=$R/oc-state/config
+mkdir -p $R/oc-state/config   # NFS home is over quota; keep opencode off ~/.config
 cd $REPO || exit 1
 mkdir -p out
 W=$REPO/out/watchdog.log
