@@ -5,19 +5,25 @@
 # src/arm/*.c, *.cpp        -> ARM state (default flags)
 # src/thumb/*.c, *.cpp      -> Thumb state (-mthumb; reference function has
 #                              thumb = true in check.toml)
+# src/thumb1/*.c             -> Thumb-1-only target (-march=armv5te): use when the
+#                              reference uses no 32-bit Thumb-2 instructions
+#                              (GCC otherwise fuses shifts into add.w etc.)
 set -euo pipefail
 B=$(cd "$(dirname "$0")" && pwd)
 T=$(dirname "$B")
 SRC="$T/src"
 OUT="$B/out"
-mkdir -p "$OUT/arm" "$OUT/thumb"
+mkdir -p "$OUT/arm" "$OUT/thumb" "$OUT/thumb1"
 
 CC=${OD_CC:-arm-none-eabi-gcc}
 CXX=${OD_CXX:-arm-none-eabi-g++}
 # Flags are a starting point; P1 compiler-idiom fingerprinting refines them.
 CFLAGS=${OD_CFLAGS:--mcpu=cortex-a9 -marm -mfpu=vfpv3 -mfloat-abi=softfp -Os -ffreestanding -ffunction-sections -fdata-sections -fno-common -Wall}
 CXXFLAGS=${OD_CXXFLAGS:--mcpu=cortex-a9 -marm -mfpu=vfpv3 -mfloat-abi=softfp -Os -ffreestanding -fno-rtti -fno-exceptions -fno-common -Wall -std=gnu++11}
-LDFLAGS=${OD_LDFLAGS:--nostdlib -nostartfiles -Wl,--build-id=none -Wl,-T,"$B/link.ld"}
+# -fno-ipa-icf: armcc does not fold identical wrappers; -fno-schedule-insns2:
+# keep loads after push {r4, lr} as armcc orders them.
+THUMB1FLAGS=${OD_T1FLAGS:--mthumb -march=armv5te -mfloat-abi=softfp -Os -ffreestanding -ffunction-sections -fdata-sections -fno-common -fno-ipa-icf -fno-schedule-insns2 -Wall}
+LDFLAGS=${OD_LDFLAGS:--nostdlib -nostartfiles -Wl,--no-warn-mismatch -Wl,--build-id=none -Wl,-T,"$B/link.ld"}
 
 compile() {  # compile <compiler> <flags> <src> <objdir>
   local cc=$1 flags=$2 f=$3 objdir=$4
@@ -29,10 +35,25 @@ compile() {  # compile <compiler> <flags> <src> <objdir>
 
 OBJS=()
 shopt -s nullglob
-for f in "$SRC"/arm/*.c;   do compile "$CC"  "$CFLAGS"   "$f" "$OUT/arm"; done
+for f in "$SRC"/arm/*.c; do
+  # the vldr/vstr double accessors are returned in d0 only with the hard ABI
+  if [ "$(basename "$f")" = accessors_a2v.c ]; then
+    compile "$CC" "${CFLAGS/-mfloat-abi=softfp/-mfloat-abi=hard}" "$f" "$OUT/arm"
+  else
+    compile "$CC" "$CFLAGS" "$f" "$OUT/arm"
+  fi
+done
 for f in "$SRC"/arm/*.cpp; do compile "$CXX" "$CXXFLAGS" "$f" "$OUT/arm"; done
 for f in "$SRC"/thumb/*.c;   do compile "$CC"  "$CFLAGS -mthumb"   "$f" "$OUT/thumb"; done
 for f in "$SRC"/thumb/*.cpp; do compile "$CXX" "$CXXFLAGS -mthumb" "$f" "$OUT/thumb"; done
+for f in "$SRC"/thumb1/*.c;  do
+  # the t_idx_scale leaves need the scheduler (load before shift, as armcc orders them)
+  if [ "$(basename "$f")" = accessors_t1_idx.c ]; then
+    compile "$CC" "${THUMB1FLAGS/-fno-schedule-insns2/}" "$f" "$OUT/thumb1"
+  else
+    compile "$CC" "$THUMB1FLAGS" "$f" "$OUT/thumb1"
+  fi
+done
 shopt -u nullglob
 
 "$CC" $LDFLAGS -o "$OUT/out.elf" "${OBJS[@]}"
