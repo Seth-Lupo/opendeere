@@ -567,11 +567,11 @@ def arm2_match(lines):
     return None, {}
 
 
-ARM2_MAX = int(os.environ.get("ARM2_MAX", "64"))
+ARM2_MAX = int(os.environ.get("ARM2_MAX", "256"))
 
 
 def scan_arm2():
-    """ARM (non-thumb) catalog entries <=ARM2_MAX bytes (64 by default) without a
+    """ARM (non-thumb) catalog entries <=ARM2_MAX bytes (256 by default) without a
     symbol: natural shape or naked-asm fallback.  Returns (natural, naked, skipped)."""
     cfg = check.load_config("starfire-6000")
     ref = Path(cfg["reference"]["path"]).read_bytes()
@@ -629,6 +629,22 @@ def scan_arm2():
     return nat, naked, skipped, neon
 
 
+_ROT_IMM = re.compile(r", #(\d+), #(\d+)$")
+
+
+def _rot_imm(op):
+    """capstone prints a rotated modified immediate as `#imm8, #2*rot`; gas wants
+    the rotated value (which is representable again)."""
+    m = _ROT_IMM.search(op)
+    if not m:
+        return op
+    a, r = int(m.group(1)), int(m.group(2))
+    if r >= 32 or a > 0xff:
+        return op
+    v = ((a >> r) | (a << (32 - r))) & 0xffffffff if r else a
+    return "%s, #0x%x" % (op[:m.start()], v)
+
+
 def arm2_asm(insns, callees, raw, base):
     """Reference instruction list as naked-asm text; b/bl/blx targets become
     FUN_xxxx symbols (recorded as ARM callees), pc-relative loads stay literal.
@@ -653,7 +669,7 @@ def arm2_asm(insns, callees, raw, base):
             callees.setdefault(t, {"name": t, "offset": "0x%08x" % int(m.group("a"), 16), "thumb": False})
             out.append("%s%s %s" % (m.group(1), m.group(2), t))
         else:
-            out.append("%s %s" % (i.mnemonic, i.op_str))
+            out.append("%s %s" % (i.mnemonic, _rot_imm(i.op_str)))
     return "\\n\\t".join(out)
 
 

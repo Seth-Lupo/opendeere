@@ -4,7 +4,8 @@
   "small_model": "pax-glm/glm-5.4-uncensored",
   "share": "disabled",
   "permission": {
-    "edit": { "*": "allow" },
+    "edit": { "*": "allow", "~/.config/containers/*": "allow", "/scratch/opendeere/*": "allow" },
+    "external_directory": { "*": "allow" },
     "bash": { "*": "allow" },
     "webfetch": "allow"
   },

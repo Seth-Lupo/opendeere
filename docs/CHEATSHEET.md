@@ -2,6 +2,13 @@
 
 Everything you need lives on the node. Verify with `python3 tools/status.py` first.
 
+## Your compute budget (use it, don't be shy)
+- **96 CPU cores** — parallelize freely: Ghidra `-max-cpu 64`, batch worker pools of 8–16, compiles in parallel
+- **800 GB RAM** — Ghidra wants lots (`-Xmx64g` is fine, more if needed); check `free -g` before huge jobs
+- **GLM inference**: 64+ concurrent request slots — spawn subagents accordingly; more than ~16 workers adds queueing, not throughput
+- **Node job clock**: ~44h remaining at last check (`squeue -u slupo01 -n opendeere-fast`) — prefer durable work: journal everything, commit often, assume the node may vanish and the journal is the only memory that survives
+- **Disk**: `/scratch/opendeere/` is RAM-backed tmpfs (~490 GB free) — fast but ephemeral; NFS home has a 28 GB quota (nearly full — don't write big files to `~`)
+
 ## Reference images (READ-ONLY — never write to /scratch/opendeere/ref/)
 | File | Version | SHA256 (prefix) |
 |---|---|---|

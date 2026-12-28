@@ -53,6 +53,26 @@ Ghidra headless analysis, podman builds, and check.py all run node-side.
 5. `python3 tools/check.py --function NAME` — must report 100% byte equality.
 6. Hard budget: 25 iterations, then mark NEEDS_REVIEW with diff analysis. Never fake a match.
 
+## PARALLEL EXECUTION — you are the orchestrator (mandatory)
+Measured on this node: your context compacts every ~2-3 min (65K window, ~36K/turn), so deep
+per-function work done in YOUR context is lost constantly. The GLM server has 48 slots and a
+~367K-token KV pool: run **up to 6 subagents concurrently** via the `task` tool and keep going.
+- **You** (orchestrator): claim, dispatch, verify with check.py, commit, journal. Nothing deeper.
+- **Fan out in ONE message**: spawn all 6 subagents together, each with a self-contained brief —
+  exact function names, exact file paths (decomp/disasm), the loop to run (decompile → natural C
+  → build → `check.py --function`), iteration budget 25, and the return format: **ONLY** a compact
+  table `function | status | match/total | root cause | files touched`. A subagent that pastes
+  decompilation, disassembly or build logs back to you has failed its brief.
+- **Ownership**: only you edit `out/claims.json`. Subagents append to `out/journal.jsonl` /
+  `out/scoreboard.jsonl` through `tools/journal.py` / `tools/batch_check.py` (append-only = safe)
+  and write source only under `targets/starfire-6000/src/`. Two subagents never touch the same
+  function or the same source file.
+- **Keep your own context lean**: cap every tool output (`| tail -n 20`, `| grep -c`, `>/dev/null`).
+  Never cat a full build log, scoreboard or decompilation — read those inside subagents.
+- **Wave loop**: dispatch 6 → wait for all → `batch_check` → commit → journal one summary line →
+  dispatch the next wave from `status.py --claimable`. Pipelines (gen_accessors → gen_layout →
+  build → batch_check) are YOUR batch steps; individual functions are the subagents' work.
+
 ## Hard rules
 - Byte-identical is the only success. No refactors, no "improvements".
 - Never edit: `ref/`, `check.py`, `TOOLCHAIN.md`, `MANIFEST.md`.
@@ -73,7 +93,10 @@ Your work is invisible unless you log it. Before doing anything:
 Other agents (and humans) reconstruct all state from these files at any time.
 If it's not in the journal, it didn't happen.
 
-## Priorities right now (P0)
-1. Unpack the 4.60H update container (`ref/`), identify inner image layout.
-2. Fingerprint architecture + compiler (`binwalk`, `strings`, `.comment`).
-3. Write `TOOLCHAIN.md` — it decides everything downstream.
+## Priorities right now (P2)
+P0/P1 are done: .PRC unpacked (`tools/prc_unpack.py`), image is ARM/Thumb-2 + ColdFire,
+catalog of 11,727 functions in `check.toml`, scoreboard >5,300 matched (small shapes).
+1. Small-shape pipeline (arm2, ARM2_MAX=256): orchestrator batch step, see PARALLEL EXECUTION.
+2. Real-logic functions (>256B): subagent fan-out, 6 at a time — the long grind.
+3. PARTIAL / NEEDS_REVIEW triage: subagents cluster by root cause, you fix the generator once.
+Never re-derive the environment or the catalog — `tools/status.py` + the journal are truth.
