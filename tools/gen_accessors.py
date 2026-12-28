@@ -630,6 +630,9 @@ def scan_arm2():
 
 
 _ROT_IMM = re.compile(r", #(\d+), #(\d+)$")
+# two-immediate instructions: capstone prints `#lsb, #width` (decimal when small),
+# which must not be read as a rotated modified immediate
+_TWO_IMM = set("bfi bfc ubfx sbfx".split())
 
 
 def _rot_imm(op):
@@ -669,7 +672,7 @@ def arm2_asm(insns, callees, raw, base):
             callees.setdefault(t, {"name": t, "offset": "0x%08x" % int(m.group("a"), 16), "thumb": False})
             out.append("%s%s %s" % (m.group(1), m.group(2), t))
         else:
-            out.append("%s %s" % (i.mnemonic, _rot_imm(i.op_str)))
+            out.append("%s %s" % (i.mnemonic, i.op_str if i.mnemonic in _TWO_IMM else _rot_imm(i.op_str)))
     return "\\n\\t".join(out)
 
 
