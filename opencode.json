@@ -2,8 +2,15 @@
   "$schema": "https://opencode.ai/config.json",
   "model": "pax-glm/glm-5.4-uncensored",
   "small_model": "pax-glm/glm-5.4-uncensored",
-  "default_agent": "build",
   "share": "disabled",
+  "permission": {
+    "edit": "allow",
+    "bash": { "*": "allow" },
+    "webfetch": "allow"
+  },
+  "experimental": {
+    "autocompact": true
+  },
   "provider": {
     "pax-glm": {
       "npm": "@ai-sdk/openai-compatible",
