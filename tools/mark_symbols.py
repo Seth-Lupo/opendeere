@@ -18,7 +18,7 @@ def main(argv):
     text = CHECK.read_text()
     n = 0
     for name in names:
-        pat = re.compile(r"(^\[functions\.%s\]\n(?:[^\[\n]*\n)*?thumb = (?:true|false)\n)" % re.escape(name), re.M)
+        pat = re.compile(r"(^\[functions\.%s\]\n(?:[^\[\n]*\n)*)" % re.escape(name), re.M)
         m = pat.search(text)
         if not m:
             print("no entry for %s" % name, file=sys.stderr)
