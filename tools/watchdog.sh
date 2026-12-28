@@ -113,7 +113,7 @@ while true; do
     sleep 3
     if ! curl -fsS --max-time 5 http://127.0.0.1:30000/health >/dev/null 2>&1; then
       now=$(date +%s)
-      if [ "$GLM_DOWN_CYCLES" -ge 2 ] && [ $((now - LAST_GLM_LAUNCH)) -ge $GLM_LAUNCH_EVERY ]; then
+      if [ "$GLM_DOWN_CYCLES" -ge 1 ] && [ $((now - LAST_GLM_LAUNCH)) -ge $GLM_LAUNCH_EVERY ]; then
         LAST_GLM_LAUNCH=$now
         log "GLM still down - relaunching SGLang on pax009"
         ssh -o BatchMode=yes -o ConnectTimeout=20 pax009 'pgrep -f sglang.launch_server >/dev/null && echo "sglang already running on pax009" || { export ROOT=${ROOT:-/scratch/slupo01/glm}; nohup bash /scratch/slupo01/glm/bin/start_server.sh > /scratch/slupo01/glm/server.watchdog.log 2>&1 & echo "launched: $(date -Is)"; }' >> $W 2>&1
