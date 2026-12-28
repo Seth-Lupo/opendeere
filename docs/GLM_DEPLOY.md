@@ -100,7 +100,24 @@ The watchdog re-opens the tunnel and (after 10 min down) relaunches SGLang on pa
 ./od glm       # shell on pax009      (ssh -F .ssh_config od-glm)
 ```
 
-## 4. Handoff when the GPU job expires
+## 4. Handoff when a job expires
+
+### Swarm node job (pax186) — tmux sessions die with the job
+Every opencode process and tmux session started on pax186 lives inside the Slurm job that
+was running when it was created, so when that job ends they are all killed (this happened
+2026-12-28 16:22). Queue the next node job before the current one expires, then after the
+swap run from the Mac:
+
+```bash
+./od ssh "bash /scratch/opendeere/megaswarm.sh"                       # tmux megaswarm (orchestrator TUI)
+./od ssh "tmux new-session -d -s od-watchdog 'bash /scratch/opendeere/repo/tools/watchdog.sh'"
+./od ssh "tmux send-keys -t megaswarm 'RESUME: last committed wave is in git log; dispatch the next wave now' Enter"
+```
+Check `squeue -u $USER` for the node job's `TIME_LIMIT`; `opendeere-rescue` (8615056) ends
+~04:22 EST 2026-12-29, `opendeere-next` (8620725) runs until ~18:50 EST 2026-12-29.
+The repo (`/scratch/opendeere/repo`, git) survives; only the processes are lost.
+
+### GLM server job (pax009)
 
 1. Queue the replacement job (step 1) at least a few hours before `squeue` shows <2h left.
 2. When the old job ends the server dies with it. Watchdog: GLM down 10 min ->
