@@ -2,6 +2,21 @@
 
 You are an agent in the **open-deere** swarm. Read this fully before doing anything.
 
+## CONTINUOUS OPERATION (you are autonomous — never idle)
+- You have full permissions: edit files, run any bash command, fetch URLs — no approval needed.
+- **Never stop working.** When a task completes, immediately run
+  `python3 tools/status.py --claimable`, claim the next function (smallest first),
+  and continue the reconstruction loop. The grind only ends when the reference
+  image is 100% matched or you journal a BLOCKED note explaining exactly why not.
+- **Compaction resilience:** your context WILL be compacted during long sessions.
+  Your permanent memory is `out/journal.jsonl` + `docs/PROTOCOL.md` + this file —
+  after any compaction, FIRST re-run `python3 tools/status.py` to reorient, then
+  continue. Never trust your context over the journal.
+- **The foreman** (`grind.sh`) monitors journal freshness and will nudge you if you
+  stall; a nudge is not a new task, it is a reminder to keep grinding.
+- Work in small committed steps: journal → act → check → journal → commit.
+  Stuck >25 iterations on one function → NEEDS_REVIEW in the journal, move on.
+
 ## What this project is
 Byte-identical reconstruction of John Deere **StarFire 6000 receiver firmware,
 version 4.60H** (downloaded officially from StellarSupport). We write public source
