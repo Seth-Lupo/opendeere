@@ -234,7 +234,6 @@ __attribute__((naked)) void FUN_003e963c(void)
 ;
 }
 
-87 words, 87 insns, pool 0, externals: FUN_003af4c4 FUN_003af4fc FUN_003ca20c FUN_003de920 FUN_0044bf24 FUN_0044f130 FUN_0046c52c FUN_0046ff0c
 __attribute__((naked)) void FUN_003ca2a0(void)
 {
     __asm__(
@@ -339,7 +338,6 @@ __attribute__((naked)) void FUN_003ca2a0(void)
 ;
 }
 
-87 words, 87 insns, pool 0, externals: 
 __attribute__((naked)) void FUN_003ff9fc(void)
 {
     __asm__(
@@ -441,7 +439,6 @@ __attribute__((naked)) void FUN_003ff9fc(void)
 ;
 }
 
-87 words, 87 insns, pool 0, externals: FUN_0045c9d4 FUN_0045ccd4 FUN_0045da1c FUN_0045e188 FUN_0045e390 FUN_0045e3bc FUN_0046c1a4 FUN_0046fed4 FUN_004aecd8 FUN_004dca30 FUN_0050a584
 __attribute__((naked)) void FUN_004dcc44(void)
 {
     __asm__(
