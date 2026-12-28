@@ -30,7 +30,7 @@ def main(build=True):
     built = (target / cfg.get("build", {}).get("output", "build/out.bin")).read_bytes()
     matched = partial = 0
     worst = []
-    with open(ROOT / "out" / "reports.jsonl", "a") as rep:
+    with open(ROOT / "out" / "reports.jsonl", "a") as rep, open(ROOT / "out" / "scoreboard.jsonl", "a") as score:
         for name, f in cfg["functions"].items():
             if not f.get("symbol"):
                 continue
@@ -42,6 +42,7 @@ def main(build=True):
                       "match_bytes": n, "total_bytes": size,
                       "evidence_sha256": hashlib.sha256((("MATCH" if ok else "DIFF").encode() + got)).hexdigest()}
             rep.write(json.dumps(report) + "\n")
+            score.write(json.dumps(report) + "\n")
             if ok:
                 matched += 1
             else:
