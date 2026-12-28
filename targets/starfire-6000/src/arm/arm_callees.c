@@ -57515,4 +57515,9 @@ __asm__(
 ".global FUN_0050ebac\n"
 ".weak FUN_0050ebac\n"
 "FUN_0050ebac:\n"
+".section .text.od_callee_FUN_003e7570, \"ax\"\n"
+".arm\n"
+".global FUN_003e7570\n"
+".weak FUN_003e7570\n"
+"FUN_003e7570:\n"
 );
