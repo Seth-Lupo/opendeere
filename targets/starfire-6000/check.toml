@@ -67493,3 +67493,400 @@ symbol = "FUN_00542068"
 offset = "0x7af0c6"
 size = "0x15a"
 thumb = true
+
+[functions.FUN_003c0e58]
+offset = "0x3c0e58"
+size = "0x28"
+thumb = false
+
+symbol = "FUN_003c0e58"
+
+[functions.FUN_003c3a10]
+offset = "0x3c3a10"
+size = "0x3c"
+thumb = false
+
+symbol = "FUN_003c3a10"
+
+[functions.FUN_003c7d6c]
+offset = "0x3c7d6c"
+size = "0x130"
+thumb = false
+
+symbol = "FUN_003c7d6c"
+
+[functions.FUN_003d0cd8]
+offset = "0x3d0cd8"
+size = "0x44"
+thumb = false
+
+symbol = "FUN_003d0cd8"
+
+[functions.FUN_003d2ac0]
+offset = "0x3d2ac0"
+size = "0x8"
+thumb = false
+
+symbol = "FUN_003d2ac0"
+
+[functions.FUN_003d4d44]
+offset = "0x3d4d44"
+size = "0x34"
+thumb = false
+
+symbol = "FUN_003d4d44"
+
+[functions.FUN_003d8064]
+offset = "0x3d8064"
+size = "0x1b4"
+thumb = false
+
+symbol = "FUN_003d8064"
+
+[functions.FUN_003da3c8]
+offset = "0x3da3c8"
+size = "0x8"
+thumb = false
+
+[functions.FUN_003dcfc4]
+offset = "0x3dcfc4"
+size = "0x2c"
+thumb = false
+
+symbol = "FUN_003dcfc4"
+
+[functions.FUN_003e0dc4]
+offset = "0x3e0dc4"
+size = "0x10"
+thumb = false
+
+[functions.FUN_003e2ec0]
+offset = "0x3e2ec0"
+size = "0xd8"
+thumb = false
+
+symbol = "FUN_003e2ec0"
+
+[functions.FUN_003e5cbc]
+offset = "0x3e5cbc"
+size = "0x4c"
+thumb = false
+
+[functions.FUN_003e8f0c]
+offset = "0x003e8f0c"
+size = "0x8c"
+thumb = false
+
+
+[functions.FUN_003eb9d8]
+offset = "0x003eb9d8"
+size = "0x40"
+thumb = false
+
+
+[functions.FUN_003eeeb8]
+offset = "0x003eeeb8"
+size = "0x2dc"
+thumb = false
+
+
+symbol = "FUN_003eeeb8"
+
+[functions.FUN_003f0e60]
+offset = "0x003f0e60"
+size = "0x264"
+thumb = false
+
+
+symbol = "FUN_003f0e60"
+
+[functions.FUN_003f321c]
+offset = "0x003f321c"
+size = "0x1f8"
+thumb = false
+
+
+symbol = "FUN_003f321c"
+
+[functions.FUN_003f64d0]
+offset = "0x003f64d0"
+size = "0x64"
+thumb = false
+
+
+symbol = "FUN_003f64d0"
+
+[functions.FUN_003f8e84]
+offset = "0x003f8e84"
+size = "0x638"
+thumb = false
+
+
+symbol = "FUN_003f8e84"
+
+[functions.FUN_003fb44c]
+offset = "0x003fb44c"
+size = "0x68"
+thumb = false
+
+
+symbol = "FUN_003fb44c"
+
+[functions.FUN_003fe564]
+offset = "0x003fe564"
+size = "0x24"
+thumb = false
+
+
+symbol = "FUN_003fe564"
+
+[functions.FUN_00400424]
+offset = "0x00400424"
+size = "0x9c"
+thumb = false
+
+
+[functions.FUN_00403204]
+offset = "0x00403204"
+size = "0x1d8"
+thumb = false
+
+
+symbol = "FUN_00403204"
+
+[functions.FUN_00406314]
+offset = "0x00406314"
+size = "0x30"
+thumb = false
+
+symbol = "FUN_00406314"
+
+[functions.FUN_004098f8]
+offset = "0x004098f8"
+size = "0x70"
+thumb = false
+
+
+symbol = "FUN_004098f8"
+
+[functions.FUN_0040c5e0]
+offset = "0x0040c5e0"
+size = "0x7c"
+thumb = false
+
+
+symbol = "FUN_0040c5e0"
+
+[functions.FUN_0040f1a8]
+offset = "0x0040f1a8"
+size = "0x74"
+thumb = false
+
+
+symbol = "FUN_0040f1a8"
+
+[functions.FUN_00412120]
+offset = "0x00412120"
+size = "0x48c"
+thumb = false
+
+
+symbol = "FUN_00412120"
+
+[functions.FUN_0041555c]
+offset = "0x0041555c"
+size = "0x8"
+thumb = false
+
+
+[functions.FUN_004185d4]
+offset = "0x004185d4"
+size = "0x10"
+thumb = false
+
+
+symbol = "FUN_004185d4"
+
+[functions.FUN_0041b918]
+offset = "0x0041b918"
+size = "0x28c"
+thumb = false
+
+
+symbol = "FUN_0041b918"
+
+[functions.FUN_0041e4b8]
+offset = "0x0041e4b8"
+size = "0x14"
+thumb = false
+
+
+symbol = "FUN_0041e4b8"
+
+[functions.FUN_004216a4]
+offset = "0x004216a4"
+size = "0x20"
+thumb = false
+
+
+symbol = "FUN_004216a4"
+
+[functions.FUN_00424e3c]
+offset = "0x00424e3c"
+size = "0x3c"
+thumb = false
+
+
+symbol = "FUN_00424e3c"
+
+[functions.FUN_00428794]
+offset = "0x00428794"
+size = "0x20"
+thumb = false
+
+
+[functions.FUN_0042c0c4]
+offset = "0x0042c0c4"
+size = "0x6b0"
+thumb = false
+
+symbol = "FUN_0042c0c4"
+
+[functions.FUN_0042fab4]
+offset = "0x0042fab4"
+size = "0xc4"
+thumb = false
+
+[functions.FUN_004334e4]
+offset = "0x004334e4"
+size = "0x304"
+thumb = false
+
+symbol = "FUN_004334e4"
+
+[functions.FUN_00436b8c]
+offset = "0x00436b8c"
+size = "0x34"
+thumb = false
+
+[functions.FUN_0043a0f0]
+offset = "0x0043a0f0"
+size = "0x5c4"
+thumb = false
+
+symbol = "FUN_0043a0f0"
+
+[functions.FUN_0043d9b4]
+offset = "0x0043d9b4"
+size = "0x78"
+thumb = false
+
+symbol = "FUN_0043d9b4"
+
+[functions.FUN_00441288]
+offset = "0x00441288"
+size = "0x1b80"
+thumb = false
+
+symbol = "FUN_00441288"
+
+[functions.FUN_00444a44]
+offset = "0x00444a44"
+size = "0x2a8"
+thumb = false
+
+symbol = "FUN_00444a44"
+
+[functions.FUN_00448304]
+offset = "0x00448304"
+size = "0x20"
+thumb = false
+
+symbol = "FUN_00448304"
+
+[functions.FUN_0044bc24]
+offset = "0x0044bc24"
+size = "0x184"
+thumb = false
+
+[functions.FUN_0044f6c8]
+offset = "0x0044f6c8"
+size = "0x1f0"
+thumb = false
+
+symbol = "FUN_0044f6c8"
+
+[functions.FUN_004530a4]
+offset = "0x004530a4"
+size = "0x330"
+thumb = false
+
+symbol = "FUN_004530a4"
+
+[functions.FUN_004567ec]
+offset = "0x004567ec"
+size = "0x26c"
+thumb = false
+symbol = "FUN_004567ec"
+
+[functions.FUN_00459fd0]
+offset = "0x459fd0"
+size = "0x34"
+thumb = false
+
+symbol = "FUN_00459fd0"
+
+[functions.FUN_0045d544]
+offset = "0x45d544"
+size = "0x4"
+thumb = false
+
+symbol = "FUN_0045d544"
+
+[functions.FUN_00460f4c]
+offset = "0x460f4c"
+size = "0x10"
+thumb = false
+
+symbol = "FUN_00460f4c"
+
+[functions.FUN_004649e8]
+offset = "0x4649e8"
+size = "0x4"
+thumb = false
+
+[functions.FUN_00468190]
+offset = "0x468190"
+size = "0x18"
+thumb = false
+
+[functions.FUN_00470048]
+offset = "0x470048"
+size = "0x8"
+thumb = false
+
+[functions.FUN_0047421c]
+offset = "0x47421c"
+size = "0xc"
+thumb = false
+
+symbol = "FUN_0047421c"
+
+[functions.FUN_0047cde0]
+offset = "0x47cde0"
+size = "0x84"
+thumb = false
+
+[functions.FUN_00481464]
+offset = "0x481464"
+size = "0xa0"
+thumb = false
+
+symbol = "FUN_00481464"
+
+[functions.FUN_00485c5c]
+offset = "0x485c5c"
+size = "0x50"
+thumb = false
+
+symbol = "FUN_00485c5c"
