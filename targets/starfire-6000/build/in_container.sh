@@ -63,12 +63,40 @@ while IFS=$'\t' read -r _cc _flags f objdir; do
   OBJS+=("${o%.*}.o")
 done < "$CMDS"
 
-# Compile: one worker per job, at most JOBS at a time. $0 holds the tab-separated line.
+# Compile: one worker per job, at most JOBS at a time. $0 holds the tab-separated
+# line, $1 the output dir. A file that fails to compile is recorded and excluded
+# from the link (BROKEN: lines) so one mid-edit file cannot block the whole wave.
+: > "$OUT/compile.failed"; : > "$OUT/compile.errors"
 xargs -P "$JOBS" -d '\n' -I{} bash -c '
   IFS=$'"'"'\t'"'"' read -r cc flags f objdir <<< "$0"
   o="$objdir/$(basename "$f")"; o="${o%.*}.o"
-  "$cc" $flags -c "$f" -o "$o"
-' {} < "$CMDS"
+  rm -f "$o"
+  if ! "$cc" $flags -c "$f" -o "$o" 2>>"$1/compile.errors"; then echo "$f" >> "$1/compile.failed"; fi
+' {} "$OUT" < "$CMDS" || true
+if [ -s "$OUT/compile.failed" ]; then
+  echo "BROKEN source files (excluded from this link):"
+  sort -u "$OUT/compile.failed" | sed 's#^.*/src/#  BROKEN: #' | tee "$OUT/broken.txt"
+  while IFS= read -r bad; do rm -f "$OUT"/*/"$(basename "${bad%.*}")".o; done < "$OUT/compile.failed"
+  echo "--- first compile errors:"; head -n 8 "$OUT/compile.errors"
+fi
+# keep only objects that exist
+_existing=(); for o in "${OBJS[@]}"; do [ -f "$o" ] && _existing+=("$o"); done
+OBJS=("${_existing[@]}")
+
+# OD_SKIP_FUNCS="FUN_a,FUN_b": drop those functions' sections from the objects so
+# an oversized function cannot block the whole-image link; wave_check stubs them
+# through the callee mechanism on retry and reports them as OVERFLOW.
+if [ -n "${OD_SKIP_FUNCS:-}" ]; then
+  IFS=',' read -r -a SKIP <<< "$OD_SKIP_FUNCS"
+  alt="$(IFS='|'; echo "${SKIP[*]}")"
+  for o in "${OBJS[@]}"; do
+    [ -f "$o" ] || continue
+    secs=$(arm-none-eabi-objdump -h "$o" | awk -v alt="$alt" '$2 ~ ("^\\.text\\.(" alt ")$") {print $2}' | sort -u)
+    [ -n "$secs" ] || continue
+    rm_args=(); for s in $secs; do rm_args+=(--remove-section="$s"); done
+    arm-none-eabi-objcopy "${rm_args[@]}" "$o" && echo "stubbed (excluded from link): $secs"
+  done
+fi
 
 "$CC" $LDFLAGS -o "$OUT/out.elf" "${OBJS[@]}"
 arm-none-eabi-objcopy -O binary --gap-fill=0xff "$OUT/out.elf" "$B/out.raw.bin"
