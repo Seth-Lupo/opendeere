@@ -1777,8 +1777,8 @@ symbol = "FUN_0032d95c"
 offset = "0x32d984"
 size = "0x8"
 thumb = false
-symbol = "FUN_0032d984"
 
+symbol = "FUN_0032d984"
 [functions.FUN_0032d99c]
 offset = "0x32d99c"
 size = "0x310"
@@ -2243,9 +2243,8 @@ thumb = false
 offset = "0x32f86c"
 size = "0x4"
 thumb = false
-symbol = "FUN_0032f86c"
-symbol = "FUN_0032f86c"
 
+symbol = "FUN_0032f86c"
 [functions.FUN_0032f870]
 offset = "0x32f870"
 size = "0x12c"
@@ -3011,8 +3010,8 @@ thumb = false
 offset = "0x335658"
 size = "0x8"
 thumb = false
-symbol = "FUN_00335658"
 
+symbol = "FUN_00335658"
 [functions.FUN_00335660]
 offset = "0x335660"
 size = "0x18"
@@ -3444,8 +3443,8 @@ symbol = "FUN_00336d0c"
 offset = "0x336d20"
 size = "0x4"
 thumb = false
-symbol = "FUN_00336d20"
 
+symbol = "FUN_00336d20"
 [functions.FUN_00336d24]
 offset = "0x336d24"
 size = "0x14"
@@ -4083,14 +4082,14 @@ symbol = "FUN_0033b140"
 offset = "0x33b15c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0033b15c"
 
+symbol = "FUN_0033b15c"
 [functions.FUN_0033b164]
 offset = "0x33b164"
 size = "0x8"
 thumb = false
-symbol = "FUN_0033b164"
 
+symbol = "FUN_0033b164"
 [functions.FUN_0033b16c]
 offset = "0x33b16c"
 size = "0x20"
@@ -4131,8 +4130,8 @@ symbol = "FUN_0033b1f4"
 offset = "0x33b214"
 size = "0x8"
 thumb = false
-symbol = "FUN_0033b214"
 
+symbol = "FUN_0033b214"
 [functions.FUN_0033b21c]
 offset = "0x33b21c"
 size = "0xc"
@@ -4597,8 +4596,8 @@ thumb = false
 offset = "0x33c2dc"
 size = "0x4"
 thumb = false
-symbol = "FUN_0033c2dc"
 
+symbol = "FUN_0033c2dc"
 [functions.FUN_0033c2e0]
 offset = "0x33c2e0"
 size = "0xfc"
@@ -4689,8 +4688,8 @@ thumb = false
 offset = "0x33cbb0"
 size = "0x8"
 thumb = false
-symbol = "FUN_0033cbb0"
 
+symbol = "FUN_0033cbb0"
 [functions.FUN_0033cbb8]
 offset = "0x33cbb8"
 size = "0x4c"
@@ -4839,8 +4838,8 @@ thumb = false
 offset = "0x33d494"
 size = "0x8"
 thumb = false
-symbol = "FUN_0033d494"
 
+symbol = "FUN_0033d494"
 [functions.FUN_0033d49c]
 offset = "0x33d49c"
 size = "0x14"
@@ -4988,8 +4987,8 @@ symbol = "FUN_0033e020"
 offset = "0x33e028"
 size = "0x8"
 thumb = false
-symbol = "FUN_0033e028"
 
+symbol = "FUN_0033e028"
 [functions.FUN_0033e030]
 offset = "0x33e030"
 size = "0x18"
@@ -5042,8 +5041,8 @@ thumb = false
 offset = "0x33e758"
 size = "0x8"
 thumb = false
-symbol = "FUN_0033e758"
 
+symbol = "FUN_0033e758"
 [functions.FUN_0033e768]
 offset = "0x33e768"
 size = "0x8"
@@ -5598,8 +5597,8 @@ symbol = "FUN_00343a48"
 offset = "0x343aa8"
 size = "0x8"
 thumb = false
-symbol = "FUN_00343aa8"
 
+symbol = "FUN_00343aa8"
 [functions.FUN_00343ab0]
 offset = "0x343ab0"
 size = "0x1c"
@@ -5640,20 +5639,20 @@ symbol = "FUN_00343b1c"
 offset = "0x343b34"
 size = "0x8"
 thumb = false
-symbol = "FUN_00343b34"
 
+symbol = "FUN_00343b34"
 [functions.FUN_00343b4c]
 offset = "0x343b4c"
 size = "0x8"
 thumb = false
-symbol = "FUN_00343b4c"
 
+symbol = "FUN_00343b4c"
 [functions.FUN_00343b54]
 offset = "0x343b54"
 size = "0x8"
 thumb = false
-symbol = "FUN_00343b54"
 
+symbol = "FUN_00343b54"
 [functions.FUN_00343b5c]
 offset = "0x343b5c"
 size = "0x28"
@@ -5670,8 +5669,8 @@ symbol = "FUN_00343b84"
 offset = "0x343bac"
 size = "0x8"
 thumb = false
-symbol = "FUN_00343bac"
 
+symbol = "FUN_00343bac"
 [functions.FUN_00343bb4]
 offset = "0x343bb4"
 size = "0x1c"
@@ -5885,8 +5884,8 @@ symbol = "FUN_00344db4"
 offset = "0x344dc0"
 size = "0x8"
 thumb = false
-symbol = "FUN_00344dc0"
 
+symbol = "FUN_00344dc0"
 [functions.FUN_00344dc8]
 offset = "0x344dc8"
 size = "0x28"
@@ -6660,8 +6659,8 @@ symbol = "FUN_00353784"
 offset = "0x3537b0"
 size = "0x4"
 thumb = false
-symbol = "FUN_003537b0"
 
+symbol = "FUN_003537b0"
 [functions.FUN_003537b4]
 offset = "0x3537b4"
 size = "0x10"
@@ -6783,8 +6782,8 @@ symbol = "FUN_00354190"
 offset = "0x3541b4"
 size = "0x8"
 thumb = false
-symbol = "FUN_003541b4"
 
+symbol = "FUN_003541b4"
 [functions.FUN_003541bc]
 offset = "0x3541bc"
 size = "0x68"
@@ -6940,8 +6939,8 @@ symbol = "FUN_00354744"
 offset = "0x35474c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0035474c"
 
+symbol = "FUN_0035474c"
 [functions.FUN_00354754]
 offset = "0x354754"
 size = "0x18"
@@ -7068,8 +7067,8 @@ symbol = "FUN_00354b2c"
 offset = "0x354b34"
 size = "0x8"
 thumb = false
-symbol = "FUN_00354b34"
 
+symbol = "FUN_00354b34"
 [functions.FUN_00354b3c]
 offset = "0x354b3c"
 size = "0x48"
@@ -7672,8 +7671,8 @@ symbol = "FUN_003594fc"
 offset = "0x359528"
 size = "0x8"
 thumb = false
-symbol = "FUN_00359528"
 
+symbol = "FUN_00359528"
 [functions.FUN_00359530]
 offset = "0x359530"
 size = "0x30"
@@ -7839,14 +7838,14 @@ symbol = "FUN_00359b64"
 offset = "0x359b7c"
 size = "0x8"
 thumb = false
-symbol = "FUN_00359b7c"
 
+symbol = "FUN_00359b7c"
 [functions.FUN_00359b84]
 offset = "0x359b84"
 size = "0x8"
 thumb = false
-symbol = "FUN_00359b84"
 
+symbol = "FUN_00359b84"
 [functions.FUN_00359b9c]
 offset = "0x359b9c"
 size = "0x10"
@@ -8242,8 +8241,8 @@ thumb = false
 offset = "0x35b85c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0035b85c"
 
+symbol = "FUN_0035b85c"
 [functions.FUN_0035b864]
 offset = "0x35b864"
 size = "0x168"
@@ -8910,14 +8909,14 @@ thumb = false
 offset = "0x364f30"
 size = "0x4"
 thumb = false
-symbol = "FUN_00364f30"
 
+symbol = "FUN_00364f30"
 [functions.FUN_00364f34]
 offset = "0x364f34"
 size = "0x4"
 thumb = false
-symbol = "FUN_00364f34"
 
+symbol = "FUN_00364f34"
 [functions.FUN_00364f38]
 offset = "0x364f38"
 size = "0x1c"
@@ -8948,8 +8947,8 @@ thumb = false
 offset = "0x3653e8"
 size = "0x8"
 thumb = false
-symbol = "FUN_003653e8"
 
+symbol = "FUN_003653e8"
 [functions.FUN_003653f0]
 offset = "0x3653f0"
 size = "0x2c4"
@@ -9407,8 +9406,8 @@ symbol = "FUN_0036bbd8"
 offset = "0x36bc0c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0036bc0c"
 
+symbol = "FUN_0036bc0c"
 [functions.FUN_0036bc14]
 offset = "0x36bc14"
 size = "0x18"
@@ -9524,8 +9523,8 @@ symbol = "FUN_0036bfa4"
 offset = "0x36bfac"
 size = "0x8"
 thumb = false
-symbol = "FUN_0036bfac"
 
+symbol = "FUN_0036bfac"
 [functions.FUN_0036bfb4]
 offset = "0x36bfb4"
 size = "0x8"
@@ -9593,8 +9592,8 @@ symbol = "FUN_0036c204"
 offset = "0x36c21c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0036c21c"
 
+symbol = "FUN_0036c21c"
 [functions.FUN_0036c224]
 offset = "0x36c224"
 size = "0x14"
@@ -9639,14 +9638,14 @@ thumb = false
 offset = "0x36c304"
 size = "0x8"
 thumb = false
-symbol = "FUN_0036c304"
 
+symbol = "FUN_0036c304"
 [functions.FUN_0036c30c]
 offset = "0x36c30c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0036c30c"
 
+symbol = "FUN_0036c30c"
 [functions.FUN_0036c314]
 offset = "0x36c314"
 size = "0x24"
@@ -9684,14 +9683,14 @@ symbol = "FUN_0036c458"
 offset = "0x36c478"
 size = "0x8"
 thumb = false
-symbol = "FUN_0036c478"
 
+symbol = "FUN_0036c478"
 [functions.FUN_0036c480]
 offset = "0x36c480"
 size = "0x8"
 thumb = false
-symbol = "FUN_0036c480"
 
+symbol = "FUN_0036c480"
 [functions.FUN_0036c488]
 offset = "0x36c488"
 size = "0x10"
@@ -9762,8 +9761,8 @@ symbol = "FUN_0036c82c"
 offset = "0x36c848"
 size = "0x4"
 thumb = false
-symbol = "FUN_0036c848"
 
+symbol = "FUN_0036c848"
 [functions.thunk_FUN_00371d78_36c84c]
 offset = "0x36c84c"
 size = "0x4"
@@ -10187,8 +10186,8 @@ symbol = "FUN_00371828"
 offset = "0x371868"
 size = "0x8"
 thumb = false
-symbol = "FUN_00371868"
 
+symbol = "FUN_00371868"
 [functions.FUN_00371870]
 offset = "0x371870"
 size = "0x44"
@@ -10216,14 +10215,14 @@ symbol = "FUN_003718cc"
 offset = "0x3718d8"
 size = "0x8"
 thumb = false
-symbol = "FUN_003718d8"
 
+symbol = "FUN_003718d8"
 [functions.FUN_003718e0]
 offset = "0x3718e0"
 size = "0x8"
 thumb = false
-symbol = "FUN_003718e0"
 
+symbol = "FUN_003718e0"
 [functions.FUN_003718e8]
 offset = "0x3718e8"
 size = "0x18"
@@ -10315,8 +10314,8 @@ thumb = false
 offset = "0x371b30"
 size = "0x4"
 thumb = false
-symbol = "FUN_00371b30"
 
+symbol = "FUN_00371b30"
 [functions.FUN_00371b34]
 offset = "0x371b34"
 size = "0x8"
@@ -10327,8 +10326,8 @@ symbol = "FUN_00371b34"
 offset = "0x371b3c"
 size = "0x8"
 thumb = false
-symbol = "FUN_00371b3c"
 
+symbol = "FUN_00371b3c"
 [functions.FUN_00371bb0]
 offset = "0x371bb0"
 size = "0x8"
@@ -10344,8 +10343,8 @@ thumb = false
 offset = "0x371c1c"
 size = "0x8"
 thumb = false
-symbol = "FUN_00371c1c"
 
+symbol = "FUN_00371c1c"
 [functions.FUN_00371c24]
 offset = "0x371c24"
 size = "0x8"
@@ -10380,8 +10379,8 @@ symbol = "FUN_00371c84"
 offset = "0x371ca4"
 size = "0x8"
 thumb = false
-symbol = "FUN_00371ca4"
 
+symbol = "FUN_00371ca4"
 [functions.FUN_00371cac]
 offset = "0x371cac"
 size = "0xc"
@@ -10398,8 +10397,8 @@ symbol = "FUN_00371cb8"
 offset = "0x371cc4"
 size = "0x8"
 thumb = false
-symbol = "FUN_00371cc4"
 
+symbol = "FUN_00371cc4"
 [functions.FUN_00371ccc]
 offset = "0x371ccc"
 size = "0x14"
@@ -10469,14 +10468,14 @@ symbol = "FUN_00371edc"
 offset = "0x371f1c"
 size = "0x8"
 thumb = false
-symbol = "FUN_00371f1c"
 
+symbol = "FUN_00371f1c"
 [functions.FUN_00371f24]
 offset = "0x371f24"
 size = "0x8"
 thumb = false
-symbol = "FUN_00371f24"
 
+symbol = "FUN_00371f24"
 [functions.FUN_00371f2c]
 offset = "0x371f2c"
 size = "0x34"
@@ -10487,8 +10486,8 @@ symbol = "FUN_00371f2c"
 offset = "0x371f60"
 size = "0x4"
 thumb = false
-symbol = "FUN_00371f60"
 
+symbol = "FUN_00371f60"
 [functions.FUN_00371f64]
 offset = "0x371f64"
 size = "0x8c"
@@ -11954,8 +11953,8 @@ thumb = false
 offset = "0x37d664"
 size = "0x4"
 thumb = false
-symbol = "FUN_0037d664"
 
+symbol = "FUN_0037d664"
 [functions.FUN_0037d668]
 offset = "0x37d668"
 size = "0x4c"
@@ -12721,8 +12720,8 @@ symbol = "FUN_0038279c"
 offset = "0x382814"
 size = "0x4"
 thumb = false
-symbol = "FUN_00382814"
 
+symbol = "FUN_00382814"
 [functions.FUN_00382818]
 offset = "0x382818"
 size = "0x4c"
@@ -12742,8 +12741,8 @@ thumb = false
 offset = "0x3829e4"
 size = "0x4"
 thumb = false
-symbol = "FUN_003829e4"
 
+symbol = "FUN_003829e4"
 [functions.FUN_003829e8]
 offset = "0x3829e8"
 size = "0x4c"
@@ -15191,8 +15190,8 @@ thumb = false
 offset = "0x39969c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0039969c"
 
+symbol = "FUN_0039969c"
 [functions.FUN_003996b8]
 offset = "0x3996b8"
 size = "0x30"
@@ -15369,8 +15368,8 @@ symbol = "FUN_0039b510"
 offset = "0x39b520"
 size = "0x8"
 thumb = false
-symbol = "FUN_0039b520"
 
+symbol = "FUN_0039b520"
 [functions.FUN_0039b528]
 offset = "0x39b528"
 size = "0x8"
@@ -15429,8 +15428,8 @@ symbol = "FUN_0039b658"
 offset = "0x39b684"
 size = "0x4"
 thumb = false
-symbol = "FUN_0039b684"
 
+symbol = "FUN_0039b684"
 [functions.FUN_0039b688]
 offset = "0x39b688"
 size = "0x10"
@@ -15493,8 +15492,8 @@ thumb = false
 offset = "0x39b88c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0039b88c"
 
+symbol = "FUN_0039b88c"
 [functions.FUN_0039b894]
 offset = "0x39b894"
 size = "0x10"
@@ -15505,8 +15504,8 @@ symbol = "FUN_0039b894"
 offset = "0x39b8a4"
 size = "0x8"
 thumb = false
-symbol = "FUN_0039b8a4"
 
+symbol = "FUN_0039b8a4"
 [functions.FUN_0039b8ac]
 offset = "0x39b8ac"
 size = "0x3c"
@@ -15529,20 +15528,20 @@ symbol = "FUN_0039b920"
 offset = "0x39b938"
 size = "0x8"
 thumb = false
-symbol = "FUN_0039b938"
 
+symbol = "FUN_0039b938"
 [functions.FUN_0039b940]
 offset = "0x39b940"
 size = "0x8"
 thumb = false
-symbol = "FUN_0039b940"
 
+symbol = "FUN_0039b940"
 [functions.FUN_0039b948]
 offset = "0x39b948"
 size = "0x8"
 thumb = false
-symbol = "FUN_0039b948"
 
+symbol = "FUN_0039b948"
 [functions.FUN_0039b950]
 offset = "0x39b950"
 size = "0x18"
@@ -15553,8 +15552,8 @@ symbol = "FUN_0039b950"
 offset = "0x39b968"
 size = "0x8"
 thumb = false
-symbol = "FUN_0039b968"
 
+symbol = "FUN_0039b968"
 [functions.FUN_0039b998]
 offset = "0x39b998"
 size = "0xc"
@@ -15595,8 +15594,8 @@ symbol = "FUN_0039ba58"
 offset = "0x39ba6c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0039ba6c"
 
+symbol = "FUN_0039ba6c"
 [functions.FUN_0039ba74]
 offset = "0x39ba74"
 size = "0x20"
@@ -15607,8 +15606,8 @@ symbol = "FUN_0039ba74"
 offset = "0x39ba94"
 size = "0x4"
 thumb = false
-symbol = "FUN_0039ba94"
 
+symbol = "FUN_0039ba94"
 [functions.FUN_0039ba98]
 offset = "0x39ba98"
 size = "0x12c"
@@ -15994,8 +15993,8 @@ symbol = "FUN_0039eb44"
 offset = "0x39eb4c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0039eb4c"
 
+symbol = "FUN_0039eb4c"
 [functions.FUN_0039eb54]
 offset = "0x39eb54"
 size = "0x8"
@@ -16006,8 +16005,8 @@ symbol = "FUN_0039eb54"
 offset = "0x39eb5c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0039eb5c"
 
+symbol = "FUN_0039eb5c"
 [functions.FUN_0039eb64]
 offset = "0x39eb64"
 size = "0x8"
@@ -16568,8 +16567,8 @@ thumb = false
 offset = "0x3a4594"
 size = "0x8"
 thumb = false
-symbol = "FUN_003a4594"
 
+symbol = "FUN_003a4594"
 [functions.FUN_003a459c]
 offset = "0x3a459c"
 size = "0x28"
@@ -17132,8 +17131,8 @@ symbol = "FUN_003a892c"
 offset = "0x3a896c"
 size = "0x8"
 thumb = false
-symbol = "FUN_003a896c"
 
+symbol = "FUN_003a896c"
 [functions.FUN_003a8974]
 offset = "0x3a8974"
 size = "0x50"
@@ -17417,20 +17416,20 @@ symbol = "FUN_003a9fec"
 offset = "0x3a9ff8"
 size = "0x8"
 thumb = false
-symbol = "FUN_003a9ff8"
 
+symbol = "FUN_003a9ff8"
 [functions.FUN_003aa000]
 offset = "0x3aa000"
 size = "0x8"
 thumb = false
-symbol = "FUN_003aa000"
 
+symbol = "FUN_003aa000"
 [functions.FUN_003aa008]
 offset = "0x3aa008"
 size = "0x8"
 thumb = false
-symbol = "FUN_003aa008"
 
+symbol = "FUN_003aa008"
 [functions.thunk_FUN_0045dc88_3aa010]
 offset = "0x3aa010"
 size = "0x4"
@@ -17487,20 +17486,20 @@ symbol = "thunk_FUN_003e374c"
 offset = "0x3aa168"
 size = "0x4"
 thumb = false
-symbol = "FUN_003aa168"
 
+symbol = "FUN_003aa168"
 [functions.FUN_003aa16c]
 offset = "0x3aa16c"
 size = "0x8"
 thumb = false
-symbol = "FUN_003aa16c"
 
+symbol = "FUN_003aa16c"
 [functions.FUN_003aa174]
 offset = "0x3aa174"
 size = "0x8"
 thumb = false
-symbol = "FUN_003aa174"
 
+symbol = "FUN_003aa174"
 [functions.FUN_003aa17c]
 offset = "0x3aa17c"
 size = "0x1c"
@@ -17527,32 +17526,32 @@ thumb = false
 offset = "0x3aa2e0"
 size = "0x8"
 thumb = false
-symbol = "FUN_003aa2e0"
 
+symbol = "FUN_003aa2e0"
 [functions.FUN_003aa2e8]
 offset = "0x3aa2e8"
 size = "0x8"
 thumb = false
-symbol = "FUN_003aa2e8"
 
+symbol = "FUN_003aa2e8"
 [functions.FUN_003aa2f0]
 offset = "0x3aa2f0"
 size = "0x8"
 thumb = false
-symbol = "FUN_003aa2f0"
 
+symbol = "FUN_003aa2f0"
 [functions.FUN_003aa2f8]
 offset = "0x3aa2f8"
 size = "0x8"
 thumb = false
-symbol = "FUN_003aa2f8"
 
+symbol = "FUN_003aa2f8"
 [functions.FUN_003aa300]
 offset = "0x3aa300"
 size = "0x8"
 thumb = false
-symbol = "FUN_003aa300"
 
+symbol = "FUN_003aa300"
 [functions.FUN_003aa308]
 offset = "0x3aa308"
 size = "0x8c"
@@ -17876,8 +17875,8 @@ symbol = "FUN_003aab00"
 offset = "0x3aab18"
 size = "0x4"
 thumb = false
-symbol = "FUN_003aab18"
 
+symbol = "FUN_003aab18"
 [functions.FUN_003aab1c]
 offset = "0x3aab1c"
 size = "0x1c"
@@ -18857,8 +18856,8 @@ symbol = "thunk_FUN_0046c224_3ab1dc"
 offset = "0x3ab1e4"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab1e4"
 
+symbol = "FUN_003ab1e4"
 [functions.thunk_FUN_0046c224_3ab1ec]
 offset = "0x3ab1ec"
 size = "0x4"
@@ -18881,8 +18880,8 @@ symbol = "thunk_FUN_0046c224_3ab1f4"
 offset = "0x3ab1f8"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab1f8"
 
+symbol = "FUN_003ab1f8"
 [functions.thunk_FUN_0046c224_3ab200]
 offset = "0x3ab200"
 size = "0x4"
@@ -19139,14 +19138,14 @@ symbol = "thunk_FUN_0046c224_3ab2b0"
 offset = "0x3ab2b4"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab2b4"
 
+symbol = "FUN_003ab2b4"
 [functions.FUN_003ab2bc]
 offset = "0x3ab2bc"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab2bc"
 
+symbol = "FUN_003ab2bc"
 [functions.FUN_003ab2c4]
 offset = "0x3ab2c4"
 size = "0xc"
@@ -19157,38 +19156,38 @@ symbol = "FUN_003ab2c4"
 offset = "0x3ab2d4"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab2d4"
 
+symbol = "FUN_003ab2d4"
 [functions.FUN_003ab2dc]
 offset = "0x3ab2dc"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab2dc"
 
+symbol = "FUN_003ab2dc"
 [functions.FUN_003ab2e4]
 offset = "0x3ab2e4"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab2e4"
 
+symbol = "FUN_003ab2e4"
 [functions.FUN_003ab2ec]
 offset = "0x3ab2ec"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab2ec"
 
+symbol = "FUN_003ab2ec"
 [functions.FUN_003ab2f4]
 offset = "0x3ab2f4"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab2f4"
 
+symbol = "FUN_003ab2f4"
 [functions.FUN_003ab2fc]
 offset = "0x3ab2fc"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab2fc"
 
+symbol = "FUN_003ab2fc"
 [functions.FUN_003ab304]
 offset = "0x3ab304"
 size = "0x20"
@@ -19205,8 +19204,8 @@ symbol = "FUN_003ab32c"
 offset = "0x3ab33c"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab33c"
 
+symbol = "FUN_003ab33c"
 [functions.FUN_003ab344]
 offset = "0x3ab344"
 size = "0xc"
@@ -19217,44 +19216,44 @@ symbol = "FUN_003ab344"
 offset = "0x3ab354"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab354"
 
+symbol = "FUN_003ab354"
 [functions.FUN_003ab35c]
 offset = "0x3ab35c"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab35c"
 
+symbol = "FUN_003ab35c"
 [functions.FUN_003ab364]
 offset = "0x3ab364"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab364"
 
+symbol = "FUN_003ab364"
 [functions.FUN_003ab36c]
 offset = "0x3ab36c"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab36c"
 
+symbol = "FUN_003ab36c"
 [functions.FUN_003ab374]
 offset = "0x3ab374"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab374"
 
+symbol = "FUN_003ab374"
 [functions.FUN_003ab37c]
 offset = "0x3ab37c"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab37c"
 
+symbol = "FUN_003ab37c"
 [functions.FUN_003ab384]
 offset = "0x3ab384"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab384"
 
+symbol = "FUN_003ab384"
 [functions.FUN_003ab38c]
 offset = "0x3ab38c"
 size = "0x10"
@@ -19355,8 +19354,8 @@ symbol = "FUN_003ab79c"
 offset = "0x3ab7a8"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab7a8"
 
+symbol = "FUN_003ab7a8"
 [functions.FUN_003ab7b0]
 offset = "0x3ab7b0"
 size = "0x10"
@@ -19367,8 +19366,8 @@ symbol = "FUN_003ab7b0"
 offset = "0x3ab7c0"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab7c0"
 
+symbol = "FUN_003ab7c0"
 [functions.FUN_003ab7c8]
 offset = "0x3ab7c8"
 size = "0xc"
@@ -19379,20 +19378,20 @@ symbol = "FUN_003ab7c8"
 offset = "0x3ab7d4"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab7d4"
 
+symbol = "FUN_003ab7d4"
 [functions.FUN_003ab7dc]
 offset = "0x3ab7dc"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab7dc"
 
+symbol = "FUN_003ab7dc"
 [functions.FUN_003ab7e4]
 offset = "0x3ab7e4"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab7e4"
 
+symbol = "FUN_003ab7e4"
 [functions.FUN_003ab7ec]
 offset = "0x3ab7ec"
 size = "0x3c"
@@ -19408,8 +19407,8 @@ symbol = "FUN_003ab82c"
 offset = "0x3ab850"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab850"
 
+symbol = "FUN_003ab850"
 [functions.FUN_003ab858]
 offset = "0x3ab858"
 size = "0xc"
@@ -19420,8 +19419,8 @@ symbol = "FUN_003ab858"
 offset = "0x3ab864"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab864"
 
+symbol = "FUN_003ab864"
 [functions.FUN_003ab86c]
 offset = "0x3ab86c"
 size = "0x10"
@@ -19432,8 +19431,8 @@ symbol = "FUN_003ab86c"
 offset = "0x3ab87c"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab87c"
 
+symbol = "FUN_003ab87c"
 [functions.FUN_003ab884]
 offset = "0x3ab884"
 size = "0x2c"
@@ -19461,14 +19460,14 @@ symbol = "FUN_003ab938"
 offset = "0x3ab958"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab958"
 
+symbol = "FUN_003ab958"
 [functions.FUN_003ab960]
 offset = "0x3ab960"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ab960"
 
+symbol = "FUN_003ab960"
 [functions.FUN_003ab968]
 offset = "0x3ab968"
 size = "0xc"
@@ -19557,26 +19556,26 @@ symbol = "FUN_003abb70"
 offset = "0x3abbac"
 size = "0x8"
 thumb = false
-symbol = "FUN_003abbac"
 
+symbol = "FUN_003abbac"
 [functions.FUN_003abbb4]
 offset = "0x3abbb4"
 size = "0x8"
 thumb = false
-symbol = "FUN_003abbb4"
 
+symbol = "FUN_003abbb4"
 [functions.FUN_003abbbc]
 offset = "0x3abbbc"
 size = "0x8"
 thumb = false
-symbol = "FUN_003abbbc"
 
+symbol = "FUN_003abbbc"
 [functions.FUN_003abbc4]
 offset = "0x3abbc4"
 size = "0x8"
 thumb = false
-symbol = "FUN_003abbc4"
 
+symbol = "FUN_003abbc4"
 [functions.FUN_003abbcc]
 offset = "0x3abbcc"
 size = "0x58"
@@ -19707,8 +19706,8 @@ thumb = false
 offset = "0x3acf78"
 size = "0x8"
 thumb = false
-symbol = "FUN_003acf78"
 
+symbol = "FUN_003acf78"
 [functions.FUN_003acf80]
 offset = "0x3acf80"
 size = "0x8"
@@ -19816,14 +19815,14 @@ symbol = "FUN_003addc8"
 offset = "0x3ade04"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ade04"
 
+symbol = "FUN_003ade04"
 [functions.FUN_003ade0c]
 offset = "0x3ade0c"
 size = "0x4"
 thumb = false
-symbol = "FUN_003ade0c"
 
+symbol = "FUN_003ade0c"
 [functions.FUN_003ade20]
 offset = "0x3ade20"
 size = "0x1c"
@@ -20145,8 +20144,8 @@ thumb = false
 offset = "0x3b1248"
 size = "0x8"
 thumb = false
-symbol = "FUN_003b1248"
 
+symbol = "FUN_003b1248"
 [functions.FUN_003b1250]
 offset = "0x3b1250"
 size = "0x58"
@@ -20220,8 +20219,8 @@ thumb = false
 offset = "0x3b1b94"
 size = "0x4"
 thumb = false
-symbol = "FUN_003b1b94"
 
+symbol = "FUN_003b1b94"
 [functions.FUN_003b1b9c]
 offset = "0x3b1b9c"
 size = "0x1c"
@@ -20361,8 +20360,8 @@ thumb = false
 offset = "0x3b458c"
 size = "0x4"
 thumb = false
-symbol = "FUN_003b458c"
 
+symbol = "FUN_003b458c"
 [functions.FUN_003b4590]
 offset = "0x3b4590"
 size = "0x10"
@@ -20402,8 +20401,8 @@ thumb = false
 offset = "0x3b46b4"
 size = "0x4"
 thumb = false
-symbol = "FUN_003b46b4"
 
+symbol = "FUN_003b46b4"
 [functions.FUN_003b46b8]
 offset = "0x3b46b8"
 size = "0x10"
@@ -21225,8 +21224,8 @@ thumb = false
 offset = "0x3bd708"
 size = "0x4"
 thumb = false
-symbol = "FUN_003bd708"
 
+symbol = "FUN_003bd708"
 [functions.FUN_003bd70c]
 offset = "0x3bd70c"
 size = "0x3c"
@@ -21237,8 +21236,8 @@ symbol = "FUN_003bd70c"
 offset = "0x3bd750"
 size = "0x8"
 thumb = false
-symbol = "FUN_003bd750"
 
+symbol = "FUN_003bd750"
 [functions.FUN_003bd758]
 offset = "0x3bd758"
 size = "0x3c"
@@ -21249,8 +21248,8 @@ symbol = "FUN_003bd758"
 offset = "0x3bd79c"
 size = "0x8"
 thumb = false
-symbol = "FUN_003bd79c"
 
+symbol = "FUN_003bd79c"
 [functions.FUN_003bd7a4]
 offset = "0x3bd7a4"
 size = "0x10"
@@ -21290,8 +21289,8 @@ symbol = "FUN_003bd888"
 offset = "0x3bd898"
 size = "0x4"
 thumb = false
-symbol = "FUN_003bd898"
 
+symbol = "FUN_003bd898"
 [functions.FUN_003bd89c]
 offset = "0x3bd89c"
 size = "0x78"
@@ -21373,8 +21372,8 @@ symbol = "FUN_003bddc0"
 offset = "0x3bddcc"
 size = "0x8"
 thumb = false
-symbol = "FUN_003bddcc"
 
+symbol = "FUN_003bddcc"
 [functions.FUN_003bddd4]
 offset = "0x3bddd4"
 size = "0x9c"
@@ -21395,8 +21394,8 @@ symbol = "FUN_003bdf1c"
 offset = "0x3bdf54"
 size = "0x8"
 thumb = false
-symbol = "FUN_003bdf54"
 
+symbol = "FUN_003bdf54"
 [functions.FUN_003bdf60]
 offset = "0x3bdf60"
 size = "0x78"
@@ -21544,20 +21543,20 @@ thumb = false
 offset = "0x3be578"
 size = "0x8"
 thumb = false
-symbol = "FUN_003be578"
 
+symbol = "FUN_003be578"
 [functions.FUN_003be580]
 offset = "0x3be580"
 size = "0x8"
 thumb = false
-symbol = "FUN_003be580"
 
+symbol = "FUN_003be580"
 [functions.FUN_003be588]
 offset = "0x3be588"
 size = "0x8"
 thumb = false
-symbol = "FUN_003be588"
 
+symbol = "FUN_003be588"
 [functions.thunk_FUN_0046c224_3be590]
 offset = "0x3be590"
 size = "0x4"
@@ -21608,8 +21607,8 @@ symbol = "FUN_003be77c"
 offset = "0x3be7a8"
 size = "0x8"
 thumb = false
-symbol = "FUN_003be7a8"
 
+symbol = "FUN_003be7a8"
 [functions.thunk_FUN_0046c224_3be7b0]
 offset = "0x3be7b0"
 size = "0x4"
@@ -21620,8 +21619,8 @@ symbol = "thunk_FUN_0046c224_3be7b0"
 offset = "0x3be7b4"
 size = "0x8"
 thumb = false
-symbol = "FUN_003be7b4"
 
+symbol = "FUN_003be7b4"
 [functions.FUN_003be7bc]
 offset = "0x3be7bc"
 size = "0x20"
@@ -21650,8 +21649,8 @@ symbol = "thunk_FUN_0046c224_3be810"
 offset = "0x3be814"
 size = "0x8"
 thumb = false
-symbol = "FUN_003be814"
 
+symbol = "FUN_003be814"
 [functions.FUN_003be81c]
 offset = "0x3be81c"
 size = "0x8"
@@ -21662,20 +21661,20 @@ symbol = "FUN_003be81c"
 offset = "0x3be824"
 size = "0x8"
 thumb = false
-symbol = "FUN_003be824"
 
+symbol = "FUN_003be824"
 [functions.FUN_003be82c]
 offset = "0x3be82c"
 size = "0x8"
 thumb = false
-symbol = "FUN_003be82c"
 
+symbol = "FUN_003be82c"
 [functions.FUN_003be834]
 offset = "0x3be834"
 size = "0x8"
 thumb = false
-symbol = "FUN_003be834"
 
+symbol = "FUN_003be834"
 [functions.FUN_003be83c]
 offset = "0x3be83c"
 size = "0x8"
@@ -21704,8 +21703,8 @@ symbol = "FUN_003be86c"
 offset = "0x3be890"
 size = "0x8"
 thumb = false
-symbol = "FUN_003be890"
 
+symbol = "FUN_003be890"
 [functions.FUN_003be898]
 offset = "0x3be898"
 size = "0x10"
@@ -21780,8 +21779,8 @@ symbol = "FUN_003beb10"
 offset = "0x3beb20"
 size = "0x8"
 thumb = false
-symbol = "FUN_003beb20"
 
+symbol = "FUN_003beb20"
 [functions.FUN_003beb5c]
 offset = "0x3beb5c"
 size = "0x10"
@@ -21878,26 +21877,26 @@ symbol = "FUN_003beec8"
 offset = "0x3beed4"
 size = "0x8"
 thumb = false
-symbol = "FUN_003beed4"
 
+symbol = "FUN_003beed4"
 [functions.FUN_003beedc]
 offset = "0x3beedc"
 size = "0x8"
 thumb = false
-symbol = "FUN_003beedc"
 
+symbol = "FUN_003beedc"
 [functions.FUN_003beee4]
 offset = "0x3beee4"
 size = "0x8"
 thumb = false
-symbol = "FUN_003beee4"
 
+symbol = "FUN_003beee4"
 [functions.FUN_003beeec]
 offset = "0x3beeec"
 size = "0x8"
 thumb = false
-symbol = "FUN_003beeec"
 
+symbol = "FUN_003beeec"
 [functions.FUN_003beef4]
 offset = "0x3beef4"
 size = "0xc"
@@ -21908,8 +21907,8 @@ symbol = "FUN_003beef4"
 offset = "0x3bef00"
 size = "0x8"
 thumb = false
-symbol = "FUN_003bef00"
 
+symbol = "FUN_003bef00"
 [functions.FUN_003bef08]
 offset = "0x3bef08"
 size = "0x2c"
@@ -21920,38 +21919,38 @@ symbol = "FUN_003bef08"
 offset = "0x3bef34"
 size = "0x8"
 thumb = false
-symbol = "FUN_003bef34"
 
+symbol = "FUN_003bef34"
 [functions.FUN_003bef3c]
 offset = "0x3bef3c"
 size = "0x8"
 thumb = false
-symbol = "FUN_003bef3c"
 
+symbol = "FUN_003bef3c"
 [functions.FUN_003bef44]
 offset = "0x3bef44"
 size = "0x8"
 thumb = false
-symbol = "FUN_003bef44"
 
+symbol = "FUN_003bef44"
 [functions.FUN_003bef4c]
 offset = "0x3bef4c"
 size = "0x8"
 thumb = false
-symbol = "FUN_003bef4c"
 
+symbol = "FUN_003bef4c"
 [functions.FUN_003bef54]
 offset = "0x3bef54"
 size = "0x8"
 thumb = false
-symbol = "FUN_003bef54"
 
+symbol = "FUN_003bef54"
 [functions.FUN_003bef5c]
 offset = "0x3bef5c"
 size = "0x8"
 thumb = false
-symbol = "FUN_003bef5c"
 
+symbol = "FUN_003bef5c"
 [functions.FUN_003bef64]
 offset = "0x3bef64"
 size = "0x2c"
@@ -21973,8 +21972,8 @@ symbol = "FUN_003befd0"
 offset = "0x3bf000"
 size = "0x8"
 thumb = false
-symbol = "FUN_003bf000"
 
+symbol = "FUN_003bf000"
 [functions.thunk_FUN_00327fec]
 offset = "0x3bf008"
 size = "0x4"
@@ -22008,8 +22007,8 @@ symbol = "FUN_003bf044"
 offset = "0x3bf0b4"
 size = "0x8"
 thumb = false
-symbol = "FUN_003bf0b4"
 
+symbol = "FUN_003bf0b4"
 [functions.FUN_003bf128]
 offset = "0x3bf128"
 size = "0x34"
@@ -22132,14 +22131,14 @@ symbol = "FUN_003bf73c"
 offset = "0x3bf768"
 size = "0x8"
 thumb = false
-symbol = "FUN_003bf768"
 
+symbol = "FUN_003bf768"
 [functions.FUN_003bf770]
 offset = "0x3bf770"
 size = "0x8"
 thumb = false
-symbol = "FUN_003bf770"
 
+symbol = "FUN_003bf770"
 [functions.FUN_003bf778]
 offset = "0x3bf778"
 size = "0xc"
@@ -23254,14 +23253,14 @@ thumb = false
 offset = "0x3c9854"
 size = "0x8"
 thumb = false
-symbol = "FUN_003c9854"
 
+symbol = "FUN_003c9854"
 [functions.FUN_003c98d4]
 offset = "0x3c98d4"
 size = "0x8"
 thumb = false
-symbol = "FUN_003c98d4"
 
+symbol = "FUN_003c98d4"
 [functions.FUN_003c98dc]
 offset = "0x3c98dc"
 size = "0xd4"
@@ -23710,8 +23709,8 @@ symbol = "FUN_003ccc24"
 offset = "0x3ccc3c"
 size = "0x8"
 thumb = false
-symbol = "FUN_003ccc3c"
 
+symbol = "FUN_003ccc3c"
 [functions.FUN_003ccc44]
 offset = "0x3ccc44"
 size = "0x50"
@@ -23930,8 +23929,8 @@ thumb = false
 offset = "0x3d10dc"
 size = "0x8"
 thumb = false
-symbol = "FUN_003d10dc"
 
+symbol = "FUN_003d10dc"
 [functions.FUN_003d10e4]
 offset = "0x3d10e4"
 size = "0x10"
@@ -24060,8 +24059,8 @@ symbol = "FUN_003d1970"
 offset = "0x3d1a60"
 size = "0x8"
 thumb = false
-symbol = "FUN_003d1a60"
 
+symbol = "FUN_003d1a60"
 [functions.FUN_003d1a68]
 offset = "0x3d1a68"
 size = "0x2e4"
@@ -24139,8 +24138,8 @@ symbol = "FUN_003d28a4"
 offset = "0x3d28c0"
 size = "0x4"
 thumb = false
-symbol = "FUN_003d28c0"
 
+symbol = "FUN_003d28c0"
 [functions.FUN_003d28c4]
 offset = "0x3d28c4"
 size = "0x18"
@@ -25032,14 +25031,14 @@ thumb = false
 offset = "0x3db418"
 size = "0x8"
 thumb = false
-symbol = "FUN_003db418"
 
+symbol = "FUN_003db418"
 [functions.FUN_003db420]
 offset = "0x3db420"
 size = "0x8"
 thumb = false
-symbol = "FUN_003db420"
 
+symbol = "FUN_003db420"
 [functions.FUN_003db428]
 offset = "0x3db428"
 size = "0x30"
@@ -25203,8 +25202,8 @@ symbol = "FUN_003dc5fc"
 offset = "0x3dc638"
 size = "0x8"
 thumb = false
-symbol = "FUN_003dc638"
 
+symbol = "FUN_003dc638"
 [functions.FUN_003dc640]
 offset = "0x3dc640"
 size = "0x78"
@@ -25258,8 +25257,8 @@ symbol = "FUN_003dc934"
 offset = "0x3dca18"
 size = "0x4"
 thumb = false
-symbol = "FUN_003dca18"
 
+symbol = "FUN_003dca18"
 [functions.FUN_003dca1c]
 offset = "0x3dca1c"
 size = "0x24"
@@ -25324,8 +25323,8 @@ symbol = "FUN_003dcff0"
 offset = "0x3dd00c"
 size = "0x4"
 thumb = false
-symbol = "FUN_003dd00c"
 
+symbol = "FUN_003dd00c"
 [functions.FUN_003dd010]
 offset = "0x3dd010"
 size = "0x28"
@@ -25532,20 +25531,20 @@ thumb = false
 offset = "0x3dea3c"
 size = "0x8"
 thumb = false
-symbol = "FUN_003dea3c"
 
+symbol = "FUN_003dea3c"
 [functions.FUN_003dea44]
 offset = "0x3dea44"
 size = "0x8"
 thumb = false
-symbol = "FUN_003dea44"
 
+symbol = "FUN_003dea44"
 [functions.FUN_003dea4c]
 offset = "0x3dea4c"
 size = "0x8"
 thumb = false
-symbol = "FUN_003dea4c"
 
+symbol = "FUN_003dea4c"
 [functions.FUN_003dea54]
 offset = "0x3dea54"
 size = "0xc"
@@ -25556,8 +25555,8 @@ symbol = "FUN_003dea54"
 offset = "0x3dea64"
 size = "0x8"
 thumb = false
-symbol = "FUN_003dea64"
 
+symbol = "FUN_003dea64"
 [functions.FUN_003dea6c]
 offset = "0x3dea6c"
 size = "0x58"
@@ -25600,8 +25599,8 @@ symbol = "FUN_003decdc"
 offset = "0x3decec"
 size = "0x8"
 thumb = false
-symbol = "FUN_003decec"
 
+symbol = "FUN_003decec"
 [functions.FUN_003decfc]
 offset = "0x3decfc"
 size = "0x48"
@@ -25714,8 +25713,8 @@ thumb = false
 offset = "0x3df478"
 size = "0x8"
 thumb = false
-symbol = "FUN_003df478"
 
+symbol = "FUN_003df478"
 [functions.FUN_003df480]
 offset = "0x3df480"
 size = "0x18"
@@ -25783,8 +25782,8 @@ symbol = "FUN_003df694"
 offset = "0x3df6cc"
 size = "0x8"
 thumb = false
-symbol = "FUN_003df6cc"
 
+symbol = "FUN_003df6cc"
 [functions.FUN_003df6d4]
 offset = "0x3df6d4"
 size = "0x14"
@@ -25859,8 +25858,8 @@ symbol = "FUN_003df8dc"
 offset = "0x3df90c"
 size = "0x4"
 thumb = false
-symbol = "FUN_003df90c"
 
+symbol = "FUN_003df90c"
 [functions.FUN_003df910]
 offset = "0x3df910"
 size = "0x14"
@@ -25923,8 +25922,8 @@ symbol = "FUN_003dfaf4"
 offset = "0x3dfb00"
 size = "0x8"
 thumb = false
-symbol = "FUN_003dfb00"
 
+symbol = "FUN_003dfb00"
 [functions.FUN_003dfb08]
 offset = "0x3dfb08"
 size = "0x18"
@@ -25935,8 +25934,8 @@ symbol = "FUN_003dfb08"
 offset = "0x3dfb20"
 size = "0x8"
 thumb = false
-symbol = "FUN_003dfb20"
 
+symbol = "FUN_003dfb20"
 [functions.FUN_003dfb28]
 offset = "0x3dfb28"
 size = "0x10"
@@ -26012,8 +26011,8 @@ symbol = "FUN_003dfc80"
 offset = "0x3dfc94"
 size = "0x8"
 thumb = false
-symbol = "FUN_003dfc94"
 
+symbol = "FUN_003dfc94"
 [functions.FUN_003dfc9c]
 offset = "0x3dfc9c"
 size = "0x10"
@@ -26144,14 +26143,14 @@ symbol = "FUN_003dfdfc"
 offset = "0x3dfe0c"
 size = "0x8"
 thumb = false
-symbol = "FUN_003dfe0c"
 
+symbol = "FUN_003dfe0c"
 [functions.FUN_003dfe14]
 offset = "0x3dfe14"
 size = "0x8"
 thumb = false
-symbol = "FUN_003dfe14"
 
+symbol = "FUN_003dfe14"
 [functions.FUN_003dfe1c]
 offset = "0x3dfe1c"
 size = "0x18"
@@ -26240,26 +26239,26 @@ symbol = "FUN_003dfeac"
 offset = "0x3dfec4"
 size = "0x8"
 thumb = false
-symbol = "FUN_003dfec4"
 
+symbol = "FUN_003dfec4"
 [functions.FUN_003dfecc]
 offset = "0x3dfecc"
 size = "0x8"
 thumb = false
-symbol = "FUN_003dfecc"
 
+symbol = "FUN_003dfecc"
 [functions.FUN_003dfed4]
 offset = "0x3dfed4"
 size = "0x8"
 thumb = false
-symbol = "FUN_003dfed4"
 
+symbol = "FUN_003dfed4"
 [functions.FUN_003dfedc]
 offset = "0x3dfedc"
 size = "0x8"
 thumb = false
-symbol = "FUN_003dfedc"
 
+symbol = "FUN_003dfedc"
 [functions.FUN_003dfee4]
 offset = "0x3dfee4"
 size = "0x5c"
@@ -26349,8 +26348,8 @@ thumb = false
 offset = "0x3e0398"
 size = "0x8"
 thumb = false
-symbol = "FUN_003e0398"
 
+symbol = "FUN_003e0398"
 [functions.FUN_003e03a0]
 offset = "0x3e03a0"
 size = "0x10"
@@ -26361,26 +26360,26 @@ symbol = "FUN_003e03a0"
 offset = "0x3e03b0"
 size = "0x8"
 thumb = false
-symbol = "FUN_003e03b0"
 
+symbol = "FUN_003e03b0"
 [functions.FUN_003e03b8]
 offset = "0x3e03b8"
 size = "0x8"
 thumb = false
-symbol = "FUN_003e03b8"
 
+symbol = "FUN_003e03b8"
 [functions.FUN_003e03c0]
 offset = "0x3e03c0"
 size = "0x8"
 thumb = false
-symbol = "FUN_003e03c0"
 
+symbol = "FUN_003e03c0"
 [functions.FUN_003e03c8]
 offset = "0x3e03c8"
 size = "0x8"
 thumb = false
-symbol = "FUN_003e03c8"
 
+symbol = "FUN_003e03c8"
 [functions.FUN_003e03d0]
 offset = "0x3e03d0"
 size = "0x14"
@@ -26407,8 +26406,8 @@ symbol = "FUN_003e0424"
 offset = "0x3e0430"
 size = "0x8"
 thumb = false
-symbol = "FUN_003e0430"
 
+symbol = "FUN_003e0430"
 [functions.FUN_003e0438]
 offset = "0x3e0438"
 size = "0x8"
@@ -26437,8 +26436,8 @@ symbol = "FUN_003e0450"
 offset = "0x3e0460"
 size = "0x8"
 thumb = false
-symbol = "FUN_003e0460"
 
+symbol = "FUN_003e0460"
 [functions.FUN_003e0468]
 offset = "0x3e0468"
 size = "0x14"
@@ -26449,8 +26448,8 @@ symbol = "FUN_003e0468"
 offset = "0x3e047c"
 size = "0x4"
 thumb = false
-symbol = "FUN_003e047c"
 
+symbol = "FUN_003e047c"
 [functions.FUN_003e0480]
 offset = "0x3e0480"
 size = "0xc"
@@ -26491,8 +26490,8 @@ symbol = "FUN_003e04cc"
 offset = "0x3e04d8"
 size = "0x8"
 thumb = false
-symbol = "FUN_003e04d8"
 
+symbol = "FUN_003e04d8"
 [functions.FUN_003e04e0]
 offset = "0x3e04e0"
 size = "0x24"
@@ -26521,8 +26520,8 @@ symbol = "FUN_003e055c"
 offset = "0x3e0568"
 size = "0x8"
 thumb = false
-symbol = "FUN_003e0568"
 
+symbol = "FUN_003e0568"
 [functions.FUN_003e0570]
 offset = "0x3e0570"
 size = "0x14"
@@ -26703,14 +26702,14 @@ symbol = "FUN_003e0d3c"
 offset = "0x3e0d78"
 size = "0x8"
 thumb = false
-symbol = "FUN_003e0d78"
 
+symbol = "FUN_003e0d78"
 [functions.FUN_003e0d80]
 offset = "0x3e0d80"
 size = "0x8"
 thumb = false
-symbol = "FUN_003e0d80"
 
+symbol = "FUN_003e0d80"
 [functions.FUN_003e0d88]
 offset = "0x3e0d88"
 size = "0x10"
@@ -27109,8 +27108,8 @@ symbol = "FUN_003e3734"
 offset = "0x3e374c"
 size = "0x4"
 thumb = false
-symbol = "FUN_003e374c"
 
+symbol = "FUN_003e374c"
 [functions.FUN_003e3750]
 offset = "0x3e3750"
 size = "0x10"
@@ -27392,14 +27391,14 @@ thumb = false
 offset = "0x3e5d08"
 size = "0x4"
 thumb = false
-symbol = "FUN_003e5d08"
 
+symbol = "FUN_003e5d08"
 [functions.FUN_003e5d0c]
 offset = "0x3e5d0c"
 size = "0x4"
 thumb = false
-symbol = "FUN_003e5d0c"
 
+symbol = "FUN_003e5d0c"
 [functions.FUN_003e5d10]
 offset = "0x3e5d10"
 size = "0x30"
@@ -28455,8 +28454,8 @@ thumb = false
 offset = "0x3f2930"
 size = "0x8"
 thumb = false
-symbol = "FUN_003f2930"
 
+symbol = "FUN_003f2930"
 [functions.FUN_003f2938]
 offset = "0x3f2938"
 size = "0x27c"
@@ -28761,14 +28760,14 @@ thumb = false
 offset = "0x3f7b90"
 size = "0x8"
 thumb = false
-symbol = "FUN_003f7b90"
 
+symbol = "FUN_003f7b90"
 [functions.FUN_003f7ba0]
 offset = "0x3f7ba0"
 size = "0x8"
 thumb = false
-symbol = "FUN_003f7ba0"
 
+symbol = "FUN_003f7ba0"
 [functions.FUN_003f7ba8]
 offset = "0x3f7ba8"
 size = "0x18"
@@ -28815,8 +28814,8 @@ thumb = false
 offset = "0x3f87c0"
 size = "0x4"
 thumb = false
-symbol = "FUN_003f87c0"
 
+symbol = "FUN_003f87c0"
 [functions.FUN_003f87c4]
 offset = "0x3f87c4"
 size = "0x4e0"
@@ -31228,8 +31227,8 @@ thumb = false
 offset = "0x413274"
 size = "0x8"
 thumb = false
-symbol = "FUN_00413274"
 
+symbol = "FUN_00413274"
 [functions.FUN_0041327c]
 offset = "0x41327c"
 size = "0x4c"
@@ -31741,8 +31740,8 @@ thumb = false
 offset = "0x42143c"
 size = "0x4"
 thumb = false
-symbol = "FUN_0042143c"
 
+symbol = "FUN_0042143c"
 [functions.FUN_00421440]
 offset = "0x421440"
 size = "0x98"
@@ -33177,14 +33176,14 @@ symbol = "FUN_00435378"
 offset = "0x435384"
 size = "0x8"
 thumb = false
-symbol = "FUN_00435384"
 
+symbol = "FUN_00435384"
 [functions.FUN_0043538c]
 offset = "0x43538c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0043538c"
 
+symbol = "FUN_0043538c"
 [functions.FUN_00435394]
 offset = "0x435394"
 size = "0x48"
@@ -34029,8 +34028,8 @@ thumb = false
 offset = "0x43e708"
 size = "0x4"
 thumb = false
-symbol = "FUN_0043e708"
 
+symbol = "FUN_0043e708"
 [functions.FUN_0043e70c]
 offset = "0x43e70c"
 size = "0x40"
@@ -34124,8 +34123,8 @@ symbol = "FUN_0043f024"
 offset = "0x43f050"
 size = "0x8"
 thumb = false
-symbol = "FUN_0043f050"
 
+symbol = "FUN_0043f050"
 [functions.FUN_0043f058]
 offset = "0x43f058"
 size = "0x14"
@@ -35057,8 +35056,8 @@ symbol = "FUN_0044a1d0"
 offset = "0x44a204"
 size = "0x8"
 thumb = false
-symbol = "FUN_0044a204"
 
+symbol = "FUN_0044a204"
 [functions.FUN_0044a20c]
 offset = "0x44a20c"
 size = "0x74"
@@ -35762,8 +35761,8 @@ symbol = "FUN_0044ff58"
 offset = "0x44ff60"
 size = "0x4"
 thumb = false
-symbol = "FUN_0044ff60"
 
+symbol = "FUN_0044ff60"
 [functions.FUN_0044ff64]
 offset = "0x44ff64"
 size = "0x68"
@@ -35885,8 +35884,8 @@ symbol = "FUN_00450924"
 offset = "0x450930"
 size = "0x8"
 thumb = false
-symbol = "FUN_00450930"
 
+symbol = "FUN_00450930"
 [functions.FUN_00450938]
 offset = "0x450938"
 size = "0xc4"
@@ -35911,68 +35910,68 @@ thumb = false
 offset = "0x450f44"
 size = "0x8"
 thumb = false
-symbol = "FUN_00450f44"
 
+symbol = "FUN_00450f44"
 [functions.FUN_00450f4c]
 offset = "0x450f4c"
 size = "0x8"
 thumb = false
-symbol = "FUN_00450f4c"
 
+symbol = "FUN_00450f4c"
 [functions.FUN_00450f54]
 offset = "0x450f54"
 size = "0x8"
 thumb = false
-symbol = "FUN_00450f54"
 
+symbol = "FUN_00450f54"
 [functions.FUN_00450f5c]
 offset = "0x450f5c"
 size = "0x8"
 thumb = false
-symbol = "FUN_00450f5c"
 
+symbol = "FUN_00450f5c"
 [functions.FUN_00450f64]
 offset = "0x450f64"
 size = "0x8"
 thumb = false
-symbol = "FUN_00450f64"
 
+symbol = "FUN_00450f64"
 [functions.FUN_00450f6c]
 offset = "0x450f6c"
 size = "0x8"
 thumb = false
-symbol = "FUN_00450f6c"
 
+symbol = "FUN_00450f6c"
 [functions.FUN_00450f74]
 offset = "0x450f74"
 size = "0x8"
 thumb = false
-symbol = "FUN_00450f74"
 
+symbol = "FUN_00450f74"
 [functions.FUN_00450f7c]
 offset = "0x450f7c"
 size = "0x8"
 thumb = false
-symbol = "FUN_00450f7c"
 
+symbol = "FUN_00450f7c"
 [functions.FUN_00450f84]
 offset = "0x450f84"
 size = "0x8"
 thumb = false
-symbol = "FUN_00450f84"
 
+symbol = "FUN_00450f84"
 [functions.FUN_00450f8c]
 offset = "0x450f8c"
 size = "0x8"
 thumb = false
-symbol = "FUN_00450f8c"
 
+symbol = "FUN_00450f8c"
 [functions.FUN_00450f94]
 offset = "0x450f94"
 size = "0x8"
 thumb = false
-symbol = "FUN_00450f94"
 
+symbol = "FUN_00450f94"
 [functions.FUN_00450f9c]
 offset = "0x450f9c"
 size = "0xc"
@@ -35983,20 +35982,20 @@ symbol = "FUN_00450f9c"
 offset = "0x450fa8"
 size = "0x8"
 thumb = false
-symbol = "FUN_00450fa8"
 
+symbol = "FUN_00450fa8"
 [functions.FUN_00450fb0]
 offset = "0x450fb0"
 size = "0x8"
 thumb = false
-symbol = "FUN_00450fb0"
 
+symbol = "FUN_00450fb0"
 [functions.FUN_00450fb8]
 offset = "0x450fb8"
 size = "0x8"
 thumb = false
-symbol = "FUN_00450fb8"
 
+symbol = "FUN_00450fb8"
 [functions.FUN_00450fc0]
 offset = "0x450fc0"
 size = "0x27c"
@@ -36412,8 +36411,8 @@ thumb = false
 offset = "0x4579bc"
 size = "0x8"
 thumb = false
-symbol = "FUN_004579bc"
 
+symbol = "FUN_004579bc"
 [functions.FUN_00457a4c]
 offset = "0x457a4c"
 size = "0x50"
@@ -36466,8 +36465,8 @@ thumb = false
 offset = "0x457df4"
 size = "0x8"
 thumb = false
-symbol = "FUN_00457df4"
 
+symbol = "FUN_00457df4"
 [functions.FUN_00457dfc]
 offset = "0x457dfc"
 size = "0x18"
@@ -36660,20 +36659,20 @@ symbol = "FUN_0045896c"
 offset = "0x4589d8"
 size = "0x8"
 thumb = false
-symbol = "FUN_004589d8"
 
+symbol = "FUN_004589d8"
 [functions.FUN_004589e0]
 offset = "0x4589e0"
 size = "0x8"
 thumb = false
-symbol = "FUN_004589e0"
 
+symbol = "FUN_004589e0"
 [functions.FUN_004589e8]
 offset = "0x4589e8"
 size = "0x8"
 thumb = false
-symbol = "FUN_004589e8"
 
+symbol = "FUN_004589e8"
 [functions.FUN_004589f0]
 offset = "0x4589f0"
 size = "0xc0"
@@ -36765,8 +36764,8 @@ symbol = "FUN_00458e54"
 offset = "0x458e74"
 size = "0x8"
 thumb = false
-symbol = "FUN_00458e74"
 
+symbol = "FUN_00458e74"
 [functions.FUN_00458e7c]
 offset = "0x458e7c"
 size = "0x64"
@@ -36776,20 +36775,20 @@ thumb = false
 offset = "0x458ee0"
 size = "0x8"
 thumb = false
-symbol = "FUN_00458ee0"
 
+symbol = "FUN_00458ee0"
 [functions.FUN_00458ef0]
 offset = "0x458ef0"
 size = "0x8"
 thumb = false
-symbol = "FUN_00458ef0"
 
+symbol = "FUN_00458ef0"
 [functions.FUN_00458f38]
 offset = "0x458f38"
 size = "0x8"
 thumb = false
-symbol = "FUN_00458f38"
 
+symbol = "FUN_00458f38"
 [functions.FUN_00458f40]
 offset = "0x458f40"
 size = "0x40"
@@ -37457,8 +37456,8 @@ thumb = false
 offset = "0x45c090"
 size = "0x8"
 thumb = false
-symbol = "FUN_0045c090"
 
+symbol = "FUN_0045c090"
 [functions.FUN_0045c098]
 offset = "0x45c098"
 size = "0x64"
@@ -37797,20 +37796,20 @@ thumb = false
 offset = "0x45d7b8"
 size = "0x8"
 thumb = false
-symbol = "FUN_0045d7b8"
 
+symbol = "FUN_0045d7b8"
 [functions.FUN_0045d7c0]
 offset = "0x45d7c0"
 size = "0x8"
 thumb = false
-symbol = "FUN_0045d7c0"
 
+symbol = "FUN_0045d7c0"
 [functions.FUN_0045d7c8]
 offset = "0x45d7c8"
 size = "0x4"
 thumb = false
-symbol = "FUN_0045d7c8"
 
+symbol = "FUN_0045d7c8"
 [functions.FUN_0045d7cc]
 offset = "0x45d7cc"
 size = "0x58"
@@ -37907,8 +37906,8 @@ thumb = false
 offset = "0x45da50"
 size = "0x8"
 thumb = false
-symbol = "FUN_0045da50"
 
+symbol = "FUN_0045da50"
 [functions.FUN_0045da5c]
 offset = "0x45da5c"
 size = "0x9e"
@@ -38376,8 +38375,8 @@ thumb = false
 offset = "0x4605cc"
 size = "0x8"
 thumb = false
-symbol = "FUN_004605cc"
 
+symbol = "FUN_004605cc"
 [functions.FUN_004605d4]
 offset = "0x4605d4"
 size = "0x10"
@@ -38591,8 +38590,8 @@ thumb = false
 offset = "0x463ff8"
 size = "0x4"
 thumb = false
-symbol = "FUN_00463ff8"
 
+symbol = "FUN_00463ff8"
 [functions.FUN_00463ffc]
 offset = "0x463ffc"
 size = "0x10"
@@ -38916,8 +38915,8 @@ thumb = true
 offset = "0x467a04"
 size = "0x8"
 thumb = false
-symbol = "FUN_00467a04"
 
+symbol = "FUN_00467a04"
 [functions.FUN_00467a0c]
 offset = "0x467a0c"
 size = "0xf0"
@@ -39224,8 +39223,8 @@ thumb = false
 offset = "0x46a1c0"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046a1c0"
 
+symbol = "FUN_0046a1c0"
 [functions.FUN_0046a1e4]
 offset = "0x46a1e4"
 size = "0x4c"
@@ -39458,8 +39457,8 @@ symbol = "FUN_0046adcc"
 offset = "0x46adf4"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046adf4"
 
+symbol = "FUN_0046adf4"
 [functions.FUN_0046adfc]
 offset = "0x46adfc"
 size = "0x10"
@@ -39470,8 +39469,8 @@ symbol = "FUN_0046adfc"
 offset = "0x46ae0c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046ae0c"
 
+symbol = "FUN_0046ae0c"
 [functions.FUN_0046ae14]
 offset = "0x46ae14"
 size = "0x10"
@@ -39482,8 +39481,8 @@ symbol = "FUN_0046ae14"
 offset = "0x46ae24"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046ae24"
 
+symbol = "FUN_0046ae24"
 [functions.FUN_0046ae4c]
 offset = "0x46ae4c"
 size = "0x10"
@@ -39530,8 +39529,8 @@ symbol = "FUN_0046af0c"
 offset = "0x46af1c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046af1c"
 
+symbol = "FUN_0046af1c"
 [functions.FUN_0046af24]
 offset = "0x46af24"
 size = "0x14"
@@ -39572,8 +39571,8 @@ symbol = "FUN_0046af80"
 offset = "0x46af94"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046af94"
 
+symbol = "FUN_0046af94"
 [functions.FUN_0046af9c]
 offset = "0x46af9c"
 size = "0x10"
@@ -39584,8 +39583,8 @@ symbol = "FUN_0046af9c"
 offset = "0x46afac"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046afac"
 
+symbol = "FUN_0046afac"
 [functions.FUN_0046afb4]
 offset = "0x46afb4"
 size = "0x10"
@@ -39596,8 +39595,8 @@ symbol = "FUN_0046afb4"
 offset = "0x46afc4"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046afc4"
 
+symbol = "FUN_0046afc4"
 [functions.FUN_0046afcc]
 offset = "0x46afcc"
 size = "0x68"
@@ -39612,8 +39611,8 @@ thumb = false
 offset = "0x46b138"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046b138"
 
+symbol = "FUN_0046b138"
 [functions.FUN_0046b150]
 offset = "0x46b150"
 size = "0x1c"
@@ -39630,8 +39629,8 @@ symbol = "FUN_0046b16c"
 offset = "0x46b180"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046b180"
 
+symbol = "FUN_0046b180"
 [functions.FUN_0046b188]
 offset = "0x46b188"
 size = "0x10"
@@ -39684,8 +39683,8 @@ symbol = "FUN_0046b244"
 offset = "0x46b254"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046b254"
 
+symbol = "FUN_0046b254"
 [functions.FUN_0046b25c]
 offset = "0x46b25c"
 size = "0x14"
@@ -39731,8 +39730,8 @@ symbol = "FUN_0046b348"
 offset = "0x46b35c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046b35c"
 
+symbol = "FUN_0046b35c"
 [functions.FUN_0046b364]
 offset = "0x46b364"
 size = "0x20"
@@ -39743,8 +39742,8 @@ symbol = "FUN_0046b364"
 offset = "0x46b384"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046b384"
 
+symbol = "FUN_0046b384"
 [functions.FUN_0046b38c]
 offset = "0x46b38c"
 size = "0x10"
@@ -39760,26 +39759,26 @@ thumb = false
 offset = "0x46b438"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046b438"
 
+symbol = "FUN_0046b438"
 [functions.FUN_0046b440]
 offset = "0x46b440"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046b440"
 
+symbol = "FUN_0046b440"
 [functions.FUN_0046b448]
 offset = "0x46b448"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046b448"
 
+symbol = "FUN_0046b448"
 [functions.FUN_0046b450]
 offset = "0x46b450"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046b450"
 
+symbol = "FUN_0046b450"
 [functions.FUN_0046b464]
 offset = "0x46b464"
 size = "0xc0"
@@ -39800,8 +39799,8 @@ thumb = false
 offset = "0x46b62c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046b62c"
 
+symbol = "FUN_0046b62c"
 [functions.FUN_0046b634]
 offset = "0x46b634"
 size = "0x10"
@@ -39812,8 +39811,8 @@ symbol = "FUN_0046b634"
 offset = "0x46b644"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046b644"
 
+symbol = "FUN_0046b644"
 [functions.FUN_0046b64c]
 offset = "0x46b64c"
 size = "0x10"
@@ -39824,8 +39823,8 @@ symbol = "FUN_0046b64c"
 offset = "0x46b674"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046b674"
 
+symbol = "FUN_0046b674"
 [functions.FUN_0046b67c]
 offset = "0x46b67c"
 size = "0x10"
@@ -39836,8 +39835,8 @@ symbol = "FUN_0046b67c"
 offset = "0x46b68c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046b68c"
 
+symbol = "FUN_0046b68c"
 [functions.FUN_0046b694]
 offset = "0x46b694"
 size = "0x44"
@@ -39853,8 +39852,8 @@ symbol = "FUN_0046b7b8"
 offset = "0x46b7c8"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046b7c8"
 
+symbol = "FUN_0046b7c8"
 [functions.FUN_0046b7d0]
 offset = "0x46b7d0"
 size = "0x10"
@@ -39865,8 +39864,8 @@ symbol = "FUN_0046b7d0"
 offset = "0x46b7e0"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046b7e0"
 
+symbol = "FUN_0046b7e0"
 [functions.FUN_0046b7e8]
 offset = "0x46b7e8"
 size = "0x60"
@@ -39887,8 +39886,8 @@ symbol = "FUN_0046b8c4"
 offset = "0x46b8d8"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046b8d8"
 
+symbol = "FUN_0046b8d8"
 [functions.FUN_0046b8e0]
 offset = "0x46b8e0"
 size = "0x8"
@@ -39934,8 +39933,8 @@ symbol = "FUN_0046b9ec"
 offset = "0x46ba00"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046ba00"
 
+symbol = "FUN_0046ba00"
 [functions.FUN_0046ba08]
 offset = "0x46ba08"
 size = "0x24"
@@ -39946,14 +39945,14 @@ symbol = "FUN_0046ba08"
 offset = "0x46ba10"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046ba10"
 
+symbol = "FUN_0046ba10"
 [functions.FUN_0046ba18]
 offset = "0x46ba18"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046ba18"
 
+symbol = "FUN_0046ba18"
 [functions.FUN_0046ba40]
 offset = "0x46ba40"
 size = "0x10"
@@ -39970,14 +39969,14 @@ symbol = "FUN_0046ba50"
 offset = "0x46ba60"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046ba60"
 
+symbol = "FUN_0046ba60"
 [functions.FUN_0046ba68]
 offset = "0x46ba68"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046ba68"
 
+symbol = "FUN_0046ba68"
 [functions.FUN_0046ba70]
 offset = "0x46ba70"
 size = "0x10"
@@ -39988,14 +39987,14 @@ symbol = "FUN_0046ba70"
 offset = "0x46ba80"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046ba80"
 
+symbol = "FUN_0046ba80"
 [functions.FUN_0046baa0]
 offset = "0x46baa0"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046baa0"
 
+symbol = "FUN_0046baa0"
 [functions.FUN_0046baa8]
 offset = "0x46baa8"
 size = "0x24"
@@ -40006,8 +40005,8 @@ symbol = "FUN_0046baa8"
 offset = "0x46bacc"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046bacc"
 
+symbol = "FUN_0046bacc"
 [functions.FUN_0046bad4]
 offset = "0x46bad4"
 size = "0x10"
@@ -40024,8 +40023,8 @@ symbol = "FUN_0046bae4"
 offset = "0x46bb00"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046bb00"
 
+symbol = "FUN_0046bb00"
 [functions.FUN_0046bb08]
 offset = "0x46bb08"
 size = "0x44"
@@ -40035,8 +40034,8 @@ thumb = false
 offset = "0x46bb4c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046bb4c"
 
+symbol = "FUN_0046bb4c"
 [functions.FUN_0046bb54]
 offset = "0x46bb54"
 size = "0x10"
@@ -40047,8 +40046,8 @@ symbol = "FUN_0046bb54"
 offset = "0x46bb64"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046bb64"
 
+symbol = "FUN_0046bb64"
 [functions.FUN_0046bc30]
 offset = "0x46bc30"
 size = "0x1c"
@@ -40059,14 +40058,14 @@ symbol = "FUN_0046bc30"
 offset = "0x46bc4c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046bc4c"
 
+symbol = "FUN_0046bc4c"
 [functions.FUN_0046bc70]
 offset = "0x46bc70"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046bc70"
 
+symbol = "FUN_0046bc70"
 [functions.FUN_0046bc78]
 offset = "0x46bc78"
 size = "0x1c"
@@ -40077,8 +40076,8 @@ symbol = "FUN_0046bc78"
 offset = "0x46bc94"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046bc94"
 
+symbol = "FUN_0046bc94"
 [functions.FUN_0046bc9c]
 offset = "0x46bc9c"
 size = "0x10"
@@ -40107,8 +40106,8 @@ symbol = "FUN_0046bcf4"
 offset = "0x46bd2c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046bd2c"
 
+symbol = "FUN_0046bd2c"
 [functions.FUN_0046bd34]
 offset = "0x46bd34"
 size = "0x38"
@@ -40119,8 +40118,8 @@ symbol = "FUN_0046bd34"
 offset = "0x46bd6c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046bd6c"
 
+symbol = "FUN_0046bd6c"
 [functions.FUN_0046bd74]
 offset = "0x46bd74"
 size = "0x20"
@@ -40161,8 +40160,8 @@ symbol = "FUN_0046be58"
 offset = "0x46be74"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046be74"
 
+symbol = "FUN_0046be74"
 [functions.FUN_0046be7c]
 offset = "0x46be7c"
 size = "0x10"
@@ -40173,8 +40172,8 @@ symbol = "FUN_0046be7c"
 offset = "0x46be8c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046be8c"
 
+symbol = "FUN_0046be8c"
 [functions.FUN_0046be94]
 offset = "0x46be94"
 size = "0x68"
@@ -40202,8 +40201,8 @@ symbol = "FUN_0046bf50"
 offset = "0x46bf60"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046bf60"
 
+symbol = "FUN_0046bf60"
 [functions.FUN_0046bf68]
 offset = "0x46bf68"
 size = "0xc"
@@ -40237,8 +40236,8 @@ symbol = "FUN_0046c010"
 offset = "0x46c020"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046c020"
 
+symbol = "FUN_0046c020"
 [functions.FUN_0046c028]
 offset = "0x46c028"
 size = "0x10"
@@ -40249,8 +40248,8 @@ symbol = "FUN_0046c028"
 offset = "0x46c038"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046c038"
 
+symbol = "FUN_0046c038"
 [functions.FUN_0046c040]
 offset = "0x46c040"
 size = "0x10"
@@ -40261,8 +40260,8 @@ symbol = "FUN_0046c040"
 offset = "0x46c050"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046c050"
 
+symbol = "FUN_0046c050"
 [functions.FUN_0046c058]
 offset = "0x46c058"
 size = "0x28"
@@ -40795,8 +40794,8 @@ thumb = false
 offset = "0x46f1a8"
 size = "0x8"
 thumb = false
-symbol = "FUN_0046f1a8"
 
+symbol = "FUN_0046f1a8"
 [functions.FUN_0046f1b0]
 offset = "0x46f1b0"
 size = "0xe0"
@@ -40981,8 +40980,8 @@ symbol = "FUN_0047022c"
 offset = "0x47024c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0047024c"
 
+symbol = "FUN_0047024c"
 [functions.FUN_00470254]
 offset = "0x470254"
 size = "0x18"
@@ -40999,8 +40998,8 @@ symbol = "FUN_0047026c"
 offset = "0x470278"
 size = "0x8"
 thumb = false
-symbol = "FUN_00470278"
 
+symbol = "FUN_00470278"
 [functions.FUN_00470284]
 offset = "0x470284"
 size = "0x50"
@@ -41695,20 +41694,20 @@ symbol = "FUN_0047a2d0"
 offset = "0x47a2e0"
 size = "0x8"
 thumb = false
-symbol = "FUN_0047a2e0"
 
+symbol = "FUN_0047a2e0"
 [functions.FUN_0047a2e8]
 offset = "0x47a2e8"
 size = "0x8"
 thumb = false
-symbol = "FUN_0047a2e8"
 
+symbol = "FUN_0047a2e8"
 [functions.FUN_0047a2f0]
 offset = "0x47a2f0"
 size = "0x8"
 thumb = false
-symbol = "FUN_0047a2f0"
 
+symbol = "FUN_0047a2f0"
 [functions.FUN_0047a2f8]
 offset = "0x47a2f8"
 size = "0x28"
@@ -41730,14 +41729,14 @@ symbol = "FUN_0047a374"
 offset = "0x47a38c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0047a38c"
 
+symbol = "FUN_0047a38c"
 [functions.FUN_0047a394]
 offset = "0x47a394"
 size = "0x8"
 thumb = false
-symbol = "FUN_0047a394"
 
+symbol = "FUN_0047a394"
 [functions.FUN_0047a39c]
 offset = "0x47a39c"
 size = "0xc"
@@ -41803,8 +41802,8 @@ symbol = "FUN_0047ac40"
 offset = "0x47ac4c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0047ac4c"
 
+symbol = "FUN_0047ac4c"
 [functions.FUN_0047ac54]
 offset = "0x47ac54"
 size = "0x100"
@@ -41873,8 +41872,8 @@ symbol = "FUN_0047aea8"
 offset = "0x47aedc"
 size = "0x8"
 thumb = false
-symbol = "FUN_0047aedc"
 
+symbol = "FUN_0047aedc"
 [functions.FUN_0047aee4]
 offset = "0x47aee4"
 size = "0x24"
@@ -41912,14 +41911,14 @@ symbol = "FUN_0047b268"
 offset = "0x47b280"
 size = "0x8"
 thumb = false
-symbol = "FUN_0047b280"
 
+symbol = "FUN_0047b280"
 [functions.FUN_0047b288]
 offset = "0x47b288"
 size = "0x8"
 thumb = false
-symbol = "FUN_0047b288"
 
+symbol = "FUN_0047b288"
 [functions.FUN_0047b290]
 offset = "0x47b290"
 size = "0x68"
@@ -41935,8 +41934,8 @@ symbol = "FUN_0047b2f8"
 offset = "0x47b304"
 size = "0x8"
 thumb = false
-symbol = "FUN_0047b304"
 
+symbol = "FUN_0047b304"
 [functions.FUN_0047b30c]
 offset = "0x47b30c"
 size = "0x24"
@@ -41983,8 +41982,8 @@ symbol = "FUN_0047b380"
 offset = "0x47b390"
 size = "0x8"
 thumb = false
-symbol = "FUN_0047b390"
 
+symbol = "FUN_0047b390"
 [functions.FUN_0047b398]
 offset = "0x47b398"
 size = "0x18"
@@ -42001,14 +42000,14 @@ symbol = "FUN_0047b3b0"
 offset = "0x47b3bc"
 size = "0x4"
 thumb = false
-symbol = "FUN_0047b3bc"
 
+symbol = "FUN_0047b3bc"
 [functions.FUN_0047b3c0]
 offset = "0x47b3c0"
 size = "0x8"
 thumb = false
-symbol = "FUN_0047b3c0"
 
+symbol = "FUN_0047b3c0"
 [functions.FUN_0047b3c8]
 offset = "0x47b3c8"
 size = "0x38"
@@ -42055,8 +42054,8 @@ symbol = "FUN_0047b534"
 offset = "0x47b56c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0047b56c"
 
+symbol = "FUN_0047b56c"
 [functions.FUN_0047b574]
 offset = "0x47b574"
 size = "0xc"
@@ -42250,8 +42249,8 @@ symbol = "FUN_0047bb90"
 offset = "0x47bb9c"
 size = "0x4"
 thumb = false
-symbol = "FUN_0047bb9c"
 
+symbol = "FUN_0047bb9c"
 [functions.FUN_0047bba0]
 offset = "0x47bba0"
 size = "0xc"
@@ -42280,14 +42279,14 @@ symbol = "FUN_0047bbc4"
 offset = "0x47bbcc"
 size = "0x8"
 thumb = false
-symbol = "FUN_0047bbcc"
 
+symbol = "FUN_0047bbcc"
 [functions.FUN_0047bbd4]
 offset = "0x47bbd4"
 size = "0x8"
 thumb = false
-symbol = "FUN_0047bbd4"
 
+symbol = "FUN_0047bbd4"
 [functions.FUN_0047bbdc]
 offset = "0x47bbdc"
 size = "0xc"
@@ -42310,8 +42309,8 @@ symbol = "FUN_0047bbf4"
 offset = "0x47bc00"
 size = "0x8"
 thumb = false
-symbol = "FUN_0047bc00"
 
+symbol = "FUN_0047bc00"
 [functions.FUN_0047bc08]
 offset = "0x47bc08"
 size = "0x28"
@@ -42326,8 +42325,8 @@ thumb = false
 offset = "0x47bc70"
 size = "0x4"
 thumb = false
-symbol = "FUN_0047bc70"
 
+symbol = "FUN_0047bc70"
 [functions.FUN_0047bc74]
 offset = "0x47bc74"
 size = "0xc"
@@ -42393,8 +42392,8 @@ symbol = "FUN_0047be18"
 offset = "0x47be44"
 size = "0x8"
 thumb = false
-symbol = "FUN_0047be44"
 
+symbol = "FUN_0047be44"
 [functions.FUN_0047be4c]
 offset = "0x47be4c"
 size = "0x8"
@@ -42587,8 +42586,8 @@ thumb = false
 offset = "0x47d0dc"
 size = "0x4"
 thumb = false
-symbol = "FUN_0047d0dc"
 
+symbol = "FUN_0047d0dc"
 [functions.FUN_0047d0e0]
 offset = "0x47d0e0"
 size = "0x284"
@@ -42851,8 +42850,8 @@ thumb = false
 offset = "0x47f3ac"
 size = "0x8"
 thumb = false
-symbol = "FUN_0047f3ac"
 
+symbol = "FUN_0047f3ac"
 [functions.FUN_0047f3b4]
 offset = "0x47f3b4"
 size = "0x2c"
@@ -42885,8 +42884,8 @@ symbol = "FUN_0047f5b8"
 offset = "0x47f5f8"
 size = "0x8"
 thumb = false
-symbol = "FUN_0047f5f8"
 
+symbol = "FUN_0047f5f8"
 [functions.FUN_0047f600]
 offset = "0x47f600"
 size = "0xc0"
@@ -42942,8 +42941,8 @@ thumb = false
 offset = "0x47fe04"
 size = "0x8"
 thumb = false
-symbol = "FUN_0047fe04"
 
+symbol = "FUN_0047fe04"
 [functions.FUN_0047fe0c]
 offset = "0x47fe0c"
 size = "0xc0"
@@ -43000,8 +42999,8 @@ thumb = false
 offset = "0x480620"
 size = "0x4"
 thumb = false
-symbol = "FUN_00480620"
 
+symbol = "FUN_00480620"
 [functions.FUN_00480624]
 offset = "0x480624"
 size = "0x1b8"
@@ -43171,8 +43170,8 @@ thumb = false
 offset = "0x482280"
 size = "0x8"
 thumb = false
-symbol = "FUN_00482280"
 
+symbol = "FUN_00482280"
 [functions.FUN_00482288]
 offset = "0x482288"
 size = "0xac"
@@ -43228,14 +43227,14 @@ symbol = "FUN_00482494"
 offset = "0x4824a8"
 size = "0x8"
 thumb = false
-symbol = "FUN_004824a8"
 
+symbol = "FUN_004824a8"
 [functions.FUN_004824b0]
 offset = "0x4824b0"
 size = "0x8"
 thumb = false
-symbol = "FUN_004824b0"
 
+symbol = "FUN_004824b0"
 [functions.FUN_004824b8]
 offset = "0x4824b8"
 size = "0xf0"
@@ -43432,14 +43431,14 @@ thumb = false
 offset = "0x484968"
 size = "0x8"
 thumb = false
-symbol = "FUN_00484968"
 
+symbol = "FUN_00484968"
 [functions.FUN_00484970]
 offset = "0x484970"
 size = "0x8"
 thumb = false
-symbol = "FUN_00484970"
 
+symbol = "FUN_00484970"
 [functions.FUN_00484978]
 offset = "0x484978"
 size = "0xfc"
@@ -43507,8 +43506,8 @@ thumb = false
 offset = "0x485364"
 size = "0x8"
 thumb = false
-symbol = "FUN_00485364"
 
+symbol = "FUN_00485364"
 [functions.FUN_0048536c]
 offset = "0x48536c"
 size = "0x60"
@@ -44081,8 +44080,8 @@ thumb = false
 offset = "0x48cae8"
 size = "0x4"
 thumb = false
-symbol = "FUN_0048cae8"
 
+symbol = "FUN_0048cae8"
 [functions.FUN_0048caec]
 offset = "0x48caec"
 size = "0x3c"
@@ -44411,8 +44410,8 @@ symbol = "FUN_004912d4"
 offset = "0x4912e8"
 size = "0x8"
 thumb = false
-symbol = "FUN_004912e8"
 
+symbol = "FUN_004912e8"
 [functions.FUN_004912f0]
 offset = "0x4912f0"
 size = "0xe0"
@@ -44644,8 +44643,8 @@ thumb = false
 offset = "0x4956d0"
 size = "0x8"
 thumb = false
-symbol = "FUN_004956d0"
 
+symbol = "FUN_004956d0"
 [functions.FUN_004956d8]
 offset = "0x4956d8"
 size = "0x24"
@@ -44662,8 +44661,8 @@ symbol = "FUN_004956fc"
 offset = "0x49571c"
 size = "0x4"
 thumb = false
-symbol = "FUN_0049571c"
 
+symbol = "FUN_0049571c"
 [functions.FUN_00495720]
 offset = "0x495720"
 size = "0x10"
@@ -44712,8 +44711,8 @@ symbol = "FUN_00496658"
 offset = "0x496678"
 size = "0x4"
 thumb = false
-symbol = "FUN_00496678"
 
+symbol = "FUN_00496678"
 [functions.FUN_0049667c]
 offset = "0x49667c"
 size = "0x10"
@@ -44762,8 +44761,8 @@ symbol = "FUN_00496ba0"
 offset = "0x496be8"
 size = "0x4"
 thumb = false
-symbol = "FUN_00496be8"
 
+symbol = "FUN_00496be8"
 [functions.FUN_00496bec]
 offset = "0x496bec"
 size = "0x10"
@@ -44995,8 +44994,8 @@ symbol = "FUN_0049af60"
 offset = "0x49afa0"
 size = "0x4"
 thumb = false
-symbol = "FUN_0049afa0"
 
+symbol = "FUN_0049afa0"
 [functions.FUN_0049afa4]
 offset = "0x49afa4"
 size = "0x48"
@@ -45478,8 +45477,8 @@ symbol = "FUN_0049e134"
 offset = "0x49e158"
 size = "0x8"
 thumb = false
-symbol = "FUN_0049e158"
 
+symbol = "FUN_0049e158"
 [functions.FUN_0049e160]
 offset = "0x49e160"
 size = "0x50"
@@ -45624,14 +45623,14 @@ symbol = "FUN_0049e6d4"
 offset = "0x49e6e0"
 size = "0x8"
 thumb = false
-symbol = "FUN_0049e6e0"
 
+symbol = "FUN_0049e6e0"
 [functions.FUN_0049e6e8]
 offset = "0x49e6e8"
 size = "0x8"
 thumb = false
-symbol = "FUN_0049e6e8"
 
+symbol = "FUN_0049e6e8"
 [functions.FUN_0049e6f0]
 offset = "0x49e6f0"
 size = "0xc"
@@ -45697,8 +45696,8 @@ symbol = "FUN_0049ea30"
 offset = "0x49ea60"
 size = "0x8"
 thumb = false
-symbol = "FUN_0049ea60"
 
+symbol = "FUN_0049ea60"
 [functions.FUN_0049ea68]
 offset = "0x49ea68"
 size = "0x1c"
@@ -45727,8 +45726,8 @@ symbol = "FUN_0049eab4"
 offset = "0x49eac8"
 size = "0x8"
 thumb = false
-symbol = "FUN_0049eac8"
 
+symbol = "FUN_0049eac8"
 [functions.FUN_0049ead0]
 offset = "0x49ead0"
 size = "0x3c"
@@ -45779,14 +45778,14 @@ symbol = "FUN_0049ed64"
 offset = "0x49ed8c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0049ed8c"
 
+symbol = "FUN_0049ed8c"
 [functions.FUN_0049ed94]
 offset = "0x49ed94"
 size = "0x8"
 thumb = false
-symbol = "FUN_0049ed94"
 
+symbol = "FUN_0049ed94"
 [functions.FUN_0049ed9c]
 offset = "0x49ed9c"
 size = "0x14"
@@ -45863,26 +45862,26 @@ symbol = "FUN_0049eebc"
 offset = "0x49eecc"
 size = "0x8"
 thumb = false
-symbol = "FUN_0049eecc"
 
+symbol = "FUN_0049eecc"
 [functions.FUN_0049eed4]
 offset = "0x49eed4"
 size = "0x8"
 thumb = false
-symbol = "FUN_0049eed4"
 
+symbol = "FUN_0049eed4"
 [functions.FUN_0049eedc]
 offset = "0x49eedc"
 size = "0x8"
 thumb = false
-symbol = "FUN_0049eedc"
 
+symbol = "FUN_0049eedc"
 [functions.FUN_0049eee4]
 offset = "0x49eee4"
 size = "0x8"
 thumb = false
-symbol = "FUN_0049eee4"
 
+symbol = "FUN_0049eee4"
 [functions.FUN_0049eeec]
 offset = "0x49eeec"
 size = "0xc"
@@ -46078,8 +46077,8 @@ symbol = "FUN_0049f1f8"
 offset = "0x49f204"
 size = "0x8"
 thumb = false
-symbol = "FUN_0049f204"
 
+symbol = "FUN_0049f204"
 [functions.FUN_0049f20c]
 offset = "0x49f20c"
 size = "0x4c"
@@ -46101,26 +46100,26 @@ symbol = "FUN_0049f260"
 offset = "0x49f26c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0049f26c"
 
+symbol = "FUN_0049f26c"
 [functions.FUN_0049f274]
 offset = "0x49f274"
 size = "0x8"
 thumb = false
-symbol = "FUN_0049f274"
 
+symbol = "FUN_0049f274"
 [functions.FUN_0049f27c]
 offset = "0x49f27c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0049f27c"
 
+symbol = "FUN_0049f27c"
 [functions.FUN_0049f284]
 offset = "0x49f284"
 size = "0x8"
 thumb = false
-symbol = "FUN_0049f284"
 
+symbol = "FUN_0049f284"
 [functions.FUN_0049f28c]
 offset = "0x49f28c"
 size = "0xc"
@@ -46131,26 +46130,26 @@ symbol = "FUN_0049f28c"
 offset = "0x49f298"
 size = "0x8"
 thumb = false
-symbol = "FUN_0049f298"
 
+symbol = "FUN_0049f298"
 [functions.FUN_0049f2a0]
 offset = "0x49f2a0"
 size = "0x8"
 thumb = false
-symbol = "FUN_0049f2a0"
 
+symbol = "FUN_0049f2a0"
 [functions.FUN_0049f2a8]
 offset = "0x49f2a8"
 size = "0x8"
 thumb = false
-symbol = "FUN_0049f2a8"
 
+symbol = "FUN_0049f2a8"
 [functions.FUN_0049f2b0]
 offset = "0x49f2b0"
 size = "0x8"
 thumb = false
-symbol = "FUN_0049f2b0"
 
+symbol = "FUN_0049f2b0"
 [functions.FUN_0049f2b8]
 offset = "0x49f2b8"
 size = "0xc"
@@ -46161,8 +46160,8 @@ symbol = "FUN_0049f2b8"
 offset = "0x49f2c4"
 size = "0x8"
 thumb = false
-symbol = "FUN_0049f2c4"
 
+symbol = "FUN_0049f2c4"
 [functions.FUN_0049f2cc]
 offset = "0x49f2cc"
 size = "0x14"
@@ -46203,8 +46202,8 @@ symbol = "FUN_0049f348"
 offset = "0x49f350"
 size = "0x4"
 thumb = false
-symbol = "FUN_0049f350"
 
+symbol = "FUN_0049f350"
 [functions.FUN_0049f354]
 offset = "0x49f354"
 size = "0x8"
@@ -46221,8 +46220,8 @@ symbol = "FUN_0049f35c"
 offset = "0x49f37c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0049f37c"
 
+symbol = "FUN_0049f37c"
 [functions.FUN_0049f384]
 offset = "0x49f384"
 size = "0x10"
@@ -46233,20 +46232,20 @@ symbol = "FUN_0049f384"
 offset = "0x49f394"
 size = "0x8"
 thumb = false
-symbol = "FUN_0049f394"
 
+symbol = "FUN_0049f394"
 [functions.FUN_0049f39c]
 offset = "0x49f39c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0049f39c"
 
+symbol = "FUN_0049f39c"
 [functions.FUN_0049f3a4]
 offset = "0x49f3a4"
 size = "0x8"
 thumb = false
-symbol = "FUN_0049f3a4"
 
+symbol = "FUN_0049f3a4"
 [functions.FUN_0049f3ac]
 offset = "0x49f3ac"
 size = "0x34"
@@ -46257,8 +46256,8 @@ symbol = "FUN_0049f3ac"
 offset = "0x49f3e0"
 size = "0x8"
 thumb = false
-symbol = "FUN_0049f3e0"
 
+symbol = "FUN_0049f3e0"
 [functions.FUN_0049f3e8]
 offset = "0x49f3e8"
 size = "0x10"
@@ -46770,8 +46769,8 @@ thumb = false
 offset = "0x4a26a8"
 size = "0x8"
 thumb = false
-symbol = "FUN_004a26a8"
 
+symbol = "FUN_004a26a8"
 [functions.FUN_004a26b0]
 offset = "0x4a26b0"
 size = "0x11c"
@@ -47222,8 +47221,8 @@ thumb = false
 offset = "0x4a73a4"
 size = "0x4"
 thumb = false
-symbol = "FUN_004a73a4"
 
+symbol = "FUN_004a73a4"
 [functions.thunk_FUN_004a73a4]
 offset = "0x4a73a8"
 size = "0x4"
@@ -47977,32 +47976,32 @@ symbol = "FUN_004ae630"
 offset = "0x4ae648"
 size = "0x8"
 thumb = false
-symbol = "FUN_004ae648"
 
+symbol = "FUN_004ae648"
 [functions.FUN_004ae650]
 offset = "0x4ae650"
 size = "0x8"
 thumb = false
-symbol = "FUN_004ae650"
 
+symbol = "FUN_004ae650"
 [functions.FUN_004ae658]
 offset = "0x4ae658"
 size = "0x8"
 thumb = false
-symbol = "FUN_004ae658"
 
+symbol = "FUN_004ae658"
 [functions.FUN_004ae660]
 offset = "0x4ae660"
 size = "0x8"
 thumb = false
-symbol = "FUN_004ae660"
 
+symbol = "FUN_004ae660"
 [functions.FUN_004ae668]
 offset = "0x4ae668"
 size = "0x8"
 thumb = false
-symbol = "FUN_004ae668"
 
+symbol = "FUN_004ae668"
 [functions.FUN_004ae670]
 offset = "0x4ae670"
 size = "0x1c"
@@ -48037,8 +48036,8 @@ symbol = "FUN_004ae6f4"
 offset = "0x4ae700"
 size = "0x8"
 thumb = false
-symbol = "FUN_004ae700"
 
+symbol = "FUN_004ae700"
 [functions.FUN_004ae708]
 offset = "0x4ae708"
 size = "0x18"
@@ -48055,8 +48054,8 @@ symbol = "FUN_004ae720"
 offset = "0x4ae730"
 size = "0x8"
 thumb = false
-symbol = "FUN_004ae730"
 
+symbol = "FUN_004ae730"
 [functions.FUN_004ae738]
 offset = "0x4ae738"
 size = "0xc"
@@ -48067,8 +48066,8 @@ symbol = "FUN_004ae738"
 offset = "0x4ae744"
 size = "0x8"
 thumb = false
-symbol = "FUN_004ae744"
 
+symbol = "FUN_004ae744"
 [functions.FUN_004ae74c]
 offset = "0x4ae74c"
 size = "0xb0"
@@ -48084,8 +48083,8 @@ symbol = "FUN_004ae7fc"
 offset = "0x4ae81c"
 size = "0x8"
 thumb = false
-symbol = "FUN_004ae81c"
 
+symbol = "FUN_004ae81c"
 [functions.FUN_004ae824]
 offset = "0x4ae824"
 size = "0x8"
@@ -48120,8 +48119,8 @@ symbol = "FUN_004ae8d0"
 offset = "0x4ae8e4"
 size = "0x8"
 thumb = false
-symbol = "FUN_004ae8e4"
 
+symbol = "FUN_004ae8e4"
 [functions.FUN_004ae8ec]
 offset = "0x4ae8ec"
 size = "0x20"
@@ -48197,8 +48196,8 @@ symbol = "FUN_004aea3c"
 offset = "0x4aea5c"
 size = "0x8"
 thumb = false
-symbol = "FUN_004aea5c"
 
+symbol = "FUN_004aea5c"
 [functions.FUN_004aea64]
 offset = "0x4aea64"
 size = "0x20"
@@ -48219,20 +48218,20 @@ thumb = false
 offset = "0x4aeb84"
 size = "0x8"
 thumb = false
-symbol = "FUN_004aeb84"
 
+symbol = "FUN_004aeb84"
 [functions.FUN_004aeb94]
 offset = "0x4aeb94"
 size = "0x8"
 thumb = false
-symbol = "FUN_004aeb94"
 
+symbol = "FUN_004aeb94"
 [functions.FUN_004aeb9c]
 offset = "0x4aeb9c"
 size = "0x8"
 thumb = false
-symbol = "FUN_004aeb9c"
 
+symbol = "FUN_004aeb9c"
 [functions.FUN_004aeba4]
 offset = "0x4aeba4"
 size = "0x6c"
@@ -48290,20 +48289,20 @@ symbol = "FUN_004aecd8"
 offset = "0x4aecf0"
 size = "0x8"
 thumb = false
-symbol = "FUN_004aecf0"
 
+symbol = "FUN_004aecf0"
 [functions.FUN_004aecf8]
 offset = "0x4aecf8"
 size = "0x8"
 thumb = false
-symbol = "FUN_004aecf8"
 
+symbol = "FUN_004aecf8"
 [functions.FUN_004aed00]
 offset = "0x4aed00"
 size = "0x8"
 thumb = false
-symbol = "FUN_004aed00"
 
+symbol = "FUN_004aed00"
 [functions.FUN_004aed08]
 offset = "0x4aed08"
 size = "0xc"
@@ -48313,14 +48312,14 @@ thumb = false
 offset = "0x4aed14"
 size = "0x8"
 thumb = false
-symbol = "FUN_004aed14"
 
+symbol = "FUN_004aed14"
 [functions.FUN_004aed1c]
 offset = "0x4aed1c"
 size = "0x8"
 thumb = false
-symbol = "FUN_004aed1c"
 
+symbol = "FUN_004aed1c"
 [functions.FUN_004aed24]
 offset = "0x4aed24"
 size = "0x30"
@@ -48359,8 +48358,8 @@ symbol = "FUN_004aedb4"
 offset = "0x4aedbc"
 size = "0x8"
 thumb = false
-symbol = "FUN_004aedbc"
 
+symbol = "FUN_004aedbc"
 [functions.FUN_004aedc4]
 offset = "0x4aedc4"
 size = "0x70"
@@ -48376,8 +48375,8 @@ symbol = "FUN_004aee34"
 offset = "0x4aee44"
 size = "0x4"
 thumb = false
-symbol = "FUN_004aee44"
 
+symbol = "FUN_004aee44"
 [functions.FUN_004aee48]
 offset = "0x4aee48"
 size = "0x1c"
@@ -48494,26 +48493,26 @@ symbol = "FUN_004af0bc"
 offset = "0x4af0c8"
 size = "0x4"
 thumb = false
-symbol = "FUN_004af0c8"
 
+symbol = "FUN_004af0c8"
 [functions.FUN_004af0cc]
 offset = "0x4af0cc"
 size = "0x8"
 thumb = false
-symbol = "FUN_004af0cc"
 
+symbol = "FUN_004af0cc"
 [functions.FUN_004af0d4]
 offset = "0x4af0d4"
 size = "0x8"
 thumb = false
-symbol = "FUN_004af0d4"
 
+symbol = "FUN_004af0d4"
 [functions.FUN_004af0dc]
 offset = "0x4af0dc"
 size = "0x8"
 thumb = false
-symbol = "FUN_004af0dc"
 
+symbol = "FUN_004af0dc"
 [functions.FUN_004af0e4]
 offset = "0x4af0e4"
 size = "0x8"
@@ -48572,14 +48571,14 @@ symbol = "FUN_004af1a0"
 offset = "0x4af1b0"
 size = "0x8"
 thumb = false
-symbol = "FUN_004af1b0"
 
+symbol = "FUN_004af1b0"
 [functions.FUN_004af1b8]
 offset = "0x4af1b8"
 size = "0x8"
 thumb = false
-symbol = "FUN_004af1b8"
 
+symbol = "FUN_004af1b8"
 [functions.FUN_004af1c0]
 offset = "0x4af1c0"
 size = "0x8"
@@ -49432,8 +49431,8 @@ symbol = "FUN_004b6790"
 offset = "0x4b67bc"
 size = "0x4"
 thumb = false
-symbol = "FUN_004b67bc"
 
+symbol = "FUN_004b67bc"
 [functions.FUN_004b67c0]
 offset = "0x4b67c0"
 size = "0x98"
@@ -50997,14 +50996,14 @@ thumb = false
 offset = "0x4c82cc"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c82cc"
 
+symbol = "FUN_004c82cc"
 [functions.FUN_004c82d4]
 offset = "0x4c82d4"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c82d4"
 
+symbol = "FUN_004c82d4"
 [functions.FUN_004c82dc]
 offset = "0x4c82dc"
 size = "0xc"
@@ -51056,8 +51055,8 @@ symbol = "FUN_004c8428"
 offset = "0x4c8458"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c8458"
 
+symbol = "FUN_004c8458"
 [functions.FUN_004c8460]
 offset = "0x4c8460"
 size = "0xc"
@@ -51103,14 +51102,14 @@ symbol = "FUN_004c8584"
 offset = "0x4c8594"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c8594"
 
+symbol = "FUN_004c8594"
 [functions.FUN_004c859c]
 offset = "0x4c859c"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c859c"
 
+symbol = "FUN_004c859c"
 [functions.FUN_004c85a4]
 offset = "0x4c85a4"
 size = "0x80"
@@ -51126,20 +51125,20 @@ symbol = "FUN_004c8624"
 offset = "0x4c864c"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c864c"
 
+symbol = "FUN_004c864c"
 [functions.FUN_004c8654]
 offset = "0x4c8654"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c8654"
 
+symbol = "FUN_004c8654"
 [functions.FUN_004c865c]
 offset = "0x4c865c"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c865c"
 
+symbol = "FUN_004c865c"
 [functions.FUN_004c8664]
 offset = "0x4c8664"
 size = "0xc"
@@ -51280,8 +51279,8 @@ thumb = false
 offset = "0x4c88cc"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c88cc"
 
+symbol = "FUN_004c88cc"
 [functions.FUN_004c88d4]
 offset = "0x4c88d4"
 size = "0x38"
@@ -51292,8 +51291,8 @@ symbol = "FUN_004c88d4"
 offset = "0x4c890c"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c890c"
 
+symbol = "FUN_004c890c"
 [functions.FUN_004c8914]
 offset = "0x4c8914"
 size = "0x8c"
@@ -51320,14 +51319,14 @@ symbol = "FUN_004c8b38"
 offset = "0x4c8b48"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c8b48"
 
+symbol = "FUN_004c8b48"
 [functions.FUN_004c8b50]
 offset = "0x4c8b50"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c8b50"
 
+symbol = "FUN_004c8b50"
 [functions.FUN_004c8b58]
 offset = "0x4c8b58"
 size = "0x10"
@@ -51374,20 +51373,20 @@ symbol = "FUN_004c8c1c"
 offset = "0x4c8c28"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c8c28"
 
+symbol = "FUN_004c8c28"
 [functions.FUN_004c8c30]
 offset = "0x4c8c30"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c8c30"
 
+symbol = "FUN_004c8c30"
 [functions.FUN_004c8c38]
 offset = "0x4c8c38"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c8c38"
 
+symbol = "FUN_004c8c38"
 [functions.FUN_004c8c40]
 offset = "0x4c8c40"
 size = "0x10"
@@ -51398,14 +51397,14 @@ symbol = "FUN_004c8c40"
 offset = "0x4c8c54"
 size = "0x4"
 thumb = false
-symbol = "FUN_004c8c54"
 
+symbol = "FUN_004c8c54"
 [functions.FUN_004c8c58]
 offset = "0x4c8c58"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c8c58"
 
+symbol = "FUN_004c8c58"
 [functions.FUN_004c8c60]
 offset = "0x4c8c60"
 size = "0x68"
@@ -51415,14 +51414,14 @@ thumb = false
 offset = "0x4c8cc8"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c8cc8"
 
+symbol = "FUN_004c8cc8"
 [functions.FUN_004c8cd0]
 offset = "0x4c8cd0"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c8cd0"
 
+symbol = "FUN_004c8cd0"
 [functions.FUN_004c8cd8]
 offset = "0x4c8cd8"
 size = "0xc"
@@ -51457,8 +51456,8 @@ symbol = "FUN_004c8d2c"
 offset = "0x4c8d64"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c8d64"
 
+symbol = "FUN_004c8d64"
 [functions.FUN_004c8d6c]
 offset = "0x4c8d6c"
 size = "0x24"
@@ -51469,14 +51468,14 @@ symbol = "FUN_004c8d6c"
 offset = "0x4c8d90"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c8d90"
 
+symbol = "FUN_004c8d90"
 [functions.FUN_004c8d98]
 offset = "0x4c8d98"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c8d98"
 
+symbol = "FUN_004c8d98"
 [functions.FUN_004c8da0]
 offset = "0x4c8da0"
 size = "0x38"
@@ -51511,8 +51510,8 @@ symbol = "FUN_004c8e34"
 offset = "0x4c8e48"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c8e48"
 
+symbol = "FUN_004c8e48"
 [functions.FUN_004c8e50]
 offset = "0x4c8e50"
 size = "0xc"
@@ -51529,14 +51528,14 @@ symbol = "FUN_004c8e6c"
 offset = "0x4c8e90"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c8e90"
 
+symbol = "FUN_004c8e90"
 [functions.FUN_004c8ea8]
 offset = "0x4c8ea8"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c8ea8"
 
+symbol = "FUN_004c8ea8"
 [functions.FUN_004c8ed8]
 offset = "0x4c8ed8"
 size = "0x1c"
@@ -51565,14 +51564,14 @@ symbol = "FUN_004c8f3c"
 offset = "0x4c8f54"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c8f54"
 
+symbol = "FUN_004c8f54"
 [functions.FUN_004c8f74]
 offset = "0x4c8f74"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c8f74"
 
+symbol = "FUN_004c8f74"
 [functions.FUN_004c8f7c]
 offset = "0x4c8f7c"
 size = "0x1c"
@@ -51583,8 +51582,8 @@ symbol = "FUN_004c8f7c"
 offset = "0x4c8f98"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c8f98"
 
+symbol = "FUN_004c8f98"
 [functions.FUN_004c8fa0]
 offset = "0x4c8fa0"
 size = "0x1c"
@@ -51720,8 +51719,8 @@ symbol = "FUN_004c918c"
 offset = "0x4c9198"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c9198"
 
+symbol = "FUN_004c9198"
 [functions.FUN_004c91a0]
 offset = "0x4c91a0"
 size = "0x10"
@@ -51786,8 +51785,8 @@ symbol = "FUN_004c9220"
 offset = "0x4c922c"
 size = "0x8"
 thumb = false
-symbol = "FUN_004c922c"
 
+symbol = "FUN_004c922c"
 [functions.FUN_004c9234]
 offset = "0x4c9234"
 size = "0x14"
@@ -51990,8 +51989,8 @@ thumb = false
 offset = "0x4cac04"
 size = "0x4"
 thumb = false
-symbol = "FUN_004cac04"
 
+symbol = "FUN_004cac04"
 [functions.FUN_004cac08]
 offset = "0x4cac08"
 size = "0xb4"
@@ -52016,8 +52015,8 @@ thumb = false
 offset = "0x4cae44"
 size = "0x8"
 thumb = false
-symbol = "FUN_004cae44"
 
+symbol = "FUN_004cae44"
 [functions.FUN_004cae4c]
 offset = "0x4cae4c"
 size = "0x30"
@@ -52619,8 +52618,8 @@ symbol = "FUN_004d6000"
 offset = "0x4d602c"
 size = "0x8"
 thumb = false
-symbol = "FUN_004d602c"
 
+symbol = "FUN_004d602c"
 [functions.FUN_004d6034]
 offset = "0x4d6034"
 size = "0x158"
@@ -53591,8 +53590,8 @@ symbol = "FUN_004e3074"
 offset = "0x4e3090"
 size = "0x8"
 thumb = false
-symbol = "FUN_004e3090"
 
+symbol = "FUN_004e3090"
 [functions.FUN_004e30a0]
 offset = "0x4e30a0"
 size = "0x1c"
@@ -54354,8 +54353,8 @@ symbol = "FUN_004f1bfc"
 offset = "0x4f1c0c"
 size = "0x8"
 thumb = false
-symbol = "FUN_004f1c0c"
 
+symbol = "FUN_004f1c0c"
 [functions.FUN_004f1c14]
 offset = "0x4f1c14"
 size = "0x28"
@@ -54371,8 +54370,8 @@ thumb = false
 offset = "0x4f1cb0"
 size = "0x8"
 thumb = false
-symbol = "FUN_004f1cb0"
 
+symbol = "FUN_004f1cb0"
 [functions.FUN_004f1cb8]
 offset = "0x4f1cb8"
 size = "0x188"
@@ -54605,8 +54604,8 @@ symbol = "FUN_004f274c"
 offset = "0x4f2764"
 size = "0x8"
 thumb = false
-symbol = "FUN_004f2764"
 
+symbol = "FUN_004f2764"
 [functions.FUN_004f276c]
 offset = "0x4f276c"
 size = "0x1c"
@@ -54652,8 +54651,8 @@ symbol = "FUN_004f281c"
 offset = "0x4f2830"
 size = "0x4"
 thumb = false
-symbol = "FUN_004f2830"
 
+symbol = "FUN_004f2830"
 [functions.FUN_004f2834]
 offset = "0x4f2834"
 size = "0x1c"
@@ -54698,14 +54697,14 @@ thumb = false
 offset = "0x4f2970"
 size = "0x8"
 thumb = false
-symbol = "FUN_004f2970"
 
+symbol = "FUN_004f2970"
 [functions.FUN_004f2978]
 offset = "0x4f2978"
 size = "0x8"
 thumb = false
-symbol = "FUN_004f2978"
 
+symbol = "FUN_004f2978"
 [functions.FUN_004f2980]
 offset = "0x4f2980"
 size = "0x8"
@@ -54716,8 +54715,8 @@ symbol = "FUN_004f2980"
 offset = "0x4f2988"
 size = "0x8"
 thumb = false
-symbol = "FUN_004f2988"
 
+symbol = "FUN_004f2988"
 [functions.FUN_004f2990]
 offset = "0x4f2990"
 size = "0x10"
@@ -54728,14 +54727,14 @@ symbol = "FUN_004f2990"
 offset = "0x4f29a0"
 size = "0x8"
 thumb = false
-symbol = "FUN_004f29a0"
 
+symbol = "FUN_004f29a0"
 [functions.FUN_004f29a8]
 offset = "0x4f29a8"
 size = "0x8"
 thumb = false
-symbol = "FUN_004f29a8"
 
+symbol = "FUN_004f29a8"
 [functions.FUN_004f29b0]
 offset = "0x4f29b0"
 size = "0x14"
@@ -54770,8 +54769,8 @@ symbol = "FUN_004f2a00"
 offset = "0x4f2a10"
 size = "0x8"
 thumb = false
-symbol = "FUN_004f2a10"
 
+symbol = "FUN_004f2a10"
 [functions.FUN_004f2a18]
 offset = "0x4f2a18"
 size = "0x18"
@@ -54829,14 +54828,14 @@ symbol = "FUN_004f2b24"
 offset = "0x4f2b44"
 size = "0x8"
 thumb = false
-symbol = "FUN_004f2b44"
 
+symbol = "FUN_004f2b44"
 [functions.FUN_004f2b4c]
 offset = "0x4f2b4c"
 size = "0x8"
 thumb = false
-symbol = "FUN_004f2b4c"
 
+symbol = "FUN_004f2b4c"
 [functions.FUN_004f2b54]
 offset = "0x4f2b54"
 size = "0xc"
@@ -54859,14 +54858,14 @@ symbol = "FUN_004f2b6c"
 offset = "0x4f2b8c"
 size = "0x8"
 thumb = false
-symbol = "FUN_004f2b8c"
 
+symbol = "FUN_004f2b8c"
 [functions.FUN_004f2b94]
 offset = "0x4f2b94"
 size = "0x8"
 thumb = false
-symbol = "FUN_004f2b94"
 
+symbol = "FUN_004f2b94"
 [functions.FUN_004f2b9c]
 offset = "0x4f2b9c"
 size = "0xc"
@@ -54883,8 +54882,8 @@ symbol = "FUN_004f2ba8"
 offset = "0x4f2bb4"
 size = "0x8"
 thumb = false
-symbol = "FUN_004f2bb4"
 
+symbol = "FUN_004f2bb4"
 [functions.FUN_004f2bbc]
 offset = "0x4f2bbc"
 size = "0x10"
@@ -54965,8 +54964,8 @@ symbol = "FUN_004f2d80"
 offset = "0x4f2da8"
 size = "0x4"
 thumb = false
-symbol = "FUN_004f2da8"
 
+symbol = "FUN_004f2da8"
 [functions.FUN_004f2dac]
 offset = "0x4f2dac"
 size = "0x30"
@@ -55012,8 +55011,8 @@ symbol = "FUN_004f2e84"
 offset = "0x4f2e90"
 size = "0x8"
 thumb = false
-symbol = "FUN_004f2e90"
 
+symbol = "FUN_004f2e90"
 [functions.FUN_004f2e98]
 offset = "0x4f2e98"
 size = "0xc"
@@ -55631,8 +55630,8 @@ symbol = "FUN_004f80fc"
 offset = "0x4f8108"
 size = "0x4"
 thumb = false
-symbol = "FUN_004f8108"
 
+symbol = "FUN_004f8108"
 [functions.FUN_004f810c]
 offset = "0x4f810c"
 size = "0x10"
@@ -55732,8 +55731,8 @@ symbol = "FUN_004f9190"
 offset = "0x4f91a0"
 size = "0x8"
 thumb = false
-symbol = "FUN_004f91a0"
 
+symbol = "FUN_004f91a0"
 [functions.FUN_004f91a8]
 offset = "0x4f91a8"
 size = "0x48"
@@ -56297,14 +56296,14 @@ symbol = "FUN_005057a4"
 offset = "0x5057b8"
 size = "0x4"
 thumb = false
-symbol = "FUN_005057b8"
 
+symbol = "FUN_005057b8"
 [functions.FUN_005057bc]
 offset = "0x5057bc"
 size = "0x4"
 thumb = false
-symbol = "FUN_005057bc"
 
+symbol = "FUN_005057bc"
 [functions.FUN_005057c0]
 offset = "0x5057c0"
 size = "0xec"
@@ -56429,8 +56428,8 @@ thumb = false
 offset = "0x5089b0"
 size = "0x8"
 thumb = false
-symbol = "FUN_005089b0"
 
+symbol = "FUN_005089b0"
 [functions.FUN_005089b8]
 offset = "0x5089b8"
 size = "0x234"
@@ -56529,14 +56528,14 @@ thumb = false
 offset = "0x50971c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0050971c"
 
+symbol = "FUN_0050971c"
 [functions.FUN_00509724]
 offset = "0x509724"
 size = "0x4"
 thumb = false
-symbol = "FUN_00509724"
 
+symbol = "FUN_00509724"
 [functions.FUN_00509728]
 offset = "0x509728"
 size = "0xc"
@@ -56788,8 +56787,8 @@ symbol = "FUN_00509f6c"
 offset = "0x509f7c"
 size = "0x8"
 thumb = false
-symbol = "FUN_00509f7c"
 
+symbol = "FUN_00509f7c"
 [functions.FUN_00509f84]
 offset = "0x509f84"
 size = "0x20"
@@ -56943,38 +56942,38 @@ symbol = "FUN_0050a468"
 offset = "0x50a48c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0050a48c"
 
+symbol = "FUN_0050a48c"
 [functions.FUN_0050a494]
 offset = "0x50a494"
 size = "0x8"
 thumb = false
-symbol = "FUN_0050a494"
 
+symbol = "FUN_0050a494"
 [functions.FUN_0050a49c]
 offset = "0x50a49c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0050a49c"
 
+symbol = "FUN_0050a49c"
 [functions.FUN_0050a4a4]
 offset = "0x50a4a4"
 size = "0x8"
 thumb = false
-symbol = "FUN_0050a4a4"
 
+symbol = "FUN_0050a4a4"
 [functions.FUN_0050a4ac]
 offset = "0x50a4ac"
 size = "0x8"
 thumb = false
-symbol = "FUN_0050a4ac"
 
+symbol = "FUN_0050a4ac"
 [functions.FUN_0050a4b4]
 offset = "0x50a4b4"
 size = "0x8"
 thumb = false
-symbol = "FUN_0050a4b4"
 
+symbol = "FUN_0050a4b4"
 [functions.FUN_0050a4bc]
 offset = "0x50a4bc"
 size = "0x28"
@@ -56984,20 +56983,20 @@ thumb = false
 offset = "0x50a4e4"
 size = "0x8"
 thumb = false
-symbol = "FUN_0050a4e4"
 
+symbol = "FUN_0050a4e4"
 [functions.FUN_0050a4ec]
 offset = "0x50a4ec"
 size = "0x8"
 thumb = false
-symbol = "FUN_0050a4ec"
 
+symbol = "FUN_0050a4ec"
 [functions.FUN_0050a4f4]
 offset = "0x50a4f4"
 size = "0x8"
 thumb = false
-symbol = "FUN_0050a4f4"
 
+symbol = "FUN_0050a4f4"
 [functions.FUN_0050a4fc]
 offset = "0x50a4fc"
 size = "0xc"
@@ -57008,8 +57007,8 @@ symbol = "FUN_0050a4fc"
 offset = "0x50a508"
 size = "0x8"
 thumb = false
-symbol = "FUN_0050a508"
 
+symbol = "FUN_0050a508"
 [functions.FUN_0050a510]
 offset = "0x50a510"
 size = "0x1c"
@@ -57038,8 +57037,8 @@ symbol = "FUN_0050a560"
 offset = "0x50a56c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0050a56c"
 
+symbol = "FUN_0050a56c"
 [functions.FUN_0050a584]
 offset = "0x50a584"
 size = "0x38"
@@ -57129,8 +57128,8 @@ symbol = "FUN_0050a820"
 offset = "0x50a838"
 size = "0x8"
 thumb = false
-symbol = "FUN_0050a838"
 
+symbol = "FUN_0050a838"
 [functions.FUN_0050a840]
 offset = "0x50a840"
 size = "0x24"
@@ -57195,8 +57194,8 @@ symbol = "FUN_0050a91c"
 offset = "0x50a928"
 size = "0x8"
 thumb = false
-symbol = "FUN_0050a928"
 
+symbol = "FUN_0050a928"
 [functions.FUN_0050a930]
 offset = "0x50a930"
 size = "0x1c"
@@ -57212,8 +57211,8 @@ thumb = false
 offset = "0x50a984"
 size = "0x8"
 thumb = false
-symbol = "FUN_0050a984"
 
+symbol = "FUN_0050a984"
 [functions.FUN_0050a98c]
 offset = "0x50a98c"
 size = "0x18"
@@ -57229,8 +57228,8 @@ symbol = "FUN_0050a9a4"
 offset = "0x50a9b0"
 size = "0x8"
 thumb = false
-symbol = "FUN_0050a9b0"
 
+symbol = "FUN_0050a9b0"
 [functions.FUN_0050a9b8]
 offset = "0x50a9b8"
 size = "0xc"
@@ -57247,8 +57246,8 @@ symbol = "FUN_0050a9c4"
 offset = "0x50a9d0"
 size = "0x8"
 thumb = false
-symbol = "FUN_0050a9d0"
 
+symbol = "FUN_0050a9d0"
 [functions.FUN_0050a9d8]
 offset = "0x50a9d8"
 size = "0xc"
@@ -57265,8 +57264,8 @@ symbol = "FUN_0050a9e4"
 offset = "0x50a9f0"
 size = "0x8"
 thumb = false
-symbol = "FUN_0050a9f0"
 
+symbol = "FUN_0050a9f0"
 [functions.FUN_0050a9f8]
 offset = "0x50a9f8"
 size = "0x40"
@@ -57316,8 +57315,8 @@ symbol = "FUN_0050ab38"
 offset = "0x50ab40"
 size = "0x4"
 thumb = false
-symbol = "FUN_0050ab40"
 
+symbol = "FUN_0050ab40"
 [functions.FUN_0050ab44]
 offset = "0x50ab44"
 size = "0x24"
@@ -57328,14 +57327,14 @@ symbol = "FUN_0050ab44"
 offset = "0x50ab68"
 size = "0x8"
 thumb = false
-symbol = "FUN_0050ab68"
 
+symbol = "FUN_0050ab68"
 [functions.FUN_0050ab70]
 offset = "0x50ab70"
 size = "0x8"
 thumb = false
-symbol = "FUN_0050ab70"
 
+symbol = "FUN_0050ab70"
 [functions.FUN_0050ab78]
 offset = "0x50ab78"
 size = "0x8"
@@ -57352,8 +57351,8 @@ symbol = "FUN_0050ab80"
 offset = "0x50ab8c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0050ab8c"
 
+symbol = "FUN_0050ab8c"
 [functions.FUN_0050ab94]
 offset = "0x50ab94"
 size = "0x8"
@@ -57382,8 +57381,8 @@ symbol = "FUN_0050abdc"
 offset = "0x50abe8"
 size = "0x8"
 thumb = false
-symbol = "FUN_0050abe8"
 
+symbol = "FUN_0050abe8"
 [functions.FUN_0050abf0]
 offset = "0x50abf0"
 size = "0xc"
@@ -57568,8 +57567,8 @@ symbol = "FUN_0050b014"
 offset = "0x50b01c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0050b01c"
 
+symbol = "FUN_0050b01c"
 [functions.FUN_0050b024]
 offset = "0x50b024"
 size = "0x8"
@@ -57580,8 +57579,8 @@ symbol = "FUN_0050b024"
 offset = "0x50b02c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0050b02c"
 
+symbol = "FUN_0050b02c"
 [functions.FUN_0050b034]
 offset = "0x50b034"
 size = "0x34"
@@ -57602,14 +57601,14 @@ symbol = "FUN_0050b0b4"
 offset = "0x50b0d8"
 size = "0x4"
 thumb = false
-symbol = "FUN_0050b0d8"
 
+symbol = "FUN_0050b0d8"
 [functions.FUN_0050b0dc]
 offset = "0x50b0dc"
 size = "0x4"
 thumb = false
-symbol = "FUN_0050b0dc"
 
+symbol = "FUN_0050b0dc"
 [functions.FUN_0050b0e0]
 offset = "0x50b0e0"
 size = "0x24"
@@ -57847,8 +57846,8 @@ symbol = "FUN_0050c9a8"
 offset = "0x50ca8c"
 size = "0x4"
 thumb = false
-symbol = "FUN_0050ca8c"
 
+symbol = "FUN_0050ca8c"
 [functions.FUN_0050ca90]
 offset = "0x50ca90"
 size = "0x48"
@@ -57961,8 +57960,8 @@ thumb = false
 offset = "0x50f410"
 size = "0x4"
 thumb = false
-symbol = "FUN_0050f410"
 
+symbol = "FUN_0050f410"
 [functions.FUN_0050f414]
 offset = "0x50f414"
 size = "0x22c"
@@ -58257,20 +58256,20 @@ symbol = "FUN_005140d4"
 offset = "0x5140ec"
 size = "0x8"
 thumb = false
-symbol = "FUN_005140ec"
 
+symbol = "FUN_005140ec"
 [functions.FUN_005140f4]
 offset = "0x5140f4"
 size = "0x8"
 thumb = false
-symbol = "FUN_005140f4"
 
+symbol = "FUN_005140f4"
 [functions.FUN_005140fc]
 offset = "0x5140fc"
 size = "0x8"
 thumb = false
-symbol = "FUN_005140fc"
 
+symbol = "FUN_005140fc"
 [functions.FUN_00514104]
 offset = "0x514104"
 size = "0x58"
@@ -58286,8 +58285,8 @@ symbol = "FUN_0051415c"
 offset = "0x514168"
 size = "0x8"
 thumb = false
-symbol = "FUN_00514168"
 
+symbol = "FUN_00514168"
 [functions.FUN_00514170]
 offset = "0x514170"
 size = "0x10"
@@ -58409,8 +58408,8 @@ symbol = "FUN_00514428"
 offset = "0x51446c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0051446c"
 
+symbol = "FUN_0051446c"
 [functions.FUN_00514474]
 offset = "0x514474"
 size = "0x14"
@@ -58439,14 +58438,14 @@ symbol = "FUN_005144a8"
 offset = "0x5144b0"
 size = "0x8"
 thumb = false
-symbol = "FUN_005144b0"
 
+symbol = "FUN_005144b0"
 [functions.FUN_005144b8]
 offset = "0x5144b8"
 size = "0x8"
 thumb = false
-symbol = "FUN_005144b8"
 
+symbol = "FUN_005144b8"
 [functions.FUN_005144c0]
 offset = "0x5144c0"
 size = "0x14"
@@ -58573,8 +58572,8 @@ symbol = "FUN_00514948"
 offset = "0x514960"
 size = "0x8"
 thumb = false
-symbol = "FUN_00514960"
 
+symbol = "FUN_00514960"
 [functions.FUN_00514974]
 offset = "0x514974"
 size = "0xc"
@@ -58591,20 +58590,20 @@ symbol = "FUN_00514980"
 offset = "0x514998"
 size = "0x4"
 thumb = false
-symbol = "FUN_00514998"
 
+symbol = "FUN_00514998"
 [functions.FUN_0051499c]
 offset = "0x51499c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0051499c"
 
+symbol = "FUN_0051499c"
 [functions.FUN_005149a4]
 offset = "0x5149a4"
 size = "0x8"
 thumb = false
-symbol = "FUN_005149a4"
 
+symbol = "FUN_005149a4"
 [functions.FUN_005149ac]
 offset = "0x5149ac"
 size = "0x10"
@@ -58703,14 +58702,14 @@ thumb = false
 offset = "0x514b70"
 size = "0x8"
 thumb = false
-symbol = "FUN_00514b70"
 
+symbol = "FUN_00514b70"
 [functions.FUN_00514b78]
 offset = "0x514b78"
 size = "0x8"
 thumb = false
-symbol = "FUN_00514b78"
 
+symbol = "FUN_00514b78"
 [functions.FUN_00514b80]
 offset = "0x514b80"
 size = "0xc"
@@ -58721,20 +58720,20 @@ symbol = "FUN_00514b80"
 offset = "0x514b8c"
 size = "0x8"
 thumb = false
-symbol = "FUN_00514b8c"
 
+symbol = "FUN_00514b8c"
 [functions.FUN_00514b94]
 offset = "0x514b94"
 size = "0x4"
 thumb = false
-symbol = "FUN_00514b94"
 
+symbol = "FUN_00514b94"
 [functions.FUN_00514b98]
 offset = "0x514b98"
 size = "0x8"
 thumb = false
-symbol = "FUN_00514b98"
 
+symbol = "FUN_00514b98"
 [functions.FUN_00514ba0]
 offset = "0x514ba0"
 size = "0xc"
@@ -58745,20 +58744,20 @@ symbol = "FUN_00514ba0"
 offset = "0x514bac"
 size = "0x8"
 thumb = false
-symbol = "FUN_00514bac"
 
+symbol = "FUN_00514bac"
 [functions.FUN_00514bb4]
 offset = "0x514bb4"
 size = "0x8"
 thumb = false
-symbol = "FUN_00514bb4"
 
+symbol = "FUN_00514bb4"
 [functions.FUN_00514bbc]
 offset = "0x514bbc"
 size = "0x4"
 thumb = false
-symbol = "FUN_00514bbc"
 
+symbol = "FUN_00514bbc"
 [functions.FUN_00514bc0]
 offset = "0x514bc0"
 size = "0xc"
@@ -59021,26 +59020,26 @@ symbol = "FUN_0051557c"
 offset = "0x51558c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0051558c"
 
+symbol = "FUN_0051558c"
 [functions.FUN_00515594]
 offset = "0x515594"
 size = "0x8"
 thumb = false
-symbol = "FUN_00515594"
 
+symbol = "FUN_00515594"
 [functions.FUN_0051559c]
 offset = "0x51559c"
 size = "0x4"
 thumb = false
-symbol = "FUN_0051559c"
 
+symbol = "FUN_0051559c"
 [functions.FUN_005155a0]
 offset = "0x5155a0"
 size = "0x8"
 thumb = false
-symbol = "FUN_005155a0"
 
+symbol = "FUN_005155a0"
 [functions.FUN_005155a8]
 offset = "0x5155a8"
 size = "0xc"
@@ -61743,8 +61742,8 @@ thumb = false
 offset = "0x537150"
 size = "0x8"
 thumb = false
-symbol = "FUN_00537150"
 
+symbol = "FUN_00537150"
 [functions.FUN_00537158]
 offset = "0x537158"
 size = "0x78"
@@ -62113,8 +62112,8 @@ symbol = "FUN_0053b4d0"
 offset = "0x53b4ec"
 size = "0x8"
 thumb = false
-symbol = "FUN_0053b4ec"
 
+symbol = "FUN_0053b4ec"
 [functions.FUN_0053b534]
 offset = "0x53b534"
 size = "0x10"
@@ -62125,38 +62124,38 @@ symbol = "FUN_0053b534"
 offset = "0x53b548"
 size = "0x8"
 thumb = false
-symbol = "FUN_0053b548"
 
+symbol = "FUN_0053b548"
 [functions.FUN_0053b550]
 offset = "0x53b550"
 size = "0x8"
 thumb = false
-symbol = "FUN_0053b550"
 
+symbol = "FUN_0053b550"
 [functions.FUN_0053b558]
 offset = "0x53b558"
 size = "0x8"
 thumb = false
-symbol = "FUN_0053b558"
 
+symbol = "FUN_0053b558"
 [functions.FUN_0053b560]
 offset = "0x53b560"
 size = "0x8"
 thumb = false
-symbol = "FUN_0053b560"
 
+symbol = "FUN_0053b560"
 [functions.FUN_0053b568]
 offset = "0x53b568"
 size = "0x8"
 thumb = false
-symbol = "FUN_0053b568"
 
+symbol = "FUN_0053b568"
 [functions.FUN_0053b570]
 offset = "0x53b570"
 size = "0x8"
 thumb = false
-symbol = "FUN_0053b570"
 
+symbol = "FUN_0053b570"
 [functions.FUN_0053b578]
 offset = "0x53b578"
 size = "0x18"
@@ -62208,8 +62207,8 @@ symbol = "FUN_0053b794"
 offset = "0x53b7e0"
 size = "0x8"
 thumb = false
-symbol = "FUN_0053b7e0"
 
+symbol = "FUN_0053b7e0"
 [functions.FUN_0053b7e8]
 offset = "0x53b7e8"
 size = "0xc"
@@ -62226,8 +62225,8 @@ symbol = "FUN_0053b7f4"
 offset = "0x53b888"
 size = "0x8"
 thumb = false
-symbol = "FUN_0053b888"
 
+symbol = "FUN_0053b888"
 [functions.FUN_0053b91c]
 offset = "0x53b91c"
 size = "0xc"
@@ -62250,14 +62249,14 @@ symbol = "FUN_0053b958"
 offset = "0x53b960"
 size = "0x4"
 thumb = false
-symbol = "FUN_0053b960"
 
+symbol = "FUN_0053b960"
 [functions.FUN_0053b964]
 offset = "0x53b964"
 size = "0x8"
 thumb = false
-symbol = "FUN_0053b964"
 
+symbol = "FUN_0053b964"
 [functions.FUN_0053b96c]
 offset = "0x53b96c"
 size = "0x38"
@@ -62328,14 +62327,14 @@ symbol = "FUN_0053bc70"
 offset = "0x53bcf0"
 size = "0x8"
 thumb = false
-symbol = "FUN_0053bcf0"
 
+symbol = "FUN_0053bcf0"
 [functions.FUN_0053bcf8]
 offset = "0x53bcf8"
 size = "0x8"
 thumb = false
-symbol = "FUN_0053bcf8"
 
+symbol = "FUN_0053bcf8"
 [functions.FUN_0053bd00]
 offset = "0x53bd00"
 size = "0x10"
@@ -62358,8 +62357,8 @@ symbol = "FUN_0053bd1c"
 offset = "0x53bd3c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0053bd3c"
 
+symbol = "FUN_0053bd3c"
 [functions.FUN_0053bd4c]
 offset = "0x53bd4c"
 size = "0x10"
@@ -62418,20 +62417,20 @@ symbol = "FUN_0053c010"
 offset = "0x53c028"
 size = "0x8"
 thumb = false
-symbol = "FUN_0053c028"
 
+symbol = "FUN_0053c028"
 [functions.FUN_0053c030]
 offset = "0x53c030"
 size = "0x8"
 thumb = false
-symbol = "FUN_0053c030"
 
+symbol = "FUN_0053c030"
 [functions.FUN_0053c038]
 offset = "0x53c038"
 size = "0x8"
 thumb = false
-symbol = "FUN_0053c038"
 
+symbol = "FUN_0053c038"
 [functions.FUN_0053c060]
 offset = "0x53c060"
 size = "0x5c"
@@ -62601,8 +62600,8 @@ symbol = "FUN_0053cd0c"
 offset = "0x53cd1c"
 size = "0x8"
 thumb = false
-symbol = "FUN_0053cd1c"
 
+symbol = "FUN_0053cd1c"
 [functions.FUN_0053cd2c]
 offset = "0x53cd2c"
 size = "0x10"
@@ -62654,8 +62653,8 @@ symbol = "FUN_0053d1b8"
 offset = "0x53d1c8"
 size = "0x4"
 thumb = false
-symbol = "FUN_0053d1c8"
 
+symbol = "FUN_0053d1c8"
 [functions.FUN_0053d1cc]
 offset = "0x53d1cc"
 size = "0x10"
@@ -62696,8 +62695,8 @@ symbol = "FUN_0053d36c"
 offset = "0x53d37c"
 size = "0x4"
 thumb = false
-symbol = "FUN_0053d37c"
 
+symbol = "FUN_0053d37c"
 [functions.FUN_0053d380]
 offset = "0x53d380"
 size = "0x10"
@@ -62708,8 +62707,8 @@ symbol = "FUN_0053d380"
 offset = "0x53d390"
 size = "0x4"
 thumb = false
-symbol = "FUN_0053d390"
 
+symbol = "FUN_0053d390"
 [functions.FUN_0053d394]
 offset = "0x53d394"
 size = "0x10"
@@ -62767,8 +62766,8 @@ symbol = "FUN_0053d668"
 offset = "0x53d6a4"
 size = "0x8"
 thumb = false
-symbol = "FUN_0053d6a4"
 
+symbol = "FUN_0053d6a4"
 [functions.FUN_0053d6b0]
 offset = "0x53d6b0"
 size = "0x10"
@@ -62779,8 +62778,8 @@ symbol = "FUN_0053d6b0"
 offset = "0x53d6c0"
 size = "0x4"
 thumb = false
-symbol = "FUN_0053d6c0"
 
+symbol = "FUN_0053d6c0"
 [functions.FUN_0053d6c4]
 offset = "0x53d6c4"
 size = "0x24"
@@ -63198,8 +63197,8 @@ symbol = "FUN_0053ea48"
 offset = "0x53ea58"
 size = "0x4"
 thumb = false
-symbol = "FUN_0053ea58"
 
+symbol = "FUN_0053ea58"
 [functions.FUN_0053ea80]
 offset = "0x53ea80"
 size = "0xc"
@@ -63216,8 +63215,8 @@ symbol = "FUN_0053ea98"
 offset = "0x53eaa8"
 size = "0x4"
 thumb = false
-symbol = "FUN_0053eaa8"
 
+symbol = "FUN_0053eaa8"
 [functions.FUN_0053eaec]
 offset = "0x53eaec"
 size = "0x10"
@@ -63244,8 +63243,8 @@ symbol = "FUN_0053ec38"
 offset = "0x53ec58"
 size = "0x8"
 thumb = false
-symbol = "FUN_0053ec58"
 
+symbol = "FUN_0053ec58"
 [functions.FUN_0053ec60]
 offset = "0x53ec60"
 size = "0x18"
@@ -63383,8 +63382,8 @@ thumb = false
 offset = "0x53f384"
 size = "0x8"
 thumb = false
-symbol = "FUN_0053f384"
 
+symbol = "FUN_0053f384"
 [functions.FUN_0053f38c]
 offset = "0x53f38c"
 size = "0x18"
@@ -63606,8 +63605,8 @@ symbol = "thunk_FUN_00540ca0"
 offset = "0x540c3c"
 size = "0x8"
 thumb = false
-symbol = "FUN_00540c3c"
 
+symbol = "FUN_00540c3c"
 [functions.FUN_00540c44]
 offset = "0x540c44"
 size = "0x18"
@@ -63658,8 +63657,8 @@ symbol = "FUN_00540dc8"
 offset = "0x540e08"
 size = "0x8"
 thumb = false
-symbol = "FUN_00540e08"
 
+symbol = "FUN_00540e08"
 [functions.FUN_00540e28]
 offset = "0x540e28"
 size = "0x44"
@@ -63839,8 +63838,8 @@ symbol = "FUN_00541734"
 offset = "0x541744"
 size = "0x8"
 thumb = false
-symbol = "FUN_00541744"
 
+symbol = "FUN_00541744"
 [functions.thunk_FUN_00541734]
 offset = "0x54174c"
 size = "0x4"
@@ -63857,8 +63856,8 @@ symbol = "FUN_00541750"
 offset = "0x5417b4"
 size = "0x8"
 thumb = false
-symbol = "FUN_005417b4"
 
+symbol = "FUN_005417b4"
 [functions.FUN_005417bc]
 offset = "0x5417bc"
 size = "0x2c"
@@ -64022,14 +64021,14 @@ thumb = false
 offset = "0x542034"
 size = "0x4"
 thumb = false
-symbol = "FUN_00542034"
 
+symbol = "FUN_00542034"
 [functions.FUN_00542038]
 offset = "0x542038"
 size = "0x4"
 thumb = false
-symbol = "FUN_00542038"
 
+symbol = "FUN_00542038"
 [functions.FUN_0054203c]
 offset = "0x54203c"
 size = "0x28"

@@ -39,6 +39,8 @@ for f in "$SRC"/arm/*.c; do
   # the vldr/vstr double accessors are returned in d0 only with the hard ABI
   if [ "$(basename "$f")" = accessors_a2v.c ]; then
     compile "$CC" "${CFLAGS/-mfloat-abi=softfp/-mfloat-abi=hard}" "$f" "$OUT/arm"
+  elif [ "$(basename "$f")" = accessors_a2m.c ]; then
+    compile "$CC" "${CFLAGS/-mfpu=vfpv3/-mfpu=neon}" "$f" "$OUT/arm"
   else
     compile "$CC" "$CFLAGS" "$f" "$OUT/arm"
   fi
