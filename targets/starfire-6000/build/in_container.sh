@@ -41,6 +41,7 @@ for f in "$SRC"/arm/*.c; do
   case "$(basename "$f")" in
     accessors_a2v.c) add "$CC" "${CFLAGS/-mfloat-abi=softfp/-mfloat-abi=hard}" "$f" "$OUT/arm" ;;
     accessors_a2m.c) add "$CC" "${CFLAGS/-mfpu=vfpv3/-mfpu=neon}" "$f" "$OUT/arm" ;;
+    logic_w6.c)     add "$CC" "${CFLAGS/-mfpu=vfpv3/-mfpu=neon}" "$f" "$OUT/arm" ;;
     *)               add "$CC" "$CFLAGS" "$f" "$OUT/arm" ;;
   esac
 done
