@@ -26,6 +26,9 @@ SF1/SF2/RTK accuracy-tier paywall and give farmers a repairable guidance stack.
 
 ## Where things live
 - **Your workspace (this repo)** mirrors `pax186:/scratch/opendeere/repo`.
+- **Node environment**: read `docs/CHEATSHEET.md` — exact paths for reference images,
+  Ghidra, JDK, podman, GLM endpoint, and the commands you'll use constantly.
+  Do NOT rediscover the environment; the cheat sheet is authoritative.
 - **On the node** (`pax186`, 96 cores / 800G / 48h): `/scratch/opendeere/`
   - `ref/` — reference firmware image (READ-ONLY, sha256 in `targets/starfire-6000/MANIFEST.md`)
   - `tools/` — Ghidra 11.4.2 + Temurin JDK 21 (check `setup.log`)
