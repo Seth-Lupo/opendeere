@@ -82,6 +82,14 @@ function names, never one per subagent.
 - **Subagents compact every ~4 turns** if they read whole decompilations — the brief must cap
   reads (decomp excerpt ≤150 lines, `asm_diff.py NAME max_lines`) and forbid catting whole files.
 
+### Worker efficiency (measured 2026-12-28: 24 of 32 min per worker was wasted)
+- Give every subagent its OWN iso dir (`ISO_DIR=/tmp/opencode/w4/wNNiso`); two subagents sharing one
+  tree clobber each other's objects (iso checks ballooned to ~7 min). `iso_wave.sh` now flocks per tree.
+- `iso_wave.sh` does ONE build + one compare pass (tools/wave_check.py, ~30 s for 12 functions).
+  Do not run `check.py --function` per function - each call is a full rebuild.
+- Poll background work with `sleep 30`..`60`, never 150-240 s; a whole iso check finishes in ~1 min.
+- One wave = one subagent turn; when it reports MATCHED, release + commit and dispatch the next.
+
 ## Hard rules
 - Byte-identical is the only success. No refactors, no "improvements".
 - Never edit: `ref/`, `check.py`, `TOOLCHAIN.md`, `MANIFEST.md`.
