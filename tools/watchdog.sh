@@ -79,9 +79,9 @@ nudge() {  # TUI nudge (may sit queued while the parent is in a Task call)
   tmux has-session -t megaswarm 2>/dev/null && { tmux send-keys -t megaswarm "$1" Enter; log "NUDGED: ${1:0:160}"; }
 }
 
-inject() {  # $1 = message; runs a turn in the parent session from the CLI (works even while the TUI is blocked in a Task call)
+inject() {  # $1 = message, $2 = min seconds between injections (default INJECT_EVERY); runs a turn in the parent session from the CLI
   local now=$(date +%s)
-  [ $((now - LAST_INJECT)) -lt $INJECT_EVERY ] && { log "inject suppressed (rate limit)"; return 0; }
+  [ $((now - LAST_INJECT)) -lt "${2:-$INJECT_EVERY}" ] && { log "inject suppressed (rate limit)"; return 0; }
   local par=$(session_stats | cut -d" " -f1)
   [ "$par" = "none" ] && return 0
   LAST_INJECT=$now
@@ -140,7 +140,10 @@ while true; do
   # 4/5. parent trapped or fan-out collapsed
   read -r par pidle active children < <(session_stats)
   if [ "$par" != "none" ]; then
-    if awk -v a="$pidle" -v b="$PARENT_IDLE" 'BEGIN{exit !(a>b)}'; then
+    if [ "${active:-0}" -eq 0 ] && awk -v a="$pidle" -v b=20 'BEGIN{exit !(a>b)}'; then
+      log "ALL IDLE: parent idle ${pidle%.*} min, no active subagents -> injecting continue"
+      inject "OPERATOR WATCHDOG $(date -Is): all subagents have finished and nothing is running. Verify and commit the last wave (one batched wave_check per wave, journal each release with the real --function name), then immediately dispatch the next wave: 5 one-wave subagents (10 functions each, disjoint shares, own logic_wN.c and iso dirs under /tmp/opencode/wK/), and keep dispatching until the catalog is exhausted. Orphans needing re-transcription: $(orphans). GLM job handoff is due: if requests fail, journal BLOCKED with the time and retry every few minutes." 1800
+    elif awk -v a="$pidle" -v b="$PARENT_IDLE" 'BEGIN{exit !(a>b)}'; then
       log "PARENT TRAPPED: no parent turn for ${pidle%.*} min, $active of $children subagents still active -> injecting re-fan-out"
       inject "OPERATOR WATCHDOG $(date -Is): you have had no turn for ${pidle%.*} min because a Task call (subagent) never returned; $active of $children subagents are still active. Do NOT wait on long-running subagents. Re-fan-out NOW in parallel: spawn 5 fresh general subagents, each transcribing exactly ONE wave (10 functions) with the proven loop (asmgen -> iso_wave.sh -> wave_check -> journal release with the real --function name -> commit) over DISJOINT shares of the remaining functions (index mod 5), each with its own logic_wN.c and logs under /tmp/opencode/wK/, then dispatch the next wave yourself when they return. Orphans needing re-transcription (latest verdict not MATCHED): $(orphans). GLM job handoff is due: if requests fail, journal BLOCKED with the time and retry every few minutes."
     elif [ "$active" -lt "$MIN_WORKERS" ] && [ "$children" -ge 2 ] && [ "${turns:-0}" -gt 3 ]; then
