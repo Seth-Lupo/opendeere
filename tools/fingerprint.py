@@ -21,9 +21,10 @@ CONTAINER = "localhost/opendeere-toolchain:latest"
 
 FLAGSETS = {
     "a9-softfp-Os": "-mcpu=cortex-a9 -marm -mfpu=vfpv3 -mfloat-abi=softfp -Os",
+    "a9-softfp-O1": "-mcpu=cortex-a9 -marm -mfpu=vfpv3 -mfloat-abi=softfp -O1",
     "a9-softfp-O2": "-mcpu=cortex-a9 -marm -mfpu=vfpv3 -mfloat-abi=softfp -O2",
-    "a9-hard-Os":   "-mcpu=cortex-a9 -marm -mfpu=vfpv3-d16 -mfloat-abi=hard -Os",
-    "v7-softfp-Os": "-march=armv7-a -marm -mfpu=vfpv3 -mfloat-abi=softfp -Os",
+    "a9-softfp-O3": "-mcpu=cortex-a9 -marm -mfpu=vfpv3 -mfloat-abi=softfp -O3",
+    "a9-softfp-Oz": "-mcpu=cortex-a9 -marm -mfpu=vfpv3 -mfloat-abi=softfp -Oz",
     "v5-soft-Os":   "-mcpu=arm926ej-s -marm -msoft-float -Os",
     "v5-soft-O2":   "-mcpu=arm926ej-s -marm -msoft-float -O2",
 }
