@@ -109,26 +109,32 @@ def transcribe(off, size):
     return r.returncode == 0, r.stdout, (r.stderr or "").strip().splitlines()[-1:] or [""]
 
 
-ISO = "/scratch/opendeere/iso-auto"
+ISO = "/scratch/opendeere/iso-auto"     # last commit
+ISOW = "/scratch/opendeere/iso-auto-wt"  # working tree (fallback when HEAD does not link)
 
 
-def refresh_iso():
-    """Rebuild the iso tree from the last commit (independent of the swarm's WIP in the main tree)."""
-    os.makedirs(ISO, exist_ok=True)
+def refresh_iso(iso=ISO, worktree=False):
+    """Rebuild an iso tree from the last commit (or the working tree), independent of the swarm's WIP builds."""
+    os.makedirs(iso, exist_ok=True)
     import glob as _glob
-    for f in _glob.glob(os.path.join(ISO, "targets/starfire-6000/src/arm/logic_auto*.c")):
+    for f in _glob.glob(os.path.join(iso, "targets/starfire-6000/src/arm/logic_auto*.c")):
         os.remove(f)  # uncommitted wave files from earlier waves must not leak into this build
-    subprocess.run("cd %s && git archive HEAD | tar -x -C %s" % (REPO, ISO), shell=True, check=True,
-                   capture_output=True, timeout=600)
+    if worktree:
+        subprocess.run("cd %s && git ls-files -z targets/starfire-6000 tools | rsync -0 -a --delete-excluded "
+                       "--exclude=out/ --exclude=*.o --files-from=- . %s" % (REPO, iso), shell=True, check=True,
+                       capture_output=True, timeout=600)
+    else:
+        subprocess.run("cd %s && git archive HEAD | tar -x -C %s" % (REPO, iso), shell=True, check=True,
+                       capture_output=True, timeout=600)
 
 
-def verify(names, src_file):
-    """Build+compare inside the iso tree; returns verdicts and the new report rows."""
-    os.makedirs(os.path.join(ISO, "out"), exist_ok=True)
-    shutil.copy(os.path.join(REPO, src_file), os.path.join(ISO, src_file))
-    rep = os.path.join(ISO, "out", "reports.jsonl")
+def verify(names, src_file, iso=ISO):
+    """Build+compare inside an iso tree; returns verdicts, the new report rows and the build output."""
+    os.makedirs(os.path.join(iso, "out"), exist_ok=True)
+    shutil.copy(os.path.join(REPO, src_file), os.path.join(iso, src_file))
+    rep = os.path.join(iso, "out", "reports.jsonl")
     before = os.path.getsize(rep) if os.path.exists(rep) else 0
-    r = subprocess.run([sys.executable, "tools/wave_check.py"] + names, cwd=ISO, env=ENV,
+    r = subprocess.run([sys.executable, "tools/wave_check.py"] + names, cwd=iso, env=ENV,
                        capture_output=True, text=True, timeout=1500)
     verdicts = {}
     for ln in (r.stdout + r.stderr).splitlines():
@@ -164,6 +170,13 @@ def commit(msg, paths):
         log("git commit failed: %s" % r.stderr.strip()[-200:])
 
 
+def release(names):
+    claims = load_claims()
+    for n in names:
+        claims.pop(n, None)
+    save_claims(claims)
+
+
 def cleanup_stale():
     """Drop this driver's leftover claims and uncommitted wave files (a previous run may have been killed)."""
     claims = load_claims()
@@ -176,6 +189,10 @@ def cleanup_stale():
                        capture_output=True, text=True, env=ENV, timeout=60)
     tracked = set(r.stdout.split())
     import glob as _glob
+    if r.returncode != 0 or not tracked:  # never delete when git could not tell us what is committed
+        log("cleanup: git ls-files unavailable (%s); keeping all wave files" % r.stderr.strip()[-120:])
+        return []
+
     removed = 0
     pending = []
     for f in _glob.glob("targets/starfire-6000/src/arm/logic_auto*.c"):
@@ -206,6 +223,7 @@ def main():
     existing = [int(m.group(1)) for f in _glob.glob("targets/starfire-6000/src/arm/logic_auto*.c")
                 for m in [re.search(r"logic_auto(\d+)\.c$", f)] if m]
     pending = cleanup_stale()
+    fails = 0
     idx = max(existing) if existing else 0   # file names never repeat across runs
     wave = 0
     total = 0
@@ -255,27 +273,40 @@ def main():
             f.write("\n")
         refresh_iso()
         verdicts, rows, out = verify(names, wave_dir_file)
+        if not verdicts:  # HEAD itself does not link (e.g. duplicate definitions mid-merge): try the working tree
+            verdicts, rows, out = verify(names, wave_dir_file, ISOW)
+            src = "wt"
+        else:
+            src = "head"
         good = [n for n in names if verdicts.get(n, ("",))[0] == "MATCHED"]
         bad = [(n, verdicts[n]) for n in names if n in verdicts and verdicts[n][0] != "MATCHED"]
         missing = [n for n in names if n not in verdicts]
         if missing or bad:
-            if missing:
+            if missing and verdicts:
                 log("wave %d: build output tail: %s" % (wave, " | ".join([l for l in out.splitlines() if l.strip()][-6:])[:600]))
+            if not verdicts:  # nothing could be verified: keep them unclaimed and retry later
+                fails += 1
+                log("wave %d: no verdicts from %s (%s); %d functions left for retry" % (
+                    wave, src, " | ".join([l for l in out.splitlines() if l.strip()][-3:])[:300], len(names)))
+                release(names)
+                if fails >= 6:
+                    log("6 consecutive failed waves -> exiting (supervisor restarts)")
+                    break
+                time.sleep(120)
+                continue
             with open(SKIP, "a") as f:
                 for n in missing:
                     f.write("%s no verdict\n" % n)
                 for n, v in bad:
                     f.write("%s verify %s %d/%d\n" % (n, v[0], v[1], v[2]))
             log("wave %d: %d not matched (%d missing) -> skipped" % (wave, len(bad) + len(missing), len(missing)))
+        fails = 0
         if rows:
             with open(os.path.join(OUT, "reports.jsonl"), "a") as f:
                 f.write(rows)
         if good:
             subprocess.run([sys.executable, "tools/mark_symbols.py"] + good, env=ENV, capture_output=True, timeout=120)
-        claims = load_claims()
-        for n in names:
-            claims.pop(n, None)
-        save_claims(claims)
+        release(names)
         for n in good:
             journal_release(n)
         if good:
