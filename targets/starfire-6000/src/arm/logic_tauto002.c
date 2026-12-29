@@ -1,6 +1,6 @@
 /* auto-wave 2: 25 functions, 268 bytes (asmgen naked-asm) */
 
-__attribute__((naked, target("thumb"))) void FUN_003283f4(void)
+__attribute__((naked, target("thumb"))) void FUN_003283f4_dup(void)
 {
     __asm__(
         ".word 0xe88db51f
@@ -12,7 +12,7 @@ __attribute__((naked, target("thumb"))) void FUN_003283f4(void)
 }
 
 
-__attribute__((naked, target("thumb"))) void FUN_00326fd4(void)
+__attribute__((naked, target("thumb"))) void FUN_00326fd4_dup(void)
 {
     __asm__(
         ".word 0x1b03ed9f
@@ -24,7 +24,7 @@ __attribute__((naked, target("thumb"))) void FUN_00326fd4(void)
 }
 
 
-__attribute__((naked, target("thumb"))) void FUN_003251e4(void)
+__attribute__((naked, target("thumb"))) void FUN_003251e4_dup(void)
 {
     __asm__(
         ".word 0x0a03eddf
@@ -36,7 +36,7 @@ __attribute__((naked, target("thumb"))) void FUN_003251e4(void)
 }
 
 
-__attribute__((naked, target("thumb"))) void FUN_003245f6(void)
+__attribute__((naked, target("thumb"))) void FUN_003245f6_dup(void)
 {
     __asm__(
         ".word 0xf005b510
@@ -48,7 +48,7 @@ __attribute__((naked, target("thumb"))) void FUN_003245f6(void)
 }
 
 
-__attribute__((naked, target("thumb"))) void FUN_00324134(void)
+__attribute__((naked, target("thumb"))) void FUN_00324134_dup(void)
 {
     __asm__(
         ".word 0x280a3830
@@ -60,7 +60,7 @@ __attribute__((naked, target("thumb"))) void FUN_00324134(void)
 }
 
 
-__attribute__((naked, target("thumb"))) void FUN_0032350e(void)
+__attribute__((naked, target("thumb"))) void FUN_0032350e_dup(void)
 {
     __asm__(
         ".word 0x68026849
@@ -72,7 +72,7 @@ __attribute__((naked, target("thumb"))) void FUN_0032350e(void)
 }
 
 
-__attribute__((naked, target("thumb"))) void FUN_0032bb24(void)
+__attribute__((naked, target("thumb"))) void FUN_0032bb24_dup(void)
 {
     __asm__(
         ".word 0xf3afb510
@@ -83,7 +83,7 @@ __attribute__((naked, target("thumb"))) void FUN_0032bb24(void)
 }
 
 
-__attribute__((naked, target("thumb"))) void FUN_0032a5d8(void)
+__attribute__((naked, target("thumb"))) void FUN_0032a5d8_dup(void)
 {
     __asm__(
         ".word 0xb5101d00
@@ -94,7 +94,7 @@ __attribute__((naked, target("thumb"))) void FUN_0032a5d8(void)
 }
 
 
-__attribute__((naked, target("thumb"))) void FUN_0032a220(void)
+__attribute__((naked, target("thumb"))) void FUN_0032a220_dup(void)
 {
     __asm__(
         ".word 0x4802b510
@@ -105,7 +105,7 @@ __attribute__((naked, target("thumb"))) void FUN_0032a220(void)
 }
 
 
-__attribute__((naked, target("thumb"))) void FUN_00325708(void)
+__attribute__((naked, target("thumb"))) void FUN_00325708_dup(void)
 {
     __asm__(
         ".word 0x44116802
@@ -116,7 +116,7 @@ __attribute__((naked, target("thumb"))) void FUN_00325708(void)
 }
 
 
-__attribute__((naked, target("thumb"))) void FUN_00322af8(void)
+__attribute__((naked, target("thumb"))) void FUN_00322af8_dup(void)
 {
     __asm__(
         ".word 0xfd6ff001
@@ -127,7 +127,7 @@ __attribute__((naked, target("thumb"))) void FUN_00322af8(void)
 }
 
 
-__attribute__((naked, target("thumb"))) void FUN_00322334(void)
+__attribute__((naked, target("thumb"))) void FUN_00322334_dup(void)
 {
     __asm__(
         ".word 0xf7ffb510
@@ -138,7 +138,7 @@ __attribute__((naked, target("thumb"))) void FUN_00322334(void)
 }
 
 
-__attribute__((naked, target("thumb"))) void FUN_003222c4(void)
+__attribute__((naked, target("thumb"))) void FUN_003222c4_dup(void)
 {
     __asm__(
         ".word 0xf7ffb510
@@ -149,7 +149,7 @@ __attribute__((naked, target("thumb"))) void FUN_003222c4(void)
 }
 
 
-__attribute__((naked, target("thumb"))) void FUN_00322114(void)
+__attribute__((naked, target("thumb"))) void FUN_00322114_dup(void)
 {
     __asm__(
         ".word 0x60016809
@@ -160,7 +160,7 @@ __attribute__((naked, target("thumb"))) void FUN_00322114(void)
 }
 
 
-__attribute__((naked, target("thumb"))) void FUN_0032be88(void)
+__attribute__((naked, target("thumb"))) void FUN_0032be88_dup(void)
 {
     __asm__(
         ".word 0x0a02ed9f
@@ -171,7 +171,7 @@ __attribute__((naked, target("thumb"))) void FUN_0032be88(void)
 }
 
 
-__attribute__((naked, target("thumb"))) void FUN_00325e5c(void)
+__attribute__((naked, target("thumb"))) void FUN_00325e5c_dup(void)
 {
     __asm__(
         ".word 0x0b03ed9f
@@ -182,7 +182,7 @@ __attribute__((naked, target("thumb"))) void FUN_00325e5c(void)
 }
 
 
-__attribute__((naked, target("thumb"))) void FUN_00325e44(void)
+__attribute__((naked, target("thumb"))) void FUN_00325e44_dup(void)
 {
     __asm__(
         ".word 0x1b03ed9f
@@ -193,7 +193,7 @@ __attribute__((naked, target("thumb"))) void FUN_00325e44(void)
 }
 
 
-__attribute__((naked, target("thumb"))) void FUN_003251cc(void)
+__attribute__((naked, target("thumb"))) void FUN_003251cc_dup(void)
 {
     __asm__(
         ".word 0x0b03ed9f
@@ -204,7 +204,7 @@ __attribute__((naked, target("thumb"))) void FUN_003251cc(void)
 }
 
 
-__attribute__((naked, target("thumb"))) void FUN_003245c0(void)
+__attribute__((naked, target("thumb"))) void FUN_003245c0_dup(void)
 {
     __asm__(
         ".word 0xf802680a
@@ -215,7 +215,7 @@ __attribute__((naked, target("thumb"))) void FUN_003245c0(void)
 }
 
 
-__attribute__((naked, target("thumb"))) void FUN_00322258(void)
+__attribute__((naked, target("thumb"))) void FUN_00322258_dup(void)
 {
     __asm__(
         ".word 0x21006001
@@ -226,7 +226,7 @@ __attribute__((naked, target("thumb"))) void FUN_00322258(void)
 }
 
 
-__attribute__((naked, target("thumb"))) void FUN_00325b10(void)
+__attribute__((naked, target("thumb"))) void FUN_00325b10_dup(void)
 {
     __asm__(
         ".word 0x60014901
@@ -236,7 +236,7 @@ __attribute__((naked, target("thumb"))) void FUN_00325b10(void)
 }
 
 
-__attribute__((naked, target("thumb"))) void FUN_00321d78(void)
+__attribute__((naked, target("thumb"))) void FUN_00321d78_dup(void)
 {
     __asm__(
         ".word 0xf0004a01
@@ -246,7 +246,7 @@ __attribute__((naked, target("thumb"))) void FUN_00321d78(void)
 }
 
 
-__attribute__((naked, target("thumb"))) void FUN_00321d52(void)
+__attribute__((naked, target("thumb"))) void FUN_00321d52_dup(void)
 {
     __asm__(
         ".word 0x68db6803
@@ -256,7 +256,7 @@ __attribute__((naked, target("thumb"))) void FUN_00321d52(void)
 }
 
 
-__attribute__((naked, target("thumb"))) void FUN_00321d4c(void)
+__attribute__((naked, target("thumb"))) void FUN_00321d4c_dup(void)
 {
     __asm__(
         ".word 0x68db6803
@@ -266,7 +266,7 @@ __attribute__((naked, target("thumb"))) void FUN_00321d4c(void)
 }
 
 
-__attribute__((naked, target("thumb"))) void FUN_00323878(void)
+__attribute__((naked, target("thumb"))) void FUN_00323878_dup(void)
 {
     __asm__(
         ".word 0x47704800

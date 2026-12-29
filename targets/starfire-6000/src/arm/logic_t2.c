@@ -519,7 +519,7 @@ __attribute__((naked)) void FUN_00323e24_dup(void)
 }
 
 
-__attribute__((naked, target("thumb"))) void FUN_003232ca(void)
+__attribute__((naked, target("thumb"))) void FUN_003232ca_dup(void)
 {
     __asm__(
         ".word 0x477ff020\n\t"
