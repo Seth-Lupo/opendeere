@@ -59,7 +59,7 @@ __attribute__((naked)) void FUN_004687c0(void)
         "pop {r4, pc}\n\t"
         ".word 0x08320000\n\t"
         ".word 0x80328291\n\t"
-        ".short 0xb048"
+        ".word 0x8268b048"
     );
 }
 __attribute__((naked)) void FUN_004308dc(void)

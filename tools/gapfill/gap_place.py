@@ -75,8 +75,14 @@ for i, l in enumerate(lines):
     for a in sorted(ins.get(i, [])):
         res.append("  .text.gap_0x%x 0x%x : { KEEP(*(.rodata.gap_0x%x)) }" % (a, a, a))
     res.append(l)
-s = "\n".join(res)
 stubs = []
+SYM = "/scratch/opendeere/stub_syms.ld"
+if os.path.exists(SYM):
+    k = next(i for i, l in enumerate(res) if l.startswith("SECTIONS"))
+    res[k:k] = ["/* callee symbols at their original addresses (thunk_syms.py) */"] + open(SYM).read().splitlines()
+    res.insert(k + 1 + len(open(SYM).read().splitlines()) + 2, "  .text.od_stubs 0x7c0000 (NOLOAD) : { *(.text.od_callee_*) }")
+    print("callee symbol assignments:", sum(1 for l in open(SYM)))
+s = "\n".join(res)
 orph = sorted(n for n in present - placed if not n.startswith("gap_") and not (n.startswith("od_") and n not in stubs))
 if stubs:
     k = next(i for i, l in enumerate(res) if l.strip() == "{")

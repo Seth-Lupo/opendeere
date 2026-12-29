@@ -6,7 +6,7 @@ mx = 0
 name = ""
 for l in out.splitlines():
     m = re.match(r"\s*\[\s*\d+\]\s+(\S+)\s+(\S+)\s+([0-9a-f]+)\s+[0-9a-f]+\s+([0-9a-f]+)\s+[0-9a-f]+\s+([A-Za-z]+)", l)
-    if m and "A" in m.group(5):
+    if m and "A" in m.group(5) and m.group(2) != "NOBITS":
         e = int(m.group(3), 16) + int(m.group(4), 16)
         if e > mx:
             mx, name = e, m.group(1)
