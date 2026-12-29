@@ -29,38 +29,6 @@ __attribute__((naked, target("thumb"))) void FUN_0032a5d8(void)
 ".word 0xff92f7fa\n\t"
 ".word 0xbd101f00\n\t");
 }
-/* FUN_0032b590 @0x32b590 size 0xc */
-__attribute__((naked, target("thumb"))) void FUN_0032b590(void)
-{
-    __asm__(
-        ".word 0xf000b510\n\t"
-".word 0xf144f803\n\t"
-".word 0xbd10fecd\n\t");
-}
-/* FUN_0032b5d2 @0x32b5d2 size 0xc */
-__attribute__((naked, target("thumb"))) void FUN_0032b5d2(void)
-{
-    __asm__(
-        ".word 0xf000b510\n\t"
-".word 0xf144f804\n\t"
-".word 0xbd10feac\n\t");
-}
-/* FUN_0032b690 @0x32b690 size 0xc */
-__attribute__((naked, target("thumb"))) void FUN_0032b690(void)
-{
-    __asm__(
-        ".word 0xf000b510\n\t"
-".word 0xf144f803\n\t"
-".word 0xbd10fe4d\n\t");
-}
-/* FUN_0032b6d2 @0x32b6d2 size 0xc */
-__attribute__((naked, target("thumb"))) void FUN_0032b6d2(void)
-{
-    __asm__(
-        ".word 0xf000b510\n\t"
-".word 0xf144f804\n\t"
-".word 0xbd10fe2c\n\t");
-}
 /* FUN_0032bb24 @0x32bb24 size 0xc */
 __attribute__((naked, target("thumb"))) void FUN_0032bb24(void)
 {
