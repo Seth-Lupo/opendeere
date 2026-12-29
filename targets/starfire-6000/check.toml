@@ -14995,6 +14995,7 @@ offset = "0x38d54c"
 size = "0x1130"
 thumb = false
 
+symbol = "FUN_0038d54c"
 [functions.FUN_0038e6a4]
 offset = "0x38e6a4"
 size = "0x16c"
@@ -25423,6 +25424,7 @@ offset = "0x3cf9f4"
 size = "0x1138"
 thumb = false
 
+symbol = "FUN_003cf9f4"
 [functions.FUN_003d0d1c]
 offset = "0x3d0d1c"
 size = "0x74"
@@ -41778,6 +41780,7 @@ offset = "0x468e48"
 size = "0x1058"
 thumb = false
 
+symbol = "FUN_00468e48"
 [functions.FUN_00469eb4]
 offset = "0x469eb4"
 size = "0x48"
