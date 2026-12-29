@@ -77,6 +77,7 @@ tail -f server.log        # wait for "The server is fired up and ready to roll!"
 | `/scratch/opendeere/oc-state/` | opencode XDG data/cache/state (sessions DB `data/opencode/opencode.db`) |
 | `/scratch/opendeere/megaswarm.sh` | starts the orchestrator tmux session `megaswarm` |
 | `/scratch/opendeere/grind.sh` | foreman (tmux `od-foreman`), `/scratch/opendeere/repo/tools/watchdog.sh` (tmux `od-watchdog`) |
+| `/scratch/opendeere/repo/tools/auto_wave.py` | deterministic transcription driver (tmux `od-auto`, log `out/auto_wave.out`) |
 | `/tmp/opencode/wK/` | per-subagent scratch (iso build trees, logs) |
 
 ### Tunnel to the model (pax186 -> pax009)
@@ -112,9 +113,13 @@ swap run from the Mac:
 ./od ssh "bash /scratch/opendeere/megaswarm.sh"                       # tmux megaswarm (orchestrator TUI)
 ./od ssh "tmux new-session -d -s od-watchdog 'bash /scratch/opendeere/repo/tools/watchdog.sh'"
 ./od ssh "tmux send-keys -t megaswarm 'RESUME: last committed wave is in git log; dispatch the next wave now' Enter"
+./od ssh "tmux new-session -d -s od-auto -c /scratch/opendeere/repo 'export PATH=/scratch/opendeere/tools/gcc-8-2019q3/xpack-arm-none-eabi-gcc-8.3.1-1.4/bin:\$PATH PYTHONPATH=/tmp/opencode/py; while true; do python3 tools/auto_wave.py --min 1 --max 1000000 --max-bytes 16384 >> out/auto_wave.out 2>&1; sleep 10; done'"
 ```
-Check `squeue -u $USER` for the node job's `TIME_LIMIT`; `opendeere-rescue` (8615056) ends
-~04:22 EST 2026-12-29, `opendeere-next` (8620725) runs until ~18:50 EST 2026-12-29.
+tmux `od-auto` is the deterministic no-LLM driver (`tools/auto_wave.py`): asmgen naked-asm
+transcription of every unclaimed ARM function, largest first, verified in an iso tree built
+from the last commit, one commit per wave; log `out/auto_wave.out`, failures `out/auto_skip.txt`.
+Check `squeue -u $USER` for the node job's `TIME_LIMIT`; `opendeere-48h` (8621785) ends
+~19:30 EST 2026-12-30 (`h200full2` 8614969 on pax009 ends ~16:18 EST 2026-12-29).
 The repo (`/scratch/opendeere/repo`, git) survives; only the processes are lost.
 
 ### GLM server job (pax009)
