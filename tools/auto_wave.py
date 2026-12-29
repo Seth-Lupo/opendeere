@@ -311,7 +311,7 @@ def main():
             a["waves"] = int(next(it))
         elif k == "--thumb":
             MODE["thumb"] = True
-            AGENT = "auto-wave-thumb"
+            globals()["AGENT"] = "auto-wave-thumb"
         elif k == "--iso":
             globals()["ISO"] = next(it)
     import glob as _glob
