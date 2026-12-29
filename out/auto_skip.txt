@@ -22,3 +22,5 @@ FUN_003d1144 verify DIFF 102/108
 FUN_0050a10c verify DIFF 68/72
 FUN_004308dc asmgen: /* FUN_004308dc: 365 lines, 57 .inst, 2 .word, exact=False */
 FUN_0050cf0c asmgen: /* FUN_0050cf0c: 316 lines, 15 .inst, 12 .word, exact=False */
+FUN_0042a244 asmgen: /* FUN_0042a244: 209 lines, 22 .inst, 5 .word, exact=False */
+FUN_004687c0 asmgen: AssertionError: (214, 214)
