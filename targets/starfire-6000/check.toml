@@ -46570,6 +46570,7 @@ offset = "0x486f54"
 size = "0x123c"
 thumb = false
 
+symbol = "FUN_00486f54"
 [functions.FUN_004881c0]
 offset = "0x4881c0"
 size = "0x1ac"
@@ -57250,6 +57251,7 @@ offset = "0x4e5180"
 size = "0x122c"
 thumb = false
 
+symbol = "FUN_004e5180"
 [functions.FUN_004e65e8]
 offset = "0x4e65e8"
 size = "0x14"
