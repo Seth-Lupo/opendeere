@@ -78,12 +78,17 @@ def candidates(mn, mx):
     claims, done, skip = load_claims(), matched_set(), skipped()
     import bisect
     offs = sorted(int(blocks[i][4:], 16) for i in range(1, len(blocks), 2))
+    defined = set()
+    r = subprocess.run(["grep", "-rhoE", r"void FUN_[0-9a-f]{8}", "targets/starfire-6000/src"], cwd=REPO,
+                       capture_output=True, text=True, env=ENV, timeout=120)
+    if r.returncode == 0:
+        defined = {x.split()[1] for x in r.stdout.split("\n") if x.strip()}
     cand = []
     for i in range(1, len(blocks), 2):
         name, body = blocks[i], blocks[i + 1]
         if "symbol = " in body or not re.search(r"(?m)^thumb = false", body):
             continue
-        if name in claims or name in done or name in skip:
+        if name in claims or name in done or name in skip or name in defined:
             continue
         s = re.search(r'(?m)^size = "0x([0-9a-f]+)"', body)
         if not s:
@@ -128,6 +133,51 @@ def refresh_iso(iso=ISO, worktree=False):
                        capture_output=True, timeout=600)
 
 
+DUP_RE = re.compile(r"([A-Za-z0-9_]+\.c)[^\n]*?multiple definition of `(FUN_[0-9a-f]{8})`[^\n]*?([A-Za-z0-9_]+\.c):")
+
+
+def strip_function(path, name):
+    """Remove one naked-asm function body from a source file copy; returns True on success."""
+    src = open(path).read()
+    m = re.search(r"(?m)^.*\bvoid %s\(" % name, src)
+    if not m:
+        return False
+    start = src.rfind("\n", 0, m.start()) + 1
+    depth, i = 0, src.find("{", m.end())
+    if i < 0:
+        return False
+    while i < len(src):
+        c = src[i]
+        if c == "{":
+            depth += 1
+        elif c == "}":
+            depth -= 1
+            if depth == 0:
+                break
+        i += 1
+    open(path, "w").write(src[:start] + src[i + 1:].lstrip("\n"))
+    return True
+
+
+def dedupe_iso(iso, out, mine):
+    """The swarm's raw-batch files can define bodies that also exist elsewhere (mid-merge HEAD).
+    Strip the duplicate from the iso copy (raw batches first, accessors last) so the link succeeds."""
+    import glob as _glob
+    pairs = {}
+    for f1, name, f2 in DUP_RE.findall(out):
+        if name not in mine:
+            pairs.setdefault(name, (f1, f2))
+    stripped = set()
+    for name, files in pairs.items():
+        order = sorted(files, key=lambda b: (0 if re.search(r"logic_u\d+\.c$", b) else 1 if "accessors" not in b else 2, b))
+        for base in order:
+            hits = _glob.glob(os.path.join(iso, "targets/starfire-6000/src", "*", base))
+            if hits and strip_function(hits[0], name):
+                stripped.add(base)
+                break
+    return sorted(stripped)
+
+
 def verify(names, src_file, iso=ISO):
     """Build+compare inside an iso tree; returns verdicts, the new report rows and the build output."""
     os.makedirs(os.path.join(iso, "out"), exist_ok=True)
@@ -136,6 +186,13 @@ def verify(names, src_file, iso=ISO):
     before = os.path.getsize(rep) if os.path.exists(rep) else 0
     r = subprocess.run([sys.executable, "tools/wave_check.py"] + names, cwd=iso, env=ENV,
                        capture_output=True, text=True, timeout=1500)
+    if not re.search(r"(?m)^(?:FUN_[0-9a-f]{8}) (?:MATCHED|DIFF|OVERFLOW)", r.stdout + r.stderr) or "multiple definition" in r.stderr:
+        hit = dedupe_iso(iso, r.stdout + r.stderr, set(names))
+        if hit:
+            log("dedupe: stripped duplicate bodies from %s" % ", ".join(hit))
+            before = os.path.getsize(rep) if os.path.exists(rep) else 0
+            r = subprocess.run([sys.executable, "tools/wave_check.py"] + names, cwd=iso, env=ENV,
+                               capture_output=True, text=True, timeout=1500)
     verdicts = {}
     for ln in (r.stdout + r.stderr).splitlines():
         m = re.match(r"(FUN_[0-9a-f]{8}) (MATCHED|DIFF|OVERFLOW) (\d+)/(\d+)", ln)
@@ -274,6 +331,7 @@ def main():
         refresh_iso()
         verdicts, rows, out = verify(names, wave_dir_file)
         if not verdicts:  # HEAD itself does not link (e.g. duplicate definitions mid-merge): try the working tree
+            refresh_iso(ISOW, worktree=True)
             verdicts, rows, out = verify(names, wave_dir_file, ISOW)
             src = "wt"
         else:
