@@ -1643,7 +1643,7 @@ __asm__(
 }
 
 /* FUN_0039a4a4 @0x39a4a4 size 0x1008 */
-__attribute__((naked)) void FUN_0039a4a4(void)
+__attribute__((naked)) void FUN_0039a4a4_dup(void)
 {
 __asm__(
 ".word 0xe92d4010\n\t"
@@ -2970,7 +2970,7 @@ __asm__(
 }
 
 /* FUN_003ac12c @0x3ac12c size 0x164 */
-__attribute__((naked)) void FUN_003ac12c(void)
+__attribute__((naked)) void FUN_003ac12c_dup(void)
 {
 __asm__(
 ".word 0xe92d41f0\n\t"
@@ -3066,7 +3066,7 @@ __asm__(
 }
 
 /* FUN_003ac3e8 @0x3ac3e8 size 0x550 */
-__attribute__((naked)) void FUN_003ac3e8(void)
+__attribute__((naked)) void FUN_003ac3e8_dup(void)
 {
 __asm__(
 ".word 0xe92d4ff0\n\t"
@@ -3413,7 +3413,7 @@ __asm__(
 }
 
 /* FUN_003ad2f0 @0x3ad2f0 size 0x88 */
-__attribute__((naked)) void FUN_003ad2f0(void)
+__attribute__((naked)) void FUN_003ad2f0_dup(void)
 {
 __asm__(
 ".word 0xe92d40f0\n\t"
@@ -4109,7 +4109,7 @@ __asm__(
 }
 
 /* FUN_003ddbbc @0x3ddbbc size 0x20 */
-__attribute__((naked)) void FUN_003ddbbc(void)
+__attribute__((naked)) void FUN_003ddbbc_dup(void)
 {
 __asm__(
 ".word 0xe92d4010\n\t"
@@ -6721,7 +6721,7 @@ __asm__(
 }
 
 /* FUN_004065e8 @0x4065e8 size 0x18 */
-__attribute__((naked)) void FUN_004065e8(void)
+__attribute__((naked)) void FUN_004065e8_dup(void)
 {
 __asm__(
 ".word 0xe3a0200b\n\t"
@@ -7700,7 +7700,7 @@ __asm__(
 }
 
 /* FUN_00424988 @0x424988 size 0x30 */
-__attribute__((naked)) void FUN_00424988(void)
+__attribute__((naked)) void FUN_00424988_dup(void)
 {
 __asm__(
 ".word 0xe92d4010\n\t"
@@ -13706,7 +13706,7 @@ __asm__(
 }
 
 /* FUN_004c90b4 @0x4c90b4 size 0x40 */
-__attribute__((naked)) void FUN_004c90b4(void)
+__attribute__((naked)) void FUN_004c90b4_dup2(void)
 {
 __asm__(
 ".word 0xe92d4070\n\t"
@@ -13774,7 +13774,7 @@ __asm__(
 }
 
 /* FUN_004ec094 @0x4ec094 size 0x38 */
-__attribute__((naked)) void FUN_004ec094(void)
+__attribute__((naked)) void FUN_004ec094_dup2(void)
 {
 __asm__(
 ".word 0xe92d4070\n\t"
@@ -14793,14 +14793,6 @@ __asm__(
 }
 
 /* FUN_0050ab94 @0x50ab94 size 0x8 */
-__attribute__((naked)) void FUN_0050ab94(void)
-{
-__asm__(
-".word 0xe2800068\n\t"
-".word 0xeaffb418\n\t"
-);
-}
-
 /* FUN_0050ac08 @0x50ac08 size 0x88 */
 __attribute__((naked)) void FUN_0050ac08(void)
 {
@@ -14884,14 +14876,6 @@ __asm__(
 }
 
 /* FUN_0050ad28 @0x50ad28 size 0x8 */
-__attribute__((naked)) void FUN_0050ad28(void)
-{
-__asm__(
-".word 0xed900b00\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
 /* FUN_0050ada8 @0x50ada8 size 0x18 */
 __attribute__((naked)) void FUN_0050ada8(void)
 {

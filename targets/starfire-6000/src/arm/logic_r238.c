@@ -1690,7 +1690,7 @@ __asm__(
 }
 
 /* FUN_004469d8 @0x4469d8 size 0x54 */
-__attribute__((naked)) void FUN_004469d8(void)
+__attribute__((naked)) void FUN_004469d8_dup(void)
 {
 __asm__(
 ".word 0xeeb02b40\n\t"
@@ -10702,7 +10702,7 @@ __asm__(
 }
 
 /* FUN_00446a2c @0x446a2c size 0x14 */
-__attribute__((naked)) void FUN_00446a2c(void)
+__attribute__((naked)) void FUN_00446a2c_dup(void)
 {
 __asm__(
 ".word 0xe92d4010\n\t"

@@ -31,7 +31,6 @@ __attribute__((noinline)) void * FUN_00324586() { return (long)FUN_00323878() + 
 __attribute__((noinline)) void *FUN_00324e7c(void *p) { FUN_00325b24(*(void **)p); return p; }
 __attribute__((noinline)) void FUN_00324fcc_dup(void) { FUN_00325c26(); FUN_00325b24(); }
 __attribute__((noinline)) void *FUN_00325504(void *p) { FUN_003254bc(); return p; }
-__attribute__((noinline)) void FUN_00325adc_dup(void) { FUN_00470334(); }
 __attribute__((noinline)) void * FUN_00325b24() { FUN_00470334(); }
 __attribute__((noinline)) void *FUN_003261ee(void) { return *(void **)FUN_003265de(); }
 __attribute__((naked)) void FUN_003261f8(void *p) { __asm__(
@@ -99,7 +98,7 @@ __attribute__((naked)) void FUN_0032841e(int x) { __asm__(
 	"svc #0xab\n"
 
 	"pop {r3, pc}\n"); }
-__attribute__((noinline)) void FUN_00328942(void) { FUN_003245da(); }
+__attribute__((noinline)) void FUN_00328942_dup(void) { FUN_003245da(); }
 __attribute__((noinline)) void FUN_0032a5e4(void) { FUN_0032af84(); }
 __attribute__((naked)) void FUN_0032b46c(void *p) { __asm__(
 	".syntax unified\n"
@@ -177,10 +176,10 @@ __attribute__((noinline)) void * FUN_0032b590_dup() { FUN_0032b59c(); FUN_004703
 __attribute__((noinline)) void * FUN_0032b5d2_dup() { FUN_0032b5e0(); FUN_00470334(); }
 __attribute__((noinline)) void * FUN_0032b690_dup() { FUN_0032b69c(); FUN_00470334(); }
 __attribute__((noinline)) void * FUN_0032b6d2_dup() { FUN_0032b6e0(); FUN_00470334(); }
-__attribute__((noinline)) void FUN_0032bb08(void) { FUN_0032ba84(); }
+__attribute__((noinline)) void FUN_0032bb08_dup(void) { FUN_0032ba84(); }
 __attribute__((noinline)) void FUN_0032bb10_dup(void) { FUN_0032bb1c(); FUN_00470334(); }
 __attribute__((noinline)) void * FUN_0032bb1c() { FUN_0032ba84(); }
-__attribute__((naked)) void FUN_0032bb74(void *p) { __asm__(
+__attribute__((naked)) void FUN_0032bb74_dup(void *p) { __asm__(
 	".syntax unified\n"
 
 	"push {r4, lr}\n"
@@ -196,7 +195,7 @@ __attribute__((naked)) void FUN_0032bb74(void *p) { __asm__(
 	"bl FUN_0032b590\n"
 
 	"pop {r4, pc}\n"); }
-__attribute__((naked)) void FUN_0032bb84(void *p) { __asm__(
+__attribute__((naked)) void FUN_0032bb84_dup(void *p) { __asm__(
 	".syntax unified\n"
 
 	"push {r4, lr}\n"
@@ -212,7 +211,7 @@ __attribute__((naked)) void FUN_0032bb84(void *p) { __asm__(
 	"bl FUN_0032b59c\n"
 
 	"pop {r4, pc}\n"); }
-__attribute__((naked)) void FUN_0032bb94(void *p) { __asm__(
+__attribute__((naked)) void FUN_0032bb94_dup(void *p) { __asm__(
 	".syntax unified\n"
 
 	"push {r4, lr}\n"
@@ -228,7 +227,7 @@ __attribute__((naked)) void FUN_0032bb94(void *p) { __asm__(
 	"bl FUN_0032b5d2\n"
 
 	"pop {r4, pc}\n"); }
-__attribute__((naked)) void FUN_0032bba4(void *p) { __asm__(
+__attribute__((naked)) void FUN_0032bba4_dup(void *p) { __asm__(
 	".syntax unified\n"
 
 	"push {r4, lr}\n"
@@ -244,7 +243,7 @@ __attribute__((naked)) void FUN_0032bba4(void *p) { __asm__(
 	"bl FUN_0032b5e0\n"
 
 	"pop {r4, pc}\n"); }
-__attribute__((naked)) void FUN_0032bbb4(void *p) { __asm__(
+__attribute__((naked)) void FUN_0032bbb4_dup(void *p) { __asm__(
 	".syntax unified\n"
 
 	"push {r4, lr}\n"
@@ -260,7 +259,7 @@ __attribute__((naked)) void FUN_0032bbb4(void *p) { __asm__(
 	"bl FUN_0032b690\n"
 
 	"pop {r4, pc}\n"); }
-__attribute__((naked)) void FUN_0032bbc4(void *p) { __asm__(
+__attribute__((naked)) void FUN_0032bbc4_dup(void *p) { __asm__(
 	".syntax unified\n"
 
 	"push {r4, lr}\n"
@@ -276,7 +275,7 @@ __attribute__((naked)) void FUN_0032bbc4(void *p) { __asm__(
 	"bl FUN_0032b69c\n"
 
 	"pop {r4, pc}\n"); }
-__attribute__((naked)) void FUN_0032bbd4(void *p) { __asm__(
+__attribute__((naked)) void FUN_0032bbd4_dup(void *p) { __asm__(
 	".syntax unified\n"
 
 	"push {r4, lr}\n"
@@ -308,4 +307,4 @@ __attribute__((naked)) void FUN_0032bbe4(void *p) { __asm__(
 	"bl FUN_0032b6e0\n"
 
 	"pop {r4, pc}\n"); }
-__attribute__((noinline)) void * FUN_00470334() { FUN_00327110(); }
+__attribute__((noinline)) void * FUN_00470334_dup() { FUN_00327110(); }

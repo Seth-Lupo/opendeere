@@ -2158,7 +2158,7 @@ __asm__(
 }
 
 /* FUN_00446a40 @0x446a40 size 0x80 */
-__attribute__((naked)) void FUN_00446a40(void)
+__attribute__((naked)) void FUN_00446a40_dup(void)
 {
 __asm__(
 ".word 0xeeb01b40\n\t"

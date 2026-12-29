@@ -1,6 +1,6 @@
 /* wave 61 w107 */
 
-__attribute__((naked)) void FUN_00403204(void)
+__attribute__((naked)) void FUN_00403204_dup(void)
 {
     __asm__(
         "movw r0, #0xc78\n\t"

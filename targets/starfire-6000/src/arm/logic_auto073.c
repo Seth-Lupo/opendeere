@@ -917,52 +917,6 @@ __attribute__((naked)) void FUN_00523384_dup(void)
 }
 
 
-__attribute__((naked)) void FUN_0050af70_dup(void)
-{
-    __asm__(
-        ".syntax unified\n\t"
-        "cmp r1, #0\n\t"
-        "beq .L50af70_18\n\t"
-        "ldr r2, [pc, #0x28]\n\t"
-        "ldr r1, [r2, r1, lsl #2]\n\t"
-        "ldrb r0, [r0, r1]\n\t"
-        "bx lr\n\t"
-        ".L50af70_18:\n\t"
-        "ldrb r1, [r0]\n\t"
-        "ldrb r0, [r0, #5]\n\t"
-        "orrs r0, r0, r1\n\t"
-        "beq .L50af70_30\n\t"
-        "mov r0, #1\n\t"
-        "bx lr\n\t"
-        ".L50af70_30:\n\t"
-        "mov r0, #0\n\t"
-        "bx lr"
-);
-}
-
-
-__attribute__((naked)) void FUN_0050a94c_dup(void)
-{
-    __asm__(
-        ".syntax unified\n\t"
-        "push {r4, lr}\n\t"
-        "mov r4, r0\n\t"
-        "vpush {d8}\n\t"
-        "mov r0, r4\n\t"
-        ".inst 0xeb000057\n\t"
-        "vmov.f64 d8, d0\n\t"
-        "mov r0, r4\n\t"
-        ".inst 0xeb000020\n\t"
-        "vmov s0, r0\n\t"
-        "vcvt.f64.u32 d1, s0\n\t"
-        "vdiv.f64 d0, d8, d1\n\t"
-        "vpop {d8}\n\t"
-        "pop {r4, lr}\n\t"
-        ".inst 0xeafd7404"
-);
-}
-
-
 __attribute__((naked)) void FUN_004ddd9c_dup(void)
 {
     __asm__(
@@ -3700,24 +3654,6 @@ __attribute__((naked)) void FUN_00510774_dup(void)
 }
 
 
-__attribute__((naked)) void FUN_0050a4bc_dup(void)
-{
-    __asm__(
-        ".syntax unified\n\t"
-        "vldr d0, [r0]\n\t"
-        "vneg.f64 d0, d0\n\t"
-        "vstr d0, [r0]\n\t"
-        "vldr d0, [r0, #8]\n\t"
-        "vneg.f64 d0, d0\n\t"
-        "vstr d0, [r0, #8]\n\t"
-        "vldr d0, [r0, #0x10]\n\t"
-        "vneg.f64 d0, d0\n\t"
-        "vstr d0, [r0, #0x10]\n\t"
-        "bx lr"
-);
-}
-
-
 __attribute__((naked)) void FUN_004f6188_dup(void)
 {
     __asm__(
@@ -4834,34 +4770,6 @@ __attribute__((naked)) void FUN_0053e6ac_dup(void)
         "str r0, [r1, #0xc]\n\t"
         "stm r1, {r2, r3, r4}\n\t"
         "pop {r4, pc}"
-);
-}
-
-
-__attribute__((naked)) void FUN_0050ada8_dup(void)
-{
-    __asm__(
-        ".syntax unified\n\t"
-        "ldr r1, [pc, #4]\n\t"
-        "add r0, r0, r1\n\t"
-        ".inst 0xea00278b\n\t"
-        "andseq sb, sb, r0, lsl r6\n\t"
-        "add r0, r0, #0x10400\n\t"
-        "add r0, r0, #0x198"
-);
-}
-
-
-__attribute__((naked)) void FUN_0050a98c_dup(void)
-{
-    __asm__(
-        ".syntax unified\n\t"
-        "vldr s0, [r0, #0x24]\n\t"
-        "add r1, r0, #0x400\n\t"
-        "vcvt.f64.u32 d1, s0\n\t"
-        "vldr d2, [r1, #0x98]\n\t"
-        "vdiv.f64 d0, d2, d1\n\t"
-        ".inst 0xeafd73fc"
 );
 }
 

@@ -2777,40 +2777,6 @@ __attribute__((naked)) void FUN_005185bc_dup(void)
 }
 
 
-__attribute__((naked)) void FUN_0050a78c_dup(void)
-{
-    __asm__(
-        ".syntax unified\n\t"
-        "push {r0, r1, r2, r3, r4, r5, r6, r7, r8, sb, sl, lr}\n\t"
-        "mov sb, r0\n\t"
-        "mov r4, r1\n\t"
-        "mov r7, r2\n\t"
-        "ldr r8, [sp, #0x30]\n\t"
-        "mov r6, #0\n\t"
-        "str r6, [sp, #8]\n\t"
-        "str r6, [sp, #0xc]\n\t"
-        "mov r2, r7\n\t"
-        "add r1, sp, #8\n\t"
-        "mov r0, sb\n\t"
-        ".inst 0xeb00280b\n\t"
-        "cmp r0, #0\n\t"
-        "beq .L50a78c_58\n\t"
-        "stm sp, {r7, r8}\n\t"
-        "ldrd r2, r3, [sp, #8]\n\t"
-        "mov r0, sb\n\t"
-        ".inst 0xeb002830\n\t"
-        "strd r0, r1, [r4]\n\t"
-        "mov r0, #1\n\t"
-        ".L50a78c_50:\n\t"
-        "add sp, sp, #0x10\n\t"
-        "pop {r4, r5, r6, r7, r8, sb, sl, pc}\n\t"
-        ".L50a78c_58:\n\t"
-        "mov r0, #0\n\t"
-        "b .L50a78c_50"
-);
-}
-
-
 __attribute__((naked)) void FUN_0050a138_dup(void)
 {
     __asm__(
