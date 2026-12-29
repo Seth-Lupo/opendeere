@@ -15,3 +15,5 @@ FUN_0040c014 verify DIFF 1585/1820
 FUN_004308dc asmgen: /* FUN_004308dc: 365 lines, 57 .inst, 2 .word, exact=False */
 FUN_004c0fd8 asmgen: /* FUN_004c0fd8: 364 lines, 69 .inst, 1 .word, exact=False */
 FUN_004aa4bc asmgen: /* FUN_004aa4bc: 340 lines, 192 .inst, 4 .word, exact=False */
+FUN_00521724 asmgen: /* FUN_00521724: 328 lines, 62 .inst, 14 .word, exact=False */
+FUN_0046a7e0 asmgen: /* FUN_0046a7e0: 324 lines, 38 .inst, 2 .word, exact=False */
