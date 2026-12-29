@@ -121,7 +121,7 @@ while true; do
       if [ "$GLM_DOWN_CYCLES" -ge 1 ] && [ $((now - LAST_GLM_LAUNCH)) -ge $GLM_LAUNCH_EVERY ]; then
         LAST_GLM_LAUNCH=$now
         log "GLM still down - relaunching SGLang on pax009"
-        ssh -o BatchMode=yes -o ConnectTimeout=20 pax009 'pgrep -f sglang.launch_server >/dev/null && echo "sglang already running on pax009" || { export ROOT=${ROOT:-/scratch/slupo01/glm}; nohup bash /scratch/slupo01/glm/bin/start_server.sh > /scratch/slupo01/glm/server.watchdog.log 2>&1 & echo "launched: $(date -Is)"; }' >> $W 2>&1
+        timeout 150 ssh -o BatchMode=yes -o ConnectTimeout=20 pax009 'pgrep -f sglang.launch_server >/dev/null && echo "sglang already running on pax009" || { export ROOT=${ROOT:-/scratch/slupo01/glm}; nohup bash /scratch/slupo01/glm/bin/start_server.sh > /scratch/slupo01/glm/server.watchdog.log 2>&1 < /dev/null & echo "launched: $(date -Is)"; }' >> $W 2>&1 || log "pax009 relaunch ssh timed out" 
       fi
       nudge "WATCHDOG: GLM endpoint is DOWN. Pause LLM-heavy work, journal a BLOCKED note with the time, and retry every few minutes; the operator is resolving the model server."
     fi
