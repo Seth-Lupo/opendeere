@@ -130,17 +130,14 @@ def generate(off, size):
         for a in bad:
             w = int.from_bytes(data[a - off:a - off + 4], "little")
             lines[a] = ".inst 0x%08x" % w
-    # assembler failure path: bisect by retrying with error line numbers
-    for _ in range(40):
+    # assembler failure path: pin every line the assembler complains about (it reports all
+    # errors per pass), then re-assemble; a few passes usually suffice
+    for _ in range(60):
         body = emit(lines, labels, off)
         exts = sorted(set(re.findall(r"FUN_[0-9a-f]{8}", "\n".join(body))))
         try:
             got = assemble(body, off, exts)
         except subprocess.CalledProcessError as e:
-            m = re.search(r":(\d+): Error", e.stderr)
-            if not m:
-                break
-            ln = int(m.group(1)) - 6  # account for the 5-line header
             addr_of_line = {}
             k = 0
             for a in sorted(lines):
@@ -148,15 +145,25 @@ def generate(off, size):
                     k += 1
                 addr_of_line[k] = a
                 k += 1
-            if ln not in addr_of_line:
+            pinned = 0
+            for m in re.finditer(r":(\d+): Error", e.stderr or ""):
+                ln = int(m.group(1)) - 6  # account for the 5-line header
+                a = addr_of_line.get(ln)
+                if a is not None and not lines[a].startswith(".inst"):
+                    lines[a] = ".inst 0x%08x" % int.from_bytes(data[a - off:a - off + 4], "little")
+                    pinned += 1
+            if not pinned:
                 break
-            a = addr_of_line[ln]
-            w = int.from_bytes(data[a - off:a - off + 4], "little")
-            lines[a] = ".inst 0x%08x" % w
             continue
         if got == want:
             return lines, labels, True
-        break
+        if len(got) != len(want):
+            break
+        bad = [off + 4 * k for k in range(len(want)) if got[k] != want[k]]
+        for a in bad:
+            lines[a] = ".inst 0x%08x" % int.from_bytes(data[a - off:a - off + 4], "little")
+        if not bad:
+            return lines, labels, True
     return lines, labels, False
 
 
