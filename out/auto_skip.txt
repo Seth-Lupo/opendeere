@@ -20,3 +20,5 @@ FUN_00363aa0 verify DIFF 121/124
 FUN_003c0004 verify DIFF 157/160
 FUN_003d1144 verify DIFF 102/108
 FUN_0050a10c verify DIFF 68/72
+FUN_004308dc asmgen: /* FUN_004308dc: 365 lines, 57 .inst, 2 .word, exact=False */
+FUN_0050cf0c asmgen: /* FUN_0050cf0c: 316 lines, 15 .inst, 12 .word, exact=False */
