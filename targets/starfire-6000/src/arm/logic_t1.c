@@ -3,7 +3,7 @@
 
 
 
-__attribute__((naked)) void FUN_00327704(void)
+__attribute__((naked)) void FUN_00327704_dup(void)
 {
     __asm__(
         ".word 0x4df0e92d\n\t"
@@ -512,7 +512,7 @@ __attribute__((naked)) void FUN_00327704(void)
    split to fit the fixed-address slots: [+0x000,+0x21c) here, [+0x25c,+0x420)
    in the FUN_0032d99c callee-stub section below.  */
 
-__attribute__((naked)) void FUN_0032d740(void)
+__attribute__((naked)) void FUN_0032d740_dup(void)
 {
     __asm__(
         ".inst 0xf437296e\n\t"
@@ -1218,7 +1218,7 @@ __attribute__((naked)) void FUN_00324614_dup(void)
 
 
 
-__attribute__((naked)) void FUN_00327140(void)
+__attribute__((naked)) void FUN_00327140_dup(void)
 {
     __asm__(
         ".word 0x4ff0e92d\n\t"
@@ -1417,7 +1417,7 @@ __attribute__((naked)) void FUN_00327140(void)
 
 
 
-__attribute__((naked)) void FUN_0046faa8(void)
+__attribute__((naked)) void FUN_0046faa8_dup(void)
 {
     __asm__(
         ".inst 0xb082b5f1\n\t"

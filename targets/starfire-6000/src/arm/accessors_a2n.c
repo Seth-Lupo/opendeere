@@ -6802,7 +6802,7 @@ __attribute__((naked)) void thunk_FUN_003250a0(void) { __asm__("b FUN_003250a0")
 __attribute__((naked)) void thunk_FUN_003256ac_dup(void) { __asm__("add ip, pc, #1\n\tbx ip"); }
 __attribute__((naked)) void thunk_FUN_003256ac_4c92a0(void) { __asm__("b FUN_003256a4"); }
 __attribute__((naked)) void thunk_FUN_00327fec(void) { __asm__("b FUN_00327fec"); }
-__attribute__((naked)) void thunk_FUN_003290e8(void) { __asm__("add ip, pc, #1\n\tbx ip"); }
+__attribute__((naked)) void thunk_FUN_003290e8_dup(void) { __asm__("add ip, pc, #1\n\tbx ip"); }
 __attribute__((naked)) void thunk_FUN_003290e8_4af244(void) { __asm__("b FUN_003290e0"); }
 __attribute__((naked)) void thunk_FUN_0032bae4(void) { __asm__("b FUN_0032bae4"); }
 __attribute__((naked)) void thunk_FUN_0032bc24(void) { __asm__("b FUN_0032bc24"); }

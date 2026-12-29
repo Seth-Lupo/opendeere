@@ -19,7 +19,7 @@ __attribute__((naked)) void FUN_00358378(void) {
 }
 
 
-extern void FUN_0046e600(void *, void *, int, int);
+extern void FUN_0046e600_dup(void *, void *, int, int);
 extern void *FUN_00354350(void *);
 extern void FUN_00470284(void *, int);
 extern void FUN_0036450c(void *);

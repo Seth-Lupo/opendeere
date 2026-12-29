@@ -2,11 +2,11 @@
 typedef unsigned int uint;
 typedef unsigned long long u64;
 
-extern double FUN_00328030(u64);                 /* __aeabi_ul2d, Thumb */
+extern double FUN_00328030_dup(u64);                 /* __aeabi_ul2d, Thumb */
 extern int FUN_0046e7b8(const char *fmt, ...);
 extern void FUN_0049ed0c(void *p, int v);
 extern void FUN_00493164(void *p, void *q);
-extern double FUN_003284d4(double) __attribute__((pcs("aapcs-vfp")));   /* asin, Thumb */
+extern double FUN_003284d4_dup(double) __attribute__((pcs("aapcs-vfp")));   /* asin, Thumb */
 extern void FUN_00495540(void *p, double) __attribute__((pcs("aapcs-vfp")));
 
 /* p1[2] (u64) = b[0] | b[1]<<16 | b[2]<<32 | (b[3]&0xff)<<48 (armcc keeps the

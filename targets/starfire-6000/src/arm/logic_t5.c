@@ -180,7 +180,7 @@ __attribute__((naked)) void FUN_00326618_dup(void)
         ".inst 0xe77c4628"
 );
 }
-__attribute__((naked)) void FUN_0032a640(void)
+__attribute__((naked)) void FUN_0032a640_dup(void)
 {
     __asm__(
         ".inst 0xb095b5ff\n\t"
@@ -268,7 +268,7 @@ __attribute__((naked)) void FUN_0032a640(void)
         ".inst 0xbdf0b019"
 );
 }
-__attribute__((naked)) void FUN_003280f8(void)
+__attribute__((naked)) void FUN_003280f8_dup(void)
 {
     __asm__(
         "svcpl #0xffe92d\n\t"
