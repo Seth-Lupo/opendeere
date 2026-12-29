@@ -18,3 +18,5 @@ FUN_004aa4bc asmgen: /* FUN_004aa4bc: 340 lines, 192 .inst, 4 .word, exact=False
 FUN_00521724 asmgen: /* FUN_00521724: 328 lines, 62 .inst, 14 .word, exact=False */
 FUN_0046a7e0 asmgen: /* FUN_0046a7e0: 324 lines, 38 .inst, 2 .word, exact=False */
 FUN_00492804 asmgen: /* FUN_00492804: 318 lines, 51 .inst, 11 .word, exact=False */
+FUN_0050cf0c asmgen: /* FUN_0050cf0c: 316 lines, 15 .inst, 12 .word, exact=False */
+FUN_0035d114 asmgen: /* FUN_0035d114: 304 lines, 13 .inst, 3 .word, exact=False */
