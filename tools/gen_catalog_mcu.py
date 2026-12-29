@@ -544,6 +544,7 @@ def write_toml(cat, funcs):
 
 
 def write_notes(cat, funcs, owner):
+    ov = sum(max(0, funcs[i - 1][1] - funcs[i][0]) for i in range(1, len(funcs)))
     OUT_NOTES.parent.mkdir(parents=True, exist_ok=True)
     cov = sum(f[1] - f[0] for f in funcs)
     by = collections.Counter(cat.seed_kind[s] for s in cat.starts if s in cat.insns)
@@ -569,6 +570,19 @@ def write_notes(cat, funcs, owner):
     A("- literal-pool code pointers: %d, string xrefs from literal pools: %d"
       % (cat.pool_codeptrs, cat.string_xrefs))
     A("- printable strings: %d" % len(cat.strings))
+    nsec = sum(1 for f in funcs if f[3])
+    tiny = sum(1 for f in funcs if f[1] - f[0] <= 2)
+    A("\n## Function parts and limitations\n")
+    A("Code is chunked on address adjacency, so every catalog range is contiguous and "
+      "ranges do not overlap (residual overlap 0x%x bytes). A function whose cold blocks "
+      "or literal pools sit after a neighbouring function gets secondary ranges named "
+      "FUN_xxxxxxxx_pN (%d of %d ranges); %d ranges are <= 2 bytes (stub or single "
+      "instruction). Cross-function branch targets (tail calls / shared code): %d.\n"
+      % (ov, nsec, len(funcs), tiny, cat.shared_chunks))
+    A("Not recovered statically: indirect calls (`blx rN`, vtable dispatch) and "
+      "register-computed jump tables; code reachable only that way is listed as unclassified "
+      "gap if it is not adjacent to a known function. Mid-size gaps in the code region that "
+      "decode as plausible Thumb (e.g. 0x09f5f2, 0x11b376) are candidates for such code.\n")
     A("\n## Vector table anomaly\n")
     A("96 entries. Only the reset handler and one other entry point into the image; "
       "the remaining %d vectors hold 0x1fff0401 (bit0 set -> thumb address 0x1fff0400), "
@@ -704,6 +718,10 @@ def main():
                 shown += 1
                 if shown >= 12:
                     break
+    ov = 0
+    for i in range(1, len(funcs)):
+        if funcs[i][0] < funcs[i - 1][1]:
+            ov += funcs[i - 1][1] - funcs[i][0]
     write_toml(cat, funcs)
     write_notes(cat, funcs, owner)
 
@@ -714,8 +732,7 @@ def main():
 def emit_transcripts(cat, funcs, n):
     funcs.sort(key=lambda f: (f[1] - f[0], f[0]))
     chosen = [f for f in funcs if f[1] - f[0] >= 2][:n]
-    out = ["/* Cortex-M head image: %d smallest functions (raw transcripts). */\n" % len(chosen)]
-    for s, e, addrs in chosen:
+    for s, e, _o, _p, _c in chosen:
         out.append("__attribute__((naked, target(\"thumb\"))) void FUN_%08x(void)\n{\n    __asm__(\n" % (s - BASE))
         for a in range(s, e, 2):
             out.append("        \".hword 0x%04x%s\\n\"\n" % (cat.u16(a), "," if a + 2 < e else ""))
