@@ -420,1187 +420,1187 @@
   "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
  },
  "FUN_0003e0ba": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003e160": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003e186": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003e2b0": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003e2f8": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003e562": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003e6c4": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003e718": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003e74e": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003e784": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003e7ba": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003e7dc": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003e8c6": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003e984": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003ea08": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003ea36": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003ea54": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003ec7c": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003ecb0": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003ecec": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003ecec_p1": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003ee64": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003ee64_p1": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003ee64_p2": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003efe8": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003efe8_p1": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003f0f8": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003f130": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003f206": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003f230": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003f526": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003f526_p1": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003f5fc": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003f628": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003f6c4": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003f73c": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003f7c6": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003f7d8": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003f862": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003f91e": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003f9d6": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003fa02": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003fa3e": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003fb02": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003fb82": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003fbc2": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003fc0a": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003fc16": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003fc6c": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003fc6c_p1": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003fd2e": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003fdc6": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003fe0e": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003fe0e_p1": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003febe": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003ff84": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0003ffc4": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040000": {
   "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798576575.432217,
-  "heartbeat": "2026-12-29T20:36:15+00:00",
-  "phase": "auto_skip batch C hand-fix (mcu_fix_c.c; DIFF fix, leading halfword)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040000_p1": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040062": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_000400fc": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0004013c": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040164": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040170": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040200": {
   "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798576575.432217,
-  "heartbeat": "2026-12-29T20:36:15+00:00",
-  "phase": "auto_skip batch C hand-fix (mcu_fix_c.c; DIFF fix, leading halfword)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_000402bc": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040352": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040360": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_000403f8": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0004046c": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0004046c_p1": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0004051e": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0004051e_p1": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_000405a4": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_000405a4_p1": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040602": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040714": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040750": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040770": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_000407ae": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0004083a": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040846": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0004085c": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040876": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040890": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_000408a0": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_000408a6": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_000408b0": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0004090c": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0004092c": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040990": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0004099c": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_000409d8": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_000409ea": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040a10": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040a34": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040a58": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040a7c": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040aa0": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040ac2": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040aca": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040bfc": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040c1c": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040c2a": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040c3a": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040c54": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040c5e": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040c6e": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040c7e": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040c8e": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040cb2": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040cc8": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040cde": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040cf4": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040d0a": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040d20": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040d36": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040d4c": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040d62": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040d78": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040d8e": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040da4": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040dba": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040dd0": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040dec": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040dfa": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040e08": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040e16": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040e24": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040e32": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040e40": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040e4e": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040e5c": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040e72": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040e88": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040e9e": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040eb4": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040ecc": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040ef6": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040f12": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040f28": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040f3e": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040f54": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040f6a": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040f80": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040fa0": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040fac": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040fd2": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040fe4": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00040ffa": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00041006": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00041032": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0004104c": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0004106c": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_000410dc": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_000410fc": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0004111a": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00041138": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00041156": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00041174": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00041186": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00041202": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0004122c": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_000412d0": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_000413ae": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00041466": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_000414ae": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_000415d2": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_00041622": {
-  "agent": "opencode-m1a",
+  "agent": "opencode-m1c",
   "session": "mcu1",
-  "ts": 1798575769.693316,
-  "heartbeat": "2026-12-29T20:33:09+00:00",
-  "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+  "ts": 1798576744.8239372,
+  "heartbeat": "2026-12-29T20:39:04+00:00",
+  "phase": "live DIFF+MISSING hand-fix (mcu_fix_c.c)"
  },
  "FUN_0004169a": {
   "agent": "opencode-m1b",
@@ -6018,5 +6018,1181 @@
   "ts": 1798576389.868632,
   "heartbeat": "2026-12-29T20:33:09+00:00",
   "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+ },
+ "FUN_00015414": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00017370": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00017374": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0001910e": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0001e6ac": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_000245a0": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00024d58": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00024fd6": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00025ffa": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0002a846": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00030336": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_000312aa": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00032130": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00032334": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00032670": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0003b56c": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0003db4e": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0003db5a": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0003db66": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0000762c": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0000b5b2": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0000cfb6": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0000cfbc": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00013752": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00015418": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00015fc8": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00017554": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00018a46": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00018a4c": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00018a52": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00019346": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_000193c2": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_000198ac": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0001a1a8": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0001a1e8": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0001a3f8": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0001c482": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0001c750": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0001c756": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0001da8c": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0001dc3e": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0001e1c6": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0001e67a": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0001e82c": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0001e832": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0001fe1c": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0002286a": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00022870": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_000234cc": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_000234d2": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_000234d8": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00023fe4": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00024d5c": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00024d6e": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00024fca": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00024fd0": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00024fda": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00024ffc": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0002501c": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00025056": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_000251fc": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00025c04": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00025d70": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00026890": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00026896": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00026c8e": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00026e3a": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_0002723a": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00027500": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00027506": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_000275a6": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_000275ac": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00027890": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_000278a0": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_000278a6": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_000278ac": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_000278b2": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00027ace": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00029664": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_000297ca": {
+  "agent": "opencode-m1e",
+  "session": "mcu1",
+  "ts": 1798576789.8918226,
+  "heartbeat": "2026-12-29T20:39:49.891824+00:00",
+  "phase": "natural C batch 1 (mcu_nat_001.c)"
+ },
+ "FUN_00000e20": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00005a0c": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_000070f0": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00007ff4": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00008474": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00008858": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_0000889c": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_000089e6": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00008b22": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00008cf6": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00009144": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00009224": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00009892": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_000099b8": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00009b1c": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_0000b36c": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_0000ea46": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_0000ea5e": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_0000f04e": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00011ce8": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00012b56": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00012d08": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00018cec": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00018df0": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_0001da4e": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_0001e9cc": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_0002f1d0": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00037f02": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_0003f04e": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00041360": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00041876": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_0004211c": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00043c88": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00043ca6": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00043cd2": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00045410": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00045aba": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_0004f04e": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_0004f240": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_0005287e": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00052aa4": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00053be2": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00054c42": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00055110": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00056b04": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00058204": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00059134": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00059232": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00063242": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00064848": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_0006fe50": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00073b3a": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_0007e952": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_0007ea6e": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00081c12": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00081ce8": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00085d16": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_0008c23e": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_0008ea06": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_0008f8d0": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00090708": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_000a3eb2": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_000afe1a": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_000b4cda": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_000b6628": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_000c434c": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_000d144a": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_000d623c": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_000e1c5e": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_000e310c": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_000e529e": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_000e8c1e": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_000ef812": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_000f2f54": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00100408": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00100b26": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00107f22": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00108472": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_0010f04e": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00110dd2": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00115124": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00115af0": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00115b42": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00116270": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_0014d840": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_001c0dd2": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_001e2460": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
+ },
+ "FUN_00202210": {
+  "agent": "opencode-m1d",
+  "session": "mcu1",
+  "ts": 1798576853.847987,
+  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
+  "phase": "catalog growth (mcu_cat_c.c), awaiting build+check"
  }
 }
