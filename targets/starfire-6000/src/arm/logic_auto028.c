@@ -1,6 +1,6 @@
 /* auto-wave 15: 9 functions, 15312 bytes (asmgen naked-asm) */
 
-__attribute__((naked)) void FUN_004188a8(void)
+__attribute__((naked)) void FUN_004188a8_dup(void)
 {
     __asm__(
         ".syntax unified\n\t"
@@ -486,7 +486,7 @@ __attribute__((naked)) void FUN_004188a8(void)
 }
 
 
-__attribute__((naked)) void FUN_0041f42c(void)
+__attribute__((naked)) void FUN_0041f42c_dup(void)
 {
     __asm__(
         ".syntax unified\n\t"
@@ -936,7 +936,7 @@ __attribute__((naked)) void FUN_0041f42c(void)
 }
 
 
-__attribute__((naked)) void FUN_0050d958(void)
+__attribute__((naked)) void FUN_0050d958_dup(void)
 {
     __asm__(
         ".syntax unified\n\t"
@@ -1400,7 +1400,7 @@ __attribute__((naked)) void FUN_0050d958(void)
 }
 
 
-__attribute__((naked)) void FUN_0038cd80(void)
+__attribute__((naked)) void FUN_0038cd80_dup(void)
 {
     __asm__(
         ".syntax unified\n\t"
@@ -1841,7 +1841,7 @@ __attribute__((naked)) void FUN_0038cd80(void)
 }
 
 
-__attribute__((naked)) void FUN_00503928(void)
+__attribute__((naked)) void FUN_00503928_dup(void)
 {
     __asm__(
         ".syntax unified\n\t"
@@ -2298,7 +2298,7 @@ __attribute__((naked)) void FUN_00503928(void)
 }
 
 
-__attribute__((naked)) void FUN_004d9388(void)
+__attribute__((naked)) void FUN_004d9388_dup(void)
 {
     __asm__(
         ".syntax unified\n\t"
@@ -2744,7 +2744,7 @@ __attribute__((naked)) void FUN_004d9388(void)
 }
 
 
-__attribute__((naked)) void FUN_003329f0(void)
+__attribute__((naked)) void FUN_003329f0_dup(void)
 {
     __asm__(
         ".syntax unified\n\t"
@@ -3196,7 +3196,7 @@ __attribute__((naked)) void FUN_003329f0(void)
 }
 
 
-__attribute__((naked)) void FUN_00475460(void)
+__attribute__((naked)) void FUN_00475460_dup(void)
 {
     __asm__(
         ".syntax unified\n\t"
@@ -3652,7 +3652,7 @@ __attribute__((naked)) void FUN_00475460(void)
 }
 
 
-__attribute__((naked)) void FUN_004c669c(void)
+__attribute__((naked)) void FUN_004c669c_dup(void)
 {
     __asm__(
         ".syntax unified\n\t"

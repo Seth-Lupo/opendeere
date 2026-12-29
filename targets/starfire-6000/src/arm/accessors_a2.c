@@ -286,11 +286,11 @@ __attribute__((noinline)) long FUN_004fa698(void) { FUN_004fa68c(); return (long
 __attribute__((noinline)) unsigned FUN_0050a344(p) const void *p; { return *(const unsigned char *)((const char *)p + 0xa000 + 0x261); }
 __attribute__((noinline)) void FUN_0050a350(p, v) void *p; unsigned char v; { *(unsigned char *)((char *)p + 0xa000 + 0x261) = v; }
 __attribute__((noinline)) void FUN_0050a35c(p, v) void *p; unsigned char v; { *(unsigned char *)((char *)p + 0xa000 + 0x260) = v; }
-__attribute__((noinline)) long FUN_0050a91c(x) long x; { return (long)FUN_004c9168(x + 0x700); }
-__attribute__((noinline)) unsigned FUN_0050ab38(p, i) const void *p; long i; { return ((const unsigned *)p)[i]; }
-__attribute__((noinline)) long FUN_0050ab78(x) long x; { return (long)FUN_004c9168(x + 0x28); }
+__attribute__((noinline)) long FUN_0050a91c_dup(x) long x; { return (long)FUN_004c9168(x + 0x700); }
+__attribute__((noinline)) unsigned FUN_0050ab38_dup(p, i) const void *p; long i; { return ((const unsigned *)p)[i]; }
+__attribute__((noinline)) long FUN_0050ab78_dup(x) long x; { return (long)FUN_004c9168(x + 0x28); }
 __attribute__((noinline)) long FUN_0050ab94(x) long x; { return (long)FUN_004f7c00(x + 0x68); }
-__attribute__((noinline)) long FUN_0050b00c(x) long x; { return (long)FUN_004af158(x + 4); }
+__attribute__((noinline)) long FUN_0050b00c_dup(x) long x; { return (long)FUN_004af158(x + 4); }
 __attribute__((noinline)) long FUN_0050b014(x) long x; { return (long)FUN_004f2e40(x + 4); }
 __attribute__((noinline)) long FUN_0051409c(void) { FUN_004dea78(); return (long)FUN_00515644(); }
 __attribute__((noinline)) void FUN_005141f4(p, v) void *p; unsigned v; { *(unsigned *)((char *)p + 0x140000 + 0x61c) = v; }

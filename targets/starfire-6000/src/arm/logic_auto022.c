@@ -3603,7 +3603,7 @@ __attribute__((naked)) void FUN_00529c10_dup(void)
 }
 
 
-__attribute__((naked)) void FUN_00537e5c(void)
+__attribute__((naked)) void FUN_00537e5c_dup(void)
 {
     __asm__(
         ".syntax unified\n\t"

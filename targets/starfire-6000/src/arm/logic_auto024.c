@@ -1,6 +1,6 @@
 /* auto-wave 11: 6 functions, 16196 bytes (asmgen naked-asm) */
 
-__attribute__((naked)) void FUN_004ecd00(void)
+__attribute__((naked)) void FUN_004ecd00_dup(void)
 {
     __asm__(
         ".syntax unified\n\t"
@@ -551,7 +551,7 @@ __attribute__((naked)) void FUN_004ecd00(void)
 }
 
 
-__attribute__((naked)) void FUN_003d2b58(void)
+__attribute__((naked)) void FUN_003d2b58_dup(void)
 {
     __asm__(
         ".syntax unified\n\t"

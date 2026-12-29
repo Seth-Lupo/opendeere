@@ -197,18 +197,18 @@ unsigned FUN_004f29a8(const void *p) { return *(const unsigned *)((const char *)
 unsigned FUN_004f2a10(const void *p) { return *(const unsigned *)((const char *)p + 8); }
 unsigned FUN_004f2e90(const void *p) { return *(const unsigned *)((const char *)p + 8); }
 unsigned char FUN_00509f7c(const void *p) { return *(const unsigned char *)((const char *)p + 0x24); }
-short FUN_0050a48c(const void *p) { return *(const short *)((const char *)p + 0x34); }
-short FUN_0050a494(const void *p) { return *(const short *)((const char *)p + 0x36); }
-unsigned char FUN_0050a4e4(const void *p) { return *(const unsigned char *)((const char *)p + 0x58); }
-unsigned char FUN_0050a4ec(const void *p) { return *(const unsigned char *)((const char *)p + 0x48); }
-unsigned char FUN_0050a4f4(const void *p) { return *(const unsigned char *)((const char *)p + 0x10a); }
-unsigned char FUN_0050a508(const void *p) { return *(const unsigned char *)((const char *)p + 0x10b); }
-unsigned FUN_0050a838(const void *p) { return *(const unsigned *)((const char *)p + 8); }
-unsigned FUN_0050a928(const void *p) { return *(const unsigned *)((const char *)p + 0x6f8); }
-unsigned FUN_0050a984(const void *p) { return *(const unsigned *)((const char *)p + 0xe00); }
-unsigned char FUN_0050a9d0(const void *p) { return *(const unsigned char *)((const char *)p + 0xde0); }
-unsigned FUN_0050a9f0(const void *p) { return *(const unsigned *)((const char *)p + 0x24); }
-unsigned char FUN_0050ab70(const void *p) { return *(const unsigned char *)((const char *)p + 0x48); }
+short FUN_0050a48c_dup(const void *p) { return *(const short *)((const char *)p + 0x34); }
+short FUN_0050a494_dup(const void *p) { return *(const short *)((const char *)p + 0x36); }
+unsigned char FUN_0050a4e4_dup(const void *p) { return *(const unsigned char *)((const char *)p + 0x58); }
+unsigned char FUN_0050a4ec_dup(const void *p) { return *(const unsigned char *)((const char *)p + 0x48); }
+unsigned char FUN_0050a4f4_dup(const void *p) { return *(const unsigned char *)((const char *)p + 0x10a); }
+unsigned char FUN_0050a508_dup(const void *p) { return *(const unsigned char *)((const char *)p + 0x10b); }
+unsigned FUN_0050a838_dup(const void *p) { return *(const unsigned *)((const char *)p + 8); }
+unsigned FUN_0050a928_dup(const void *p) { return *(const unsigned *)((const char *)p + 0x6f8); }
+unsigned FUN_0050a984_dup(const void *p) { return *(const unsigned *)((const char *)p + 0xe00); }
+unsigned char FUN_0050a9d0_dup(const void *p) { return *(const unsigned char *)((const char *)p + 0xde0); }
+unsigned FUN_0050a9f0_dup(const void *p) { return *(const unsigned *)((const char *)p + 0x24); }
+unsigned char FUN_0050ab70_dup(const void *p) { return *(const unsigned char *)((const char *)p + 0x48); }
 unsigned FUN_0050b01c(const void *p) { return *(const unsigned *)((const char *)p + 0x10); }
 unsigned FUN_00514b70(const void *p) { return *(const unsigned *)((const char *)p + 0x20); }
 unsigned FUN_00514b78(const void *p) { return *(const unsigned *)((const char *)p + 0x2c); }

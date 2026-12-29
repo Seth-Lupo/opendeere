@@ -14,7 +14,7 @@ unsigned char FUN_004c88cc(const unsigned char *p)
 {
     return *p;
 }
-unsigned char FUN_0050a4ac(const unsigned char *p)
+unsigned char FUN_0050a4ac_dup(const unsigned char *p)
 {
     return *p;
 }
