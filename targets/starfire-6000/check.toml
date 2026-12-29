@@ -30711,6 +30711,7 @@ offset = "0x3fbc78"
 size = "0xeac"
 thumb = false
 
+symbol = "FUN_003fbc78"
 [functions.FUN_003fcc74]
 offset = "0x3fcc74"
 size = "0x70"
