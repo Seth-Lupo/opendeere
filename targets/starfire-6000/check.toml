@@ -34546,6 +34546,7 @@ offset = "0x42e20c"
 size = "0x179c"
 thumb = false
 
+symbol = "FUN_0042e20c"
 [functions.FUN_0042fa08]
 offset = "0x42fa08"
 size = "0x170"
@@ -41419,6 +41420,7 @@ offset = "0x4651a4"
 size = "0x2024"
 thumb = false
 
+symbol = "FUN_004651a4"
 [functions.FUN_004678e0]
 offset = "0x4678e0"
 size = "0x1c"
