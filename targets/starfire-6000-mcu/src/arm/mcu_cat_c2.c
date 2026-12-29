@@ -2217,13 +2217,6 @@ __attribute__((naked, target("thumb"))) void FUN_0005d6e8(void)
     );
 }
 
-__attribute__((naked, target("thumb"))) void FUN_0005d758(void)
-{
-    __asm__(
-        ".2byte 0xf012\n\t.2byte 0xba42"
-    );
-}
-
 __attribute__((naked, target("thumb"))) void FUN_0005d8bc(void)
 {
     __asm__(
