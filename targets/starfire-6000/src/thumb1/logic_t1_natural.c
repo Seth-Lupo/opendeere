@@ -44,3 +44,21 @@ __attribute__((target("thumb"), optimize("no-optimize-sibling-calls"))) void *FU
 {
     return FUN_00470334(FUN_0032bb1c(self));
 }
+
+/* Destructor: free the name buffer (+0x18), then destroy the member at +8 and the base. */
+extern void FUN_00325b24(void *p);
+extern char *FUN_00324e7c(char *p);
+extern char *FUN_00324e94(char *p);
+char *FUN_00324ad0(char *self)
+{
+    FUN_00325b24(*(void **)(self + 0x18));
+    return FUN_00324e94(FUN_00324e7c(self + 8) - 8);
+}
+
+/* Array delete: run the element destructors, then free the block. */
+extern void *FUN_00325c26(void *p);
+extern void FUN_00325b24(void *p);
+void FUN_00324fcc(void *p)
+{
+    FUN_00325b24(FUN_00325c26(p));
+}

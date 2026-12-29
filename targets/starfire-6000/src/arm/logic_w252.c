@@ -1,9 +1,6 @@
 /* thumb raw transcription wave w252 (session opencode-p0) */
 /* FUN_00324fcc @0x324fcc size 0xc slot 12 */
-__attribute__((naked, target("thumb"))) void FUN_00324fcc(void)
-{
-    __asm__(".word 0xf000b510; .word 0xf000fe2a; .word 0xbd10fda7");
-}
+/* now plain C in src/thumb1/logic_t1_natural.c (needs the Thumb-1 build flags) */
 /* FUN_00324fec @0x324fec size 0x72 slot 114 */
 __attribute__((naked, target("thumb"))) void FUN_00324fec(void)
 {

@@ -10628,15 +10628,11 @@ __asm__(
 }
 
 /* FUN_003f5414 @0x3f5414 size 0x14 */
-__attribute__((naked)) void FUN_003f5414(void)
+/* Negated value of the filter state embedded at +0x930. */
+static double filter_value(void *filter) __attribute__((pcs("aapcs-vfp"), alias("FUN_0047bc08")));
+__attribute__((pcs("aapcs-vfp"))) double FUN_003f5414(char *obj)
 {
-__asm__(
-".word 0xe92d4010\n\t"
-".word 0xe2800e93\n\t"
-".word 0xeb0219f9\n\t"
-".word 0xeeb10b40\n\t"
-".word 0xe8bd8010\n\t"
-);
+    return -filter_value(obj + 0x930);
 }
 
 /* FUN_0040ddf8 @0x40ddf8 size 0x14 */

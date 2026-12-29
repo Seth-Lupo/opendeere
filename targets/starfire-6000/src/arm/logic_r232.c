@@ -2673,17 +2673,7 @@ __attribute__((naked, target("thumb"))) void FUN_00324a68(void)
 ".word 0xbd100007\n\t");
 }
 /* FUN_00324ad0 @0x324ad0 size 0x1a slot 26 */
-__attribute__((naked, target("thumb"))) void FUN_00324ad0(void)
-{
-    __asm__(
-        ".word 0x0004b510\n\t"
-".word 0xf0016980\n\t"
-".word 0x0020f825\n\t"
-".word 0xf0003008\n\t"
-".word 0x3808f9cd\n\t"
-".word 0xf9d6f000\n\t"
-".hword 0xbd10\n\t");
-}
+/* now plain C in src/thumb1/logic_t1_natural.c (needs the Thumb-1 build flags) */
 /* FUN_00324aea @0x324aea size 0x38 slot 56 */
 __attribute__((naked, target("thumb"))) void FUN_00324aea(void)
 {

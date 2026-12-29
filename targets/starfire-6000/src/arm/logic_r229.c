@@ -2090,24 +2090,19 @@ __asm__(
 void FUN_0050a56c(int *self, int value) { self[1] = value; }
 
 /* FUN_0050a584 @0x50a584 size 0x38 */
-__attribute__((naked)) void FUN_0050a584(void)
+/* Construct the base object, then its five 0x48-byte members at +0x10; returns the object. */
+extern char *FUN_0045dc88(void *self);
+extern char *FUN_004aecd8(void *member);
+char *FUN_0050a584(void *self)
 {
-__asm__(
-".word 0xe92d4010\n\t"
-".word 0xebfd4dbe\n\t"
-".word 0xe2800010\n\t"
-".word 0xebfe91d0\n\t"
-".word 0xe2800048\n\t"
-".word 0xebfe91ce\n\t"
-".word 0xe2800048\n\t"
-".word 0xebfe91cc\n\t"
-".word 0xe2800048\n\t"
-".word 0xebfe91ca\n\t"
-".word 0xe2800048\n\t"
-".word 0xebfe91c8\n\t"
-".word 0xe2400e13\n\t"
-".word 0xe8bd8010\n\t"
-);
+    char *p = FUN_0045dc88(self);
+
+    p = FUN_004aecd8(p + 0x10);
+    p = FUN_004aecd8(p + 0x48);
+    p = FUN_004aecd8(p + 0x48);
+    p = FUN_004aecd8(p + 0x48);
+    p = FUN_004aecd8(p + 0x48);
+    return p - 0x130;
 }
 
 /* FUN_0050a5bc @0x50a5bc size 0x14 */
