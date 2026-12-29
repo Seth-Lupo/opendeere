@@ -1,5 +1,10 @@
 /* w254: raw byte-exact transcriptions from the 4.60H reference image */
 
+/* FUN_003224cc @0x3224cc size 0xa (slot 0xa)
+   push {r4, lr}; bl FUN_00323878; adds r0, #0x34; pop {r4, pc}
+   natural C ("return (char *)FUN_00323878() + 0x34") compiles to push {r3, lr}
+   under the pinned GCC 8.3.1, and a relocated bl drags an interworking veneer
+   into the slot, so keep the fixed encoding like the neighbours. */
 /* FUN_00470334 @0x470334 size 0x8 (slot 0x8) */
 __attribute__((naked, target("thumb"))) void FUN_00470334(void)
 {
