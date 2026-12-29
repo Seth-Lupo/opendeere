@@ -2039,66 +2039,6 @@ __attribute__((naked)) void FUN_003c40d8_dup(void)
 }
 
 
-__attribute__((naked)) void FUN_003c1798_dup(void)
-{
-    __asm__(
-        ".syntax unified\n\t"
-        "push {r4, r5, r6, r7, r8, lr}\n\t"
-        "mov r5, r0\n\t"
-        "ldr r2, [r5]\n\t"
-        "sub r0, r2, #0xfc\n\t"
-        "ldr r1, [pc, #0x6b4]\n\t"
-        "ldr r1, [r1]\n\t"
-        "add r1, r1, r0, lsl #5\n\t"
-        "ldr r3, [pc, #-0x520]\n\t"
-        "ldr r4, [r3]\n\t"
-        "ldr r3, [pc, #0x6a4]\n\t"
-        "strh r2, [r3]\n\t"
-        "mov r7, #0\n\t"
-        "ldr r2, [pc, #0x69c]\n\t"
-        "add r2, r2, r0, lsl #1\n\t"
-        "strh r7, [r2]\n\t"
-        "ldrh r2, [r5, #0x24]\n\t"
-        "strh r2, [r1]\n\t"
-        "ldr r2, [r5, #0x24]\n\t"
-        "lsr r2, r2, #0x10\n\t"
-        "strh r2, [r1, #2]\n\t"
-        "movw r1, #0x722e\n\t"
-        "strh r1, [r4, #8]\n\t"
-        "mov r1, #0x2e\n\t"
-        "strh r1, [r4, #0xa]\n\t"
-        "strh r0, [r4]\n\t"
-        "mov r1, #0x19\n\t"
-        "ldr r8, [pc, #-0x578]\n\t"
-        "ldrh r6, [r8, #2]\n\t"
-        "lsl r0, r6, #3\n\t"
-        ".inst 0xeb02b9b0\n\t"
-        "cmp r0, #0\n\t"
-        "bgt .L3c1798_84\n\t"
-        "mov r0, #1\n\t"
-        ".L3c1798_84:\n\t"
-        "clz r0, r0\n\t"
-        "rsb r0, r0, #0x1f\n\t"
-        "uxth r0, r0\n\t"
-        "cmp r0, #2\n\t"
-        "bhs .L3c1798_9c\n\t"
-        "mov r0, #1\n\t"
-        ".L3c1798_9c:\n\t"
-        "strh r0, [r4, #4]\n\t"
-        "add r0, r0, #7\n\t"
-        "strh r0, [r4, #0xc]\n\t"
-        "strh r6, [r4, #2]\n\t"
-        "movw r0, #0xffff\n\t"
-        "and r0, r0, r6, lsl #5\n\t"
-        "strh r0, [r8, #4]\n\t"
-        "strh r7, [r5, #0xec]\n\t"
-        "mov r0, #4\n\t"
-        "str r0, [r5, #0x1c]\n\t"
-        "pop {r4, r5, r6, r7, r8, pc}"
-);
-}
-
-
 __attribute__((naked)) void FUN_00399060_dup(void)
 {
     __asm__(

@@ -1700,45 +1700,6 @@ __attribute__((naked, target("thumb"))) void FUN_0045db14_dup(void)
 ".hword 0xbd10\n\t");
 }
 /* FUN_00323880 @0x323880 size 0x8a */
-__attribute__((naked, target("thumb"))) void FUN_00323880_dup(void)
-{
-    __asm__(
-        ".word 0x460cb430\n\t"
-".word 0x4603468c\n\t"
-".word 0x29006859\n\t"
-".word 0x4561bf18\n\t"
-".word 0x460bbf38\n\t"
-".word 0x6819d3f8\n\t"
-".word 0x45614419\n\t"
-".word 0x1ce1d007\n\t"
-".word 0x0107f021\n\t"
-".word 0x0c04f101\n\t"
-".word 0x0104ebac\n\t"
-".word 0x46011a52\n\t"
-".word 0x2000f8cc\n\t"
-".word 0x2200bc30\n\t"
-".word 0x0004f10c\n\t"
-".word 0xbbf8f003\n\t"
-".word 0xf006b510\n\t"
-".word 0xe8bdfa1b\n\t"
-".word 0xf0014010\n\t"
-".word 0xb530bb85\n\t"
-".word 0x781d4603\n\t"
-".word 0x460ab11d\n\t"
-".word 0x42ace003\n\t"
-".word 0x1a18d101\n\t"
-".word 0xf812bd30\n\t"
-".word 0x2c004b01\n\t"
-".word 0x1c5bd1f7\n\t"
-".word 0xb530e7f1\n\t"
-".word 0x781d4603\n\t"
-".word 0x460ab13d\n\t"
-".word 0x4b01f812\n\t"
-".word 0x42acb11c\n\t"
-".word 0x1c5bd1fa\n\t"
-".word 0x1a18e7f5\n\t"
- ".short 0xbd30\n\t");
-}
 /* FUN_00329650 @0x329650 size 0xa2 */
 __attribute__((naked, target("thumb"))) void FUN_00329650_dup(void)
 {

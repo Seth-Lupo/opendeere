@@ -336,52 +336,6 @@ __attribute__((naked)) void FUN_0044cc24_dup(void)
 }
 
 
-__attribute__((naked)) void FUN_00446a40_dup(void)
-{
-    __asm__(
-        ".syntax unified\n\t"
-        "vmov.f64 d1, d0\n\t"
-        ".inst 0xf2800010\n\t"
-        "vcmpe.f64 d1, #0\n\t"
-        "vmrs apsr_nzcv, fpscr\n\t"
-        "beq .L446a40_7c\n\t"
-        "vldr d0, [pc, #0x164]\n\t"
-        "vmul.f64 d0, d1, d0\n\t"
-        "vldr d2, [pc, #0x17c]\n\t"
-        "vcmpe.f64 d0, d2\n\t"
-        "vmrs apsr_nzcv, fpscr\n\t"
-        "bgt .L446a40_44\n\t"
-        "vldr d1, [pc, #0x174]\n\t"
-        "vcmpe.f64 d0, d1\n\t"
-        "vmrs apsr_nzcv, fpscr\n\t"
-        "blo .L446a40_44\n\t"
-        "b .L446a40_68\n\t"
-        ".L446a40_40:\n\t"
-        "vsub.f64 d0, d0, d1\n\t"
-        ".L446a40_44:\n\t"
-        "vmov.f64 d1, d2\n\t"
-        "vcmpe.f64 d0, d1\n\t"
-        "vmrs apsr_nzcv, fpscr\n\t"
-        "bgt .L446a40_40\n\t"
-        "b .L446a40_5c\n\t"
-        ".L446a40_58:\n\t"
-        "vadd.f64 d0, d0, d1\n\t"
-        ".L446a40_5c:\n\t"
-        "vcmpe.f64 d0, #0\n\t"
-        "vmrs apsr_nzcv, fpscr\n\t"
-        "blo .L446a40_58\n\t"
-        ".L446a40_68:\n\t"
-        "vldr d1, [pc, #0x100]\n\t"
-        "vmul.f64 d0, d0, d1\n\t"
-        "vmul.f64 d0, d0, d1\n\t"
-        "vldr d1, [pc, #0x134]\n\t"
-        "vmul.f64 d0, d0, d1\n\t"
-        ".L446a40_7c:\n\t"
-        "bx lr"
-);
-}
-
-
 __attribute__((naked)) void FUN_00411a68_dup(void)
 {
     __asm__(

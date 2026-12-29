@@ -5107,19 +5107,6 @@ __attribute__((naked)) void FUN_00464164_dup(void)
 }
 
 
-__attribute__((naked)) void FUN_00446a2c_dup(void)
-{
-    __asm__(
-        ".syntax unified\n\t"
-        "push {r4, lr}\n\t"
-        ".inst 0xebffffe8\n\t"
-        "vldr d1, [pc, #0x19c]\n\t"
-        "vmul.f64 d0, d0, d1\n\t"
-        "pop {r4, pc}"
-);
-}
-
-
 __attribute__((naked)) void FUN_0040ddf8_dup(void)
 {
     __asm__(

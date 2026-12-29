@@ -319,3 +319,92 @@ __attribute__((naked, target("thumb"))) void FUN_00324fbc(void)
         ".word 0x828179f0\n\t"
         );
 }
+
+/* uncatalogued gaps inside FUN_00324fbc: appended to the preceding inner
+ * entry's output section (link.ld wildcard .text.<entry>.*) */
+/* gap 0x324fd8..0x324fec (20 bytes) */
+__attribute__((naked, target("thumb"), section(".text.FUN_00324fcc.w251gap0"))) void FUN_00324fbc_gap0(void)
+{
+    __asm__(
+        ".word 0xd0012800\n\t"
+        ".word 0xbcaaf10e\n\t"
+        ".word 0xb5104770\n\t"
+        ".word 0xf161300c\n\t"
+        ".word 0xbd10eeca\n\t"
+        );
+}
+/* gap 0x32505e..0x325074 (22 bytes) */
+__attribute__((naked, target("thumb"), section(".text.FUN_00324fec.w251gap1"))) void FUN_00324fbc_gap1(void)
+{
+    __asm__(
+        ".word 0x8000f3af\n\t"
+        ".word 0xf0000020\n\t"
+        ".word 0xf3affd5e\n\t"
+        ".word 0xe7f58000\n\t"
+        ".word 0x3fac0000\n\t"
+        ".byte 0x69\n\t"
+        ".byte 0x80\n\t"
+        );
+}
+/* gap 0x325084..0x325088 (4 bytes) */
+__attribute__((naked, target("thumb"), section(".text.FUN_00325074.w251gap2"))) void FUN_00324fbc_gap2(void)
+{
+    __asm__(
+        ".word 0x806a8fe0\n\t"
+        );
+}
+/* gap 0x32509a..0x3250a0 (6 bytes) */
+__attribute__((naked, target("thumb"), section(".text.FUN_00325088.w251gap3"))) void FUN_00324fbc_gap3(void)
+{
+    __asm__(
+        ".word 0x59890000\n\t"
+        ".byte 0x32\n\t"
+        ".byte 0x80\n\t"
+        );
+}
+/* gap 0x3250a8..0x325148 (160 bytes) */
+__attribute__((naked, target("thumb"), section(".text.FUN_003250a0.w251gap4"))) void FUN_00324fbc_gap4(void)
+{
+    __asm__(
+        ".word 0xed2db510\n\t"
+        ".word 0xeef08b02\n\t"
+        ".word 0xeeb08a40\n\t"
+        ".word 0xee188a60\n\t"
+        ".word 0xf0200a90\n\t"
+        ".word 0xf1c04000\n\t"
+        ".word 0x0fc040ff\n\t"
+        ".word 0xee18d107\n\t"
+        ".word 0xf0200a10\n\t"
+        ".word 0xf1c04000\n\t"
+        ".word 0x0fc040ff\n\t"
+        ".word 0xee18d023\n\t"
+        ".word 0xee181a10\n\t"
+        ".word 0xf0000a90\n\t"
+        ".word 0xee00ff3b\n\t"
+        ".word 0xee100a10\n\t"
+        ".word 0xea6f0a10\n\t"
+        ".word 0xf01050d0\n\t"
+        ".word 0xd0110fff\n\t"
+        ".word 0x0a90ee18\n\t"
+        ".word 0x1a10ee10\n\t"
+        ".word 0xebb017c0\n\t"
+        ".word 0xd0097fe1\n\t"
+        ".word 0x1a10ee18\n\t"
+        ".word 0x0a10ee10\n\t"
+        ".word 0x001ef361\n\t"
+        ".word 0x0a90ee00\n\t"
+        ".word 0x0a60ee30\n\t"
+        ".word 0x8b02ecbd\n\t"
+        ".word 0xee18bd10\n\t"
+        ".word 0xf04f0a90\n\t"
+        ".word 0xebb1417f\n\t"
+        ".word 0xbf1c0f40\n\t"
+        ".word 0x0a10ee18\n\t"
+        ".word 0x0040ea5f\n\t"
+        ".word 0x2001d1cf\n\t"
+        ".word 0xf85ef001\n\t"
+        ".word 0x8b02ecbd\n\t"
+        ".word 0x4010e8bd\n\t"
+        ".word 0xb85ef000\n\t"
+        );
+}

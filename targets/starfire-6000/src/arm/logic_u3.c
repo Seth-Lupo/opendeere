@@ -330,18 +330,6 @@ __attribute__((naked, target("thumb"))) void FUN_00326d0c_dup(void)
 ".hword 0xbd10\n\t");
 }
 /* FUN_00321306 @0x321306 size 0x20 */
-__attribute__((naked, target("thumb"))) void FUN_00321306_dup(void)
-{
-    __asm__(
-        ".word 0x4604b510\n\t"
-".word 0x8000f3af\n\t"
-".word 0xe8bd4620\n\t"
-".word 0xf7ff4010\n\t"
-".word 0x4770bfee\n\t"
-".word 0x4fffe92d\n\t"
-".word 0x461e460c\n\t"
-".word 0x37fff04f\n\t");
-}
 /* FUN_003220f4 @0x3220f4 size 0x20 */
 __attribute__((naked, target("thumb"))) void FUN_003220f4_dup(void)
 {

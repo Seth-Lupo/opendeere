@@ -1454,36 +1454,6 @@ __attribute__((naked)) void FUN_00446e68_dup(void)
 }
 
 
-__attribute__((naked)) void FUN_004469d8_dup(void)
-{
-    __asm__(
-        ".syntax unified\n\t"
-        "vmov.f64 d2, d0\n\t"
-        "mov r1, r0\n\t"
-        "push {r4, lr}\n\t"
-        "vmov.f64 d0, d2\n\t"
-        ".inst 0xebffffa7\n\t"
-        "vldr d3, [pc, #0x1d4]\n\t"
-        "vldr d4, [pc, #0x1d8]\n\t"
-        "cmp r0, #0\n\t"
-        "beq .L4469d8_3c\n\t"
-        "vmov s0, r1\n\t"
-        "vcvt.f64.u32 d5, s0\n\t"
-        "vmov.f64 d0, d2\n\t"
-        "vmls.f64 d0, d5, d3\n\t"
-        "vmls.f64 d0, d1, d4\n\t"
-        "pop {r4, pc}\n\t"
-        ".L4469d8_3c:\n\t"
-        "vmov.f64 d0, d2\n\t"
-        "vmov s4, r1\n\t"
-        "vcvt.f64.u32 d2, s4\n\t"
-        "vmla.f64 d0, d2, d3\n\t"
-        "vmla.f64 d0, d1, d4\n\t"
-        "pop {r4, pc}"
-);
-}
-
-
 __attribute__((naked)) void FUN_003f5680_dup(void)
 {
     __asm__(

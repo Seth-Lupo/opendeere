@@ -2158,44 +2158,6 @@ __asm__(
 }
 
 /* FUN_00446a40 @0x446a40 size 0x80 */
-__attribute__((naked)) void FUN_00446a40_dup(void)
-{
-__asm__(
-".word 0xeeb01b40\n\t"
-".word 0xf2800010\n\t"
-".word 0xeeb51bc0\n\t"
-".word 0xeef1fa10\n\t"
-".word 0x0a000019\n\t"
-".word 0xed9f0b59\n\t"
-".word 0xee210b00\n\t"
-".word 0xed9f2b5f\n\t"
-".word 0xeeb40bc2\n\t"
-".word 0xeef1fa10\n\t"
-".word 0xca000005\n\t"
-".word 0xed9f1b5d\n\t"
-".word 0xeeb40bc1\n\t"
-".word 0xeef1fa10\n\t"
-".word 0x3a000001\n\t"
-".word 0xea000009\n\t"
-".word 0xee300b41\n\t"
-".word 0xeeb01b42\n\t"
-".word 0xeeb40bc1\n\t"
-".word 0xeef1fa10\n\t"
-".word 0xcafffffa\n\t"
-".word 0xea000000\n\t"
-".word 0xee300b01\n\t"
-".word 0xeeb50bc0\n\t"
-".word 0xeef1fa10\n\t"
-".word 0x3afffffb\n\t"
-".word 0xed9f1b40\n\t"
-".word 0xee200b01\n\t"
-".word 0xee200b01\n\t"
-".word 0xed9f1b4d\n\t"
-".word 0xee200b01\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
 /* FUN_0044cc24 @0x44cc24 size 0x80 */
 __attribute__((naked)) void FUN_0044cc24(void)
 {
