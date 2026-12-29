@@ -7102,7 +7102,7 @@ __attribute__((naked)) void thunk_FUN_00497efc(void) { __asm__("b FUN_00497efc")
 __attribute__((naked)) void thunk_FUN_0049f3e0(void) { __asm__("b FUN_0049f3e0"); }
 __attribute__((naked)) void thunk_FUN_004a36ac(void) { __asm__("b FUN_004a36ac"); }
 __attribute__((naked)) void thunk_FUN_004a4264(void) { __asm__("b FUN_004a4264"); }
-__attribute__((naked)) void thunk_FUN_004a4e68(void) { __asm__("b FUN_004a4e68"); }
+__attribute__((naked)) void thunk_FUN_004a4e68_dup(void) { __asm__("b FUN_004a4e68"); }
 __attribute__((naked)) void thunk_FUN_004a73a4(void) { __asm__("b FUN_004a73a4"); }
 __attribute__((naked)) void thunk_FUN_004a9a98(void) { __asm__("b FUN_004a9a98"); }
 __attribute__((naked)) void thunk_FUN_004ad7c0(void) { __asm__("b FUN_004ad7c0"); }
@@ -7116,8 +7116,8 @@ __attribute__((naked)) void thunk_FUN_004aeea4_dup(void) { __asm__("b FUN_004aee
 __attribute__((naked)) void thunk_FUN_004aeee0(void) { __asm__("b FUN_004aeee0"); }
 __attribute__((naked)) void thunk_FUN_004c8564(void) { __asm__("b FUN_004c8564"); }
 __attribute__((naked)) void thunk_FUN_004c86e4(void) { __asm__("b FUN_004c86e4"); }
-__attribute__((naked)) void thunk_FUN_004d4b48(void) { __asm__("b FUN_004d4b48"); }
-__attribute__((naked)) void thunk_FUN_004d57b4(void) { __asm__("b FUN_004d57b4"); }
+__attribute__((naked)) void thunk_FUN_004d4b48_dup(void) { __asm__("b FUN_004d4b48"); }
+__attribute__((naked)) void thunk_FUN_004d57b4_dup(void) { __asm__("b FUN_004d57b4"); }
 __attribute__((naked)) void thunk_FUN_004f8108(void) { __asm__("b FUN_004f8108"); }
 __attribute__((naked)) void thunk_FUN_0050add4(void) { __asm__("b FUN_0050add4"); }
 __attribute__((naked)) void thunk_FUN_0050ff9c(void) { __asm__("b FUN_0050ff9c"); }
