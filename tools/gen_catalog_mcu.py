@@ -732,8 +732,10 @@ def main():
 def emit_transcripts(cat, funcs, n):
     funcs.sort(key=lambda f: (f[1] - f[0], f[0]))
     chosen = [f for f in funcs if f[1] - f[0] >= 2][:n]
-    for s, e, _o, _p, _c in chosen:
-        out.append("__attribute__((naked, target(\"thumb\"))) void FUN_%08x(void)\n{\n    __asm__(\n" % (s - BASE))
+    out = []
+    for s, e, _o, pi, _c in chosen:
+        name = "FUN_%08x" % (s - BASE) if pi == 0 else "FUN_%08x_p%d" % (_o - BASE, pi)
+        out.append("__attribute__((naked, target(\"thumb\"))) void %s(void)\n{\n    __asm__(\n" % name)
         for a in range(s, e, 2):
             out.append("        \".hword 0x%04x%s\\n\"\n" % (cat.u16(a), "," if a + 2 < e else ""))
         out.append("    );\n}\n\n")

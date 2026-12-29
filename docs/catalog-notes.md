@@ -15,6 +15,13 @@ Recursive-traversal disassembly (capstone 5.0.7, Thumb-2 / M-profile). Seeds: ve
 - literal-pool code pointers: 174, string xrefs from literal pools: 104
 - printable strings: 4982
 
+## Function parts and limitations
+
+Code is chunked on address adjacency, so every catalog range is contiguous and ranges do not overlap (residual overlap 0x16 bytes). A function whose cold blocks or literal pools sit after a neighbouring function gets secondary ranges named FUN_xxxxxxxx_pN (576 of 10274 ranges); 109 ranges are <= 2 bytes (stub or single instruction). Cross-function branch targets (tail calls / shared code): 659.
+
+Not recovered statically: indirect calls (`blx rN`, vtable dispatch) and register-computed jump tables; code reachable only that way is listed as unclassified gap if it is not adjacent to a known function. Mid-size gaps in the code region that decode as plausible Thumb (e.g. 0x09f5f2, 0x11b376) are candidates for such code.
+
+
 ## Vector table anomaly
 
 96 entries. Only the reset handler and one other entry point into the image; the remaining 98 vectors hold 0x1fff0401 (bit0 set -> thumb address 0x1fff0400), i.e. outside the flash image (ROM/OTP region 0x1fff0400-0x1fff04xx, likely the STM32 system memory bootloader handler). The reset vector at 0x08000558 first loads a literal 0x08000481 and branches to the real startup code at 0x08000480.
