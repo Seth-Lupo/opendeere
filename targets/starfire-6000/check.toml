@@ -57313,6 +57313,7 @@ offset = "0x4e772c"
 size = "0xd68"
 thumb = false
 
+symbol = "FUN_004e772c"
 [functions.FUN_004e84f8]
 offset = "0x4e84f8"
 size = "0x6c"
