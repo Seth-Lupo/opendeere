@@ -5,36 +5,6 @@ __attribute__((naked, target("thumb"))) void FUN_00323878_dup(void)
     __asm__(
         ".word 0x47704800\n\t");
 }
-/* thunk_FUN_0032280c @0x328808 size 0x4 */
-__attribute__((naked, target("thumb"))) void thunk_FUN_0032280c_dup(void)
-{
-    __asm__(
-        ".word 0xb800f7fa\n\t");
-}
-/* thunk_FUN_00324614 @0x324318 size 0x4 */
-__attribute__((naked, target("thumb"))) void thunk_FUN_00324614_dup(void)
-{
-    __asm__(
-        ".word 0xb97cf000\n\t");
-}
-/* thunk_FUN_00324934 @0x32431c size 0x4 */
-__attribute__((naked, target("thumb"))) void thunk_FUN_00324934_dup(void)
-{
-    __asm__(
-        ".word 0xbb0af000\n\t");
-}
-/* thunk_FUN_0032a252 @0x329f88 size 0x4 */
-__attribute__((naked, target("thumb"))) void thunk_FUN_0032a252_dup(void)
-{
-    __asm__(
-        ".word 0xb963f000\n\t");
-}
-/* thunk_FUN_00361a94 @0x3265de size 0x4 */
-__attribute__((naked, target("thumb"))) void thunk_FUN_00361a94_dup(void)
-{
-    __asm__(
-        ".word 0xb999f10d\n\t");
-}
 /* FUN_00321d4c @0x321d4c size 0x6 */
 __attribute__((naked, target("thumb"))) void FUN_00321d4c_dup(void)
 {
