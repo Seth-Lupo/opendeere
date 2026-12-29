@@ -3,3 +3,5 @@ FUN_00511184 asmgen: /* FUN_00511184: 1386 lines, 1060 .inst, 7 .word, exact=Fal
 FUN_00455cdc verify DIFF 3413/3416
 FUN_004d0ea4 asmgen: /* FUN_004d0ea4: 644 lines, 211 .inst, 8 .word, exact=False */
 FUN_004b0b84 asmgen: /* FUN_004b0b84: 578 lines, 402 .inst, 1 .word, exact=False */
+FUN_004fc7fc asmgen: /* FUN_004fc7fc: 515 lines, 200 .inst, 12 .word, exact=False */
+FUN_004ff908 asmgen: /* FUN_004ff908: 511 lines, 100 .inst, 1 .word, exact=False */
