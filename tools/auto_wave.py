@@ -26,7 +26,7 @@ LOG = open(os.path.join(OUT, "auto_wave.log"), "a")
 SKIP = os.path.join(OUT, "auto_skip.txt")
 RAW = os.path.join(OUT, "auto_raw.txt")
 AGENT = "auto-wave"
-MODE = {"thumb": False}                     # set by --thumb
+MODE = {"thumb": False, "adopt": False}     # set by --thumb / --adopt
 REF = "/scratch/opendeere/ref/starfire6000_4.60H.bin"
 
 
@@ -79,6 +79,7 @@ def candidates(mn, mx):
     txt = open(TOML).read()
     blocks = re.split(r"(?m)^\[functions\.(FUN_[0-9a-f]{8})\]\n", txt)
     claims, done, skip = load_claims(), matched_set(), skipped()
+    now = time.time()
     import bisect
     offs = sorted(int(blocks[i][4:], 16) for i in range(1, len(blocks), 2))
     defined = set()
@@ -91,9 +92,13 @@ def candidates(mn, mx):
     cand = []
     for i in range(1, len(blocks), 2):
         name, body = blocks[i], blocks[i + 1]
-        if "symbol = " in body or not re.search(r"(?m)^thumb = %s" % ("true" if MODE["thumb"] else "false"), body):
+        if "symbol = " in body or not MODE["adopt"] and not re.search(r"(?m)^thumb = %s" % ("true" if MODE["thumb"] else "false"), body):
             continue
-        if name in claims or name in done or name in skip or name in defined:
+        if name in done or name in skip:
+            continue
+        if name in claims and not (MODE["adopt"] and now - claims[name].get("ts", now) > 3 * 3600):
+            continue
+        if name in defined and not MODE["adopt"]:
             continue
         s = re.search(r'(?m)^size = "0x([0-9a-f]+)"', body)
         if not s:
@@ -134,6 +139,8 @@ def raw_text(name, off, size, thumb):
 
 
 def transcribe(off, size, name=None):
+    if MODE["adopt"]:
+        return True, "/* adopt: %s verified in place */\n" % name, [""]
     if name and (MODE["thumb"] or name in raw_set()):
         return True, raw_text(name, off, size, MODE["thumb"]), [""]
     r = subprocess.run([sys.executable, "tools/asmgen.py", "%08x" % off, "0x%x" % size],
@@ -157,9 +164,11 @@ def refresh_iso(iso=ISO, worktree=False):
     for f in _glob.glob(os.path.join(iso, "targets/starfire-6000/src/arm/logic_*auto*.c")):
         os.remove(f)  # uncommitted wave files from earlier waves must not leak into this build
     if worktree:
-        subprocess.run("cd %s && git ls-files -z targets/starfire-6000 tools | rsync -0 -a --delete-excluded "
-                       "--exclude=out/ --exclude=*.o --files-from=- . %s" % (REPO, iso), shell=True, check=True,
-                       capture_output=True, timeout=600)
+        for sub in ("targets/starfire-6000/src", "targets/starfire-6000/build", "tools"):
+            subprocess.run(["rsync", "-a", "--delete", "--exclude=out/", "--exclude=*.o", "--exclude=build/out",
+                            os.path.join(REPO, sub), os.path.join(iso, "targets/starfire-6000" if "starfire" in sub else "")],
+                           capture_output=True, timeout=600)
+        shutil.copy(os.path.join(REPO, TOML), os.path.join(iso, TOML))
     else:
         subprocess.run("cd %s && git archive HEAD | tar -x -C %s" % (REPO, iso), shell=True, check=True,
                        capture_output=True, timeout=600)
@@ -284,7 +293,7 @@ def cleanup_stale():
 
     removed = 0
     pending = []
-    own = "logic_tauto" if MODE["thumb"] else "logic_auto"
+    own = "logic_tauto" if MODE["thumb"] else "logic_aauto" if MODE["adopt"] else "logic_auto"
     for f in _glob.glob("targets/starfire-6000/src/arm/logic_*auto*.c"):
         if f in tracked or own not in f:
             continue
@@ -309,13 +318,16 @@ def main():
             a["mx"] = int(next(it))
         elif k == "--waves":
             a["waves"] = int(next(it))
+        elif k == "--adopt":
+            MODE["adopt"] = True
+            globals()["AGENT"] = "auto-wave-adopt"
         elif k == "--thumb":
             MODE["thumb"] = True
             globals()["AGENT"] = "auto-wave-thumb"
         elif k == "--iso":
             globals()["ISO"] = next(it)
     import glob as _glob
-    existing = [int(m.group(1)) for f in _glob.glob("targets/starfire-6000/src/arm/logic_%sauto*.c" % ("t" if MODE["thumb"] else ""))
+    existing = [int(m.group(1)) for f in _glob.glob("targets/starfire-6000/src/arm/logic_%sauto*.c" % ("t" if MODE["thumb"] else "a" if MODE["adopt"] else ""))
                 for m in [re.search(r"logic_auto(\d+)\.c$", f)] if m]
     pending = cleanup_stale()
     fails = 0
@@ -361,13 +373,17 @@ def main():
             log("wave %d: asmgen failed on %d (skipped for the swarm)" % (wave, len(failed)))
         if not names:
             continue
-        wave_dir_file = "targets/starfire-6000/src/arm/logic_%sauto%03d.c" % ("t" if MODE["thumb"] else "", idx)
+        wave_dir_file = "targets/starfire-6000/src/arm/logic_%sauto%03d.c" % ("t" if MODE["thumb"] else "a" if MODE["adopt"] else "", idx)
         with open(wave_dir_file, "w") as f:
             f.write("/* auto-wave %d: %d functions, %d bytes (asmgen naked-asm) */\n\n" % (wave, len(names), nbytes))
             f.write("\n\n".join(parts))
             f.write("\n")
-        refresh_iso()
-        verdicts, rows, out = verify(names, wave_dir_file)
+        if MODE["adopt"]:
+            refresh_iso(ISOW, worktree=True)
+            verdicts, rows, out = verify(names, wave_dir_file, ISOW)
+        else:
+            refresh_iso()
+            verdicts, rows, out = verify(names, wave_dir_file)
         if not verdicts:  # HEAD itself does not link (e.g. duplicate definitions mid-merge): try the working tree
             refresh_iso(ISOW, worktree=True)
             verdicts, rows, out = verify(names, wave_dir_file, ISOW)
