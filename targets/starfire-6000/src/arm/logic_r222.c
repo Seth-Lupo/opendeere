@@ -125,7 +125,7 @@ __attribute__((naked)) void FUN_00444868(void)
         "vmov s0, r0"
 );
 }
-__attribute__((naked)) void FUN_003ac12c(void)
+__attribute__((naked)) void FUN_003ac12c_r222old(void)
 {
     __asm__(
         "push {r4, r5, r6, r7, r8, lr}\n\t"
@@ -468,39 +468,39 @@ __attribute__((naked)) void FUN_00448278(void)
         "add r4, r4, #1"
 );
 }
+/* FUN_0042c050: raw transcription of the leading gap 0x42c050..0x42c0c4 (nested FUN_0042c0c4 owns 0x42c0c4..0x42c774); tail gap 0x42c774..0x42c960 (492 B) has no catalog entry - r228 */
 __attribute__((naked)) void FUN_0042c050(void)
 {
     __asm__(
-        "push {r4, r5, r6, r7, r8, sb, sl, fp, lr}\n\t"
-        "mov r4, r1\n\t"
-        "sub sp, sp, #0x164\n\t"
-        "mov sb, r2\n\t"
-        "ldr r7, [pc, #0xc54]\n\t"
-        "mov r2, r4\n\t"
-        "add r1, r0, r7\n\t"
-        "add r0, r0, #0xd0000\n\t"
-        "add r0, r0, #0x70\n\t"
-        ".inst 0xeb018769\n\t"
-        "sub r0, r0, #0xd0000\n\t"
-        "sub r0, r0, #0x70\n\t"
-        "add r1, r0, r7\n\t"
-        "add r0, r0, #0xdb000\n\t"
-        "add r0, r0, #0xab0\n\t"
-        ".inst 0xeb018584\n\t"
-        "sub r5, r0, #0xdb000\n\t"
-        "sub r5, r5, #0xab0\n\t"
-        "add r0, r5, #0xd8000\n\t"
-        "add r0, r0, #0x3c0\n\t"
-        ".inst 0xeb020c42\n\t"
-        "mov r8, #1\n\t"
-        "mov r2, r0\n\t"
-        "add r6, r7, #0xa10\n\t"
-        "str r8, [sp]\n\t"
-        "add r3, r5, r6\n\t"
-        "add r1, r5, r7\n\t"
-        "mov r0, r5\n\t"
-        ".inst 0xebfea15e"
-);
+        ".word 0xe92d4ff0\n\t"
+        ".word 0xe1a04001\n\t"
+        ".word 0xe24ddf59\n\t"
+        ".word 0xe1a09002\n\t"
+        ".word 0xe59f7c54\n\t"
+        ".word 0xe1a02004\n\t"
+        ".word 0xe0801007\n\t"
+        ".word 0xe280080d\n\t"
+        ".word 0xe2800070\n\t"
+        ".word 0xeb018769\n\t"
+        ".word 0xe240080d\n\t"
+        ".word 0xe2400070\n\t"
+        ".word 0xe0801007\n\t"
+        ".word 0xe2800adb\n\t"
+        ".word 0xe2800eab\n\t"
+        ".word 0xeb018584\n\t"
+        ".word 0xe2405adb\n\t"
+        ".word 0xe2455eab\n\t"
+        ".word 0xe2850936\n\t"
+        ".word 0xe2800d0f\n\t"
+        ".word 0xeb020c42\n\t"
+        ".word 0xe3a08001\n\t"
+        ".word 0xe1a02000\n\t"
+        ".word 0xe2876ea1\n\t"
+        ".word 0xe58d8000\n\t"
+        ".word 0xe0853006\n\t"
+        ".word 0xe0851007\n\t"
+        ".word 0xe1a00005\n\t"
+        ".word 0xebfea15e\n\t");
 }
 __attribute__((naked)) void FUN_0049c1bc(void)
 {
