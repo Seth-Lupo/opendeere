@@ -28,7 +28,8 @@ NUDGE_EVERY=1800                   # TUI nudges at most every 30 min
 INJECT_EVERY=5400                  # CLI injections into the parent at most every 90 min
 GLM_LAUNCH_EVERY=1200
 export PATH=$(dirname $OC):$TC:$PATH PYTHONPATH=/tmp/opencode/py
-export OPENCODE_CONFIG=$REPO/opencode.json XDG_DATA_HOME=$R/oc-state/data XDG_CACHE_HOME=$R/oc-state/cache XDG_STATE_HOME=$R/oc-state/state
+export OPENCODE_CONFIG=$REPO/opencode.json XDG_DATA_HOME=$R/oc-state/data XDG_CACHE_HOME=$R/oc-state/cache XDG_STATE_HOME=$R/oc-state/state XDG_CONFIG_HOME=$R/oc-state/config
+mkdir -p $R/oc-state/config   # NFS home is over quota; keep opencode off ~/.config
 cd $REPO || exit 1
 mkdir -p out
 W=$REPO/out/watchdog.log
@@ -48,14 +49,18 @@ session_stats() {  # parent_id parent_idle_min active_children children  (active
 import sqlite3, time
 db = sqlite3.connect("file:/scratch/opendeere/oc-state/data/opencode/opencode.db?mode=ro", uri=True)
 now = time.time()*1000
-rows = db.execute("select id, parent_id, (select max(time_updated) from message m where m.session_id=s.id) from session s").fetchall()
+rows = db.execute("select id, parent_id, time_created, (select max(time_updated) from message m where m.session_id=s.id) from session s").fetchall()
 kids = {}
-for sid, par, last in rows:
+for sid, par, cre, last in rows:
     if par: kids.setdefault(par, []).append(last or 0)
 if not kids: print("none 0 0 0"); raise SystemExit
-parent = max(kids, key=lambda p: len(kids[p]))
-plast = [last for sid, par, last in rows if sid == parent][0] or 0
-print(parent, (now-plast)/60000, sum(1 for l in kids[parent] if now-l < 1800000), len(kids[parent]))
+own = {sid: last or 0 for sid, par, cre, last in rows}
+fam = {p: max([own.get(p, 0)] + kids[p]) for p in kids}
+# the live orchestrator = the newest root session whose family (itself + subagents) was active in the last 3h
+cands = [p for p in kids if now - fam[p] < 3*3600*1000] or list(kids)
+created = {sid: cre for sid, par, cre, last in rows}
+parent = max(cands, key=lambda p: created.get(p, 0))
+print(parent, (now-own.get(parent, 0))/60000, sum(1 for l in kids[parent] if now-l < 1800000), len(kids[parent]))
 EOF
 }
 
@@ -116,7 +121,7 @@ while true; do
       if [ "$GLM_DOWN_CYCLES" -ge 1 ] && [ $((now - LAST_GLM_LAUNCH)) -ge $GLM_LAUNCH_EVERY ]; then
         LAST_GLM_LAUNCH=$now
         log "GLM still down - relaunching SGLang on pax009"
-        ssh -o BatchMode=yes -o ConnectTimeout=20 pax009 'pgrep -f sglang.launch_server >/dev/null && echo "sglang already running on pax009" || { export ROOT=${ROOT:-/scratch/slupo01/glm}; nohup bash /scratch/slupo01/glm/bin/start_server.sh > /scratch/slupo01/glm/server.watchdog.log 2>&1 & echo "launched: $(date -Is)"; }' >> $W 2>&1
+        timeout 150 ssh -o BatchMode=yes -o ConnectTimeout=20 pax009 'pgrep -f sglang.launch_server >/dev/null && echo "sglang already running on pax009" || { export ROOT=${ROOT:-/scratch/slupo01/glm}; nohup bash /scratch/slupo01/glm/bin/start_server.sh > /scratch/slupo01/glm/server.watchdog.log 2>&1 < /dev/null & echo "launched: $(date -Is)"; }' >> $W 2>&1 || log "pax009 relaunch ssh timed out" 
       fi
       nudge "WATCHDOG: GLM endpoint is DOWN. Pause LLM-heavy work, journal a BLOCKED note with the time, and retry every few minutes; the operator is resolving the model server."
     fi

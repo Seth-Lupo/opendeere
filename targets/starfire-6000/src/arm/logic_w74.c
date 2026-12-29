@@ -721,7 +721,7 @@ __attribute__((naked)) void FUN_0043d9b4(void)
 ;
 }
 
-__attribute__((naked)) void FUN_00441288(void)
+__attribute__((naked)) void FUN_00441288_dup(void)
 {
     __asm__(
         "mov r1, r3\n\t"
@@ -2697,7 +2697,7 @@ __attribute__((naked)) void FUN_00448304(void)
 ;
 }
 
-__attribute__((naked)) void FUN_0044bc24(void)
+__attribute__((naked)) void FUN_0044bc24_dup(void)
 {
     __asm__(
         ".inst 0xe28f1f5c\n\t"
@@ -3149,7 +3149,7 @@ __attribute__((naked)) void FUN_004530a4(void)
 ;
 }
 
-__attribute__((naked)) void FUN_004567ec(void)
+__attribute__((naked)) void FUN_004567ec_dup(void)
 {
     __asm__(
         "beq .L456828\n\t"

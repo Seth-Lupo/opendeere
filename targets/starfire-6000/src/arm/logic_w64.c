@@ -417,7 +417,7 @@ __attribute__((naked)) void FUN_0052c1ac(void)
 ;
 }
 
-__attribute__((naked)) void FUN_003ac938(void)
+__attribute__((naked)) void FUN_003ac938_dup(void)
 {
     __asm__(
         "push {r0, r4, r5, r6, r7, r8, sb, sl, fp, lr}\n\t"

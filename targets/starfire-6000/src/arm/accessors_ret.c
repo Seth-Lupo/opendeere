@@ -5,7 +5,7 @@ unsigned FUN_00344dc0(void) { return ~0x80000000U; }
 int FUN_0039eb4c(void) { return 1; }
 int FUN_0039eb5c(void) { return 1; }
 unsigned FUN_003ab960(void) { return ~0U; }
-int FUN_003acf78(void) { return 0xf; }
+int FUN_003acf78_dup(void) { return 0xf; }
 int FUN_003ade04(void) { return 1; }
 int FUN_003bd750(void) { return 1; }
 int FUN_003be890(void) { return 4; }

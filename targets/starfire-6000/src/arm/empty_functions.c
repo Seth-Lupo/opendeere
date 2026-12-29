@@ -175,7 +175,7 @@ void FUN_005057bc(void)
 void FUN_00509724(void)
 {
 }
-void FUN_0050ab40(void)
+void FUN_0050ab40_dup(void)
 {
 }
 void FUN_0050b0d8(void)

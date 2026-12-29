@@ -28,7 +28,7 @@
       "name": "GLM-5.4 Uncensored (pax009, 8xH200)",
       "options": {
         "baseURL": "http://127.0.0.1:30000/v1",
-        "apiKey": "{env:GLM_API_KEY}",
+        "apiKey": "ed809b97ebd7e0aab8a3f77e7353e6323622f8a452cccb1d",
         "timeout": 600000
       },
       "models": {

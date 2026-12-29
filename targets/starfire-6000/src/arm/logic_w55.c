@@ -623,7 +623,7 @@ __attribute__((naked)) void FUN_003980c0(void)
 ;
 }
 
-__attribute__((naked)) void FUN_0042864c(void)
+__attribute__((naked)) void FUN_0042864c_dupFUN_0042864c(void)
 {
     __asm__(
         ".word 0xe92d4038\n\t"

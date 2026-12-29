@@ -29,7 +29,7 @@ __attribute__((noinline)) double FUN_0049f258(p) const void *p; { return *(const
 __attribute__((noinline)) double FUN_0049f348(p) const void *p; { return *(const double *)((const char *)p + 0x10); }
 __attribute__((noinline)) double FUN_0049f354(p) const void *p; { return *(const double *)((const char *)p + 0xd0); }
 __attribute__((noinline)) double FUN_004c9168(p) const void *p; { return *(const double *)p; }
-__attribute__((noinline)) double FUN_0050ac90(p) const void *p; { return *(const double *)((const char *)p + 8); }
+__attribute__((noinline)) double FUN_0050ac90_dup(p) const void *p; { return *(const double *)((const char *)p + 8); }
 __attribute__((noinline)) double FUN_0050ad28(p) const void *p; { return *(const double *)p; }
 __attribute__((noinline)) double FUN_0051552c(p) const void *p; { return *(const double *)((const char *)p + 0x28); }
 __attribute__((noinline)) double FUN_00515534(p) const void *p; { return *(const double *)((const char *)p + 0x18); }

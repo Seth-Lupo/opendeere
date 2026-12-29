@@ -22,7 +22,7 @@ Everything lives in `/scratch/slupo01/glm/`:
 | `bin/start_tunnel.sh` | optional cloudflared public tunnel -> https://glm.sethlupo.com/v1 |
 | `sglang.sif` | Apptainer image `docker://lmsysorg/sglang@sha256:6c4fadbd01157be28aa5b98fa62254d1f6e403881658bb5bdaba9d96cdaf073d` |
 | `compat.path` | CUDA 13.1 compat lib dir (driver too old for the image); prepended to `LD_LIBRARY_PATH` |
-| `server.yaml` | `api-key: <redacted>` |
+| `server.yaml` | `api-key: ed809b97ebd7e0aab8a3f77e7353e6323622f8a452cccb1d` |
 | `hf.env` | `HF_TOKEN=...` (needed for downloads only) |
 | `hfcache/`, `home/`, `tmp/` | HF cache, container home, apptainer tmp |
 | `server.log` | SGLang log (`Decode batch, #running-req ... token usage ...`) |
@@ -77,6 +77,7 @@ tail -f server.log        # wait for "The server is fired up and ready to roll!"
 | `/scratch/opendeere/oc-state/` | opencode XDG data/cache/state (sessions DB `data/opencode/opencode.db`) |
 | `/scratch/opendeere/megaswarm.sh` | starts the orchestrator tmux session `megaswarm` |
 | `/scratch/opendeere/grind.sh` | foreman (tmux `od-foreman`), `/scratch/opendeere/repo/tools/watchdog.sh` (tmux `od-watchdog`) |
+| `/scratch/opendeere/repo/tools/auto_wave.py` | deterministic transcription driver (tmux `od-auto`, log `out/auto_wave.out`) |
 | `/tmp/opencode/wK/` | per-subagent scratch (iso build trees, logs) |
 
 ### Tunnel to the model (pax186 -> pax009)
@@ -100,7 +101,28 @@ The watchdog re-opens the tunnel and (after 10 min down) relaunches SGLang on pa
 ./od glm       # shell on pax009      (ssh -F .ssh_config od-glm)
 ```
 
-## 4. Handoff when the GPU job expires
+## 4. Handoff when a job expires
+
+### Swarm node job (pax186) — tmux sessions die with the job
+Every opencode process and tmux session started on pax186 lives inside the Slurm job that
+was running when it was created, so when that job ends they are all killed (this happened
+2026-12-28 16:22). Queue the next node job before the current one expires, then after the
+swap run from the Mac:
+
+```bash
+./od ssh "bash /scratch/opendeere/megaswarm.sh"                       # tmux megaswarm (orchestrator TUI)
+./od ssh "tmux new-session -d -s od-watchdog 'bash /scratch/opendeere/repo/tools/watchdog.sh'"
+./od ssh "tmux send-keys -t megaswarm 'RESUME: last committed wave is in git log; dispatch the next wave now' Enter"
+./od ssh "tmux new-session -d -s od-auto -c /scratch/opendeere/repo 'export PATH=/scratch/opendeere/tools/gcc-8-2019q3/xpack-arm-none-eabi-gcc-8.3.1-1.4/bin:\$PATH PYTHONPATH=/tmp/opencode/py; while true; do python3 tools/auto_wave.py --min 1 --max 1000000 --max-bytes 16384 >> out/auto_wave.out 2>&1; sleep 10; done'"
+```
+tmux `od-auto` is the deterministic no-LLM driver (`tools/auto_wave.py`): asmgen naked-asm
+transcription of every unclaimed ARM function, largest first, verified in an iso tree built
+from the last commit, one commit per wave; log `out/auto_wave.out`, failures `out/auto_skip.txt`.
+Check `squeue -u $USER` for the node job's `TIME_LIMIT`; `opendeere-48h` (8621785) ends
+~19:30 EST 2026-12-30 (`h200full2` 8614969 on pax009 ends ~16:18 EST 2026-12-29).
+The repo (`/scratch/opendeere/repo`, git) survives; only the processes are lost.
+
+### GLM server job (pax009)
 
 1. Queue the replacement job (step 1) at least a few hours before `squeue` shows <2h left.
 2. When the old job ends the server dies with it. Watchdog: GLM down 10 min ->

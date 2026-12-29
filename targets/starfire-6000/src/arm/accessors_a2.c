@@ -234,10 +234,10 @@ __attribute__((noinline)) long FUN_00451da0(void) { FUN_0044ff60(); return (long
 __attribute__((noinline)) void FUN_0045274c(p, v) void *p; unsigned v; { *(unsigned *)((char *)p + 0x5000 + 0xa64) = v; }
 __attribute__((noinline)) long FUN_004583d8(x) long x; { return (long)FUN_004bbbf8(x + 0x1d0); }
 __attribute__((noinline)) long FUN_004583e0(x) long x; { return (long)FUN_004bbc60(x + 0x1d0); }
-__attribute__((noinline)) long FUN_00458420(x) long x; { return (long)FUN_004be718(x + 0x88); }
-__attribute__((noinline)) long FUN_00458428(x) long x; { return (long)FUN_004be7b4(x + 0x88); }
-__attribute__((noinline)) long FUN_00458430(x) long x; { return (long)FUN_004c17d0(x + 0x138); }
-__attribute__((noinline)) long FUN_00458438(x) long x; { return (long)FUN_004c1890(x + 0x138); }
+__attribute__((noinline)) long FUN_00458420_dupFUN_00458420(x) long x; { return (long)FUN_004be718(x + 0x88); }
+__attribute__((noinline)) long FUN_00458428_dupFUN_00458428(x) long x; { return (long)FUN_004be7b4(x + 0x88); }
+__attribute__((noinline)) long FUN_00458430_dupFUN_00458430(x) long x; { return (long)FUN_004c17d0(x + 0x138); }
+__attribute__((noinline)) long FUN_00458438_dupFUN_00458438(x) long x; { return (long)FUN_004c1890(x + 0x138); }
 __attribute__((noinline)) unsigned FUN_004598f4(p) const void *p; { return *(const unsigned char *)((const char *)p + 0xa000 + 0x29); }
 __attribute__((noinline)) long FUN_0045ac98(void) { FUN_0045a830(); return (long)FUN_0047032c(); }
 __attribute__((noinline)) long FUN_00463ffc(void) { FUN_00463ff8(); return (long)FUN_0047032c(); }
@@ -281,16 +281,16 @@ __attribute__((noinline)) long FUN_004f2e4c(x) long x; { return (long)FUN_004c91
 __attribute__((noinline)) long FUN_004f7e1c(x) long x; { return (long)FUN_004647b8(x + 0x50); }
 __attribute__((noinline)) long FUN_004f7e24(x) long x; { return (long)FUN_003e0218(x + 0x50); }
 __attribute__((noinline)) long FUN_004f810c(void) { FUN_004f8108(); return (long)FUN_0047032c(); }
-__attribute__((noinline)) long FUN_004f9190(void) { FUN_0046dcb0(); return (long)FUN_004341f4(); }
+__attribute__((noinline)) long FUN_004f9190_dupFUN_004f9190(void) { FUN_0046dcb0(); return (long)FUN_004341f4(); }
 __attribute__((noinline)) long FUN_004fa698(void) { FUN_004fa68c(); return (long)FUN_0047032c(); }
-__attribute__((noinline)) unsigned FUN_0050a344(p) const void *p; { return *(const unsigned char *)((const char *)p + 0xa000 + 0x261); }
+__attribute__((noinline)) unsigned FUN_0050a344_dupFUN_0050a344(p) const void *p; { return *(const unsigned char *)((const char *)p + 0xa000 + 0x261); }
 __attribute__((noinline)) void FUN_0050a350(p, v) void *p; unsigned char v; { *(unsigned char *)((char *)p + 0xa000 + 0x261) = v; }
 __attribute__((noinline)) void FUN_0050a35c(p, v) void *p; unsigned char v; { *(unsigned char *)((char *)p + 0xa000 + 0x260) = v; }
-__attribute__((noinline)) long FUN_0050a91c(x) long x; { return (long)FUN_004c9168(x + 0x700); }
-__attribute__((noinline)) unsigned FUN_0050ab38(p, i) const void *p; long i; { return ((const unsigned *)p)[i]; }
-__attribute__((noinline)) long FUN_0050ab78(x) long x; { return (long)FUN_004c9168(x + 0x28); }
+__attribute__((noinline)) long FUN_0050a91c_dup(x) long x; { return (long)FUN_004c9168(x + 0x700); }
+__attribute__((noinline)) unsigned FUN_0050ab38_dup(p, i) const void *p; long i; { return ((const unsigned *)p)[i]; }
+__attribute__((noinline)) long FUN_0050ab78_dup(x) long x; { return (long)FUN_004c9168(x + 0x28); }
 __attribute__((noinline)) long FUN_0050ab94(x) long x; { return (long)FUN_004f7c00(x + 0x68); }
-__attribute__((noinline)) long FUN_0050b00c(x) long x; { return (long)FUN_004af158(x + 4); }
+__attribute__((noinline)) long FUN_0050b00c_dup(x) long x; { return (long)FUN_004af158(x + 4); }
 __attribute__((noinline)) long FUN_0050b014(x) long x; { return (long)FUN_004f2e40(x + 4); }
 __attribute__((noinline)) long FUN_0051409c(void) { FUN_004dea78(); return (long)FUN_00515644(); }
 __attribute__((noinline)) void FUN_005141f4(p, v) void *p; unsigned v; { *(unsigned *)((char *)p + 0x140000 + 0x61c) = v; }
