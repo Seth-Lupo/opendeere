@@ -1,85 +1,61 @@
-/* auto-wave 1: 28 functions, 11726 bytes (asmgen naked-asm) */
+/* auto-wave 1: 20 functions, 1120 bytes (asmgen naked-asm) */
 
-/* adopt: FUN_00324614 verified in place */
-
-
-/* adopt: FUN_004443e8 verified in place */
+/* adopt: FUN_0042fab4 verified in place */
 
 
-/* adopt: FUN_00423258 verified in place */
+/* adopt: FUN_00400424 verified in place */
 
 
-/* adopt: FUN_00365094 verified in place */
+/* adopt: FUN_003e8f0c verified in place */
 
 
-/* adopt: FUN_004a4e68 verified in place */
+/* adopt: FUN_0047cde0 verified in place */
 
 
-/* adopt: FUN_003bd368 verified in place */
+/* adopt: FUN_003e5cbc verified in place */
 
 
-/* adopt: FUN_003b9988 verified in place */
+/* adopt: FUN_004ee33c verified in place */
 
 
-/* adopt: FUN_0035d5c8 verified in place */
+/* adopt: FUN_003eb9d8 verified in place */
 
 
-/* adopt: FUN_0052c574 verified in place */
+/* adopt: FUN_004a23f4 verified in place */
 
 
-/* adopt: FUN_004f6d1c verified in place */
+/* adopt: FUN_004ee308 verified in place */
 
 
-/* adopt: FUN_003b23f0 verified in place */
+/* adopt: FUN_00436b8c verified in place */
 
 
-/* adopt: FUN_00382374 verified in place */
+/* adopt: FUN_00428794 verified in place */
 
 
-/* adopt: FUN_0033ad6c verified in place */
+/* adopt: FUN_00468190 verified in place */
 
 
-/* adopt: FUN_0032914c verified in place */
+/* adopt: FUN_003e0dc4 verified in place */
 
 
-/* adopt: FUN_00328b44 verified in place */
+/* adopt: FUN_004a23ec verified in place */
 
 
-/* adopt: FUN_0032753c verified in place */
+/* adopt: FUN_004a23e4 verified in place */
 
 
-/* adopt: FUN_00322344 verified in place */
+/* adopt: FUN_004a23dc verified in place */
 
 
-/* adopt: FUN_0032533c verified in place */
+/* adopt: FUN_00470048 verified in place */
 
 
-/* adopt: FUN_007af0c6 verified in place */
+/* adopt: FUN_0041555c verified in place */
 
 
-/* adopt: FUN_00326618 verified in place */
+/* adopt: FUN_003da3c8 verified in place */
 
 
-/* adopt: FUN_0032a640 verified in place */
-
-
-/* adopt: FUN_003280f8 verified in place */
-
-
-/* adopt: FUN_00325990 verified in place */
-
-
-/* adopt: FUN_00485030 verified in place */
-
-
-/* adopt: FUN_00323880 verified in place */
-
-
-/* adopt: FUN_0046e600 verified in place */
-
-
-/* adopt: FUN_00324fbc verified in place */
-
-
-/* adopt: FUN_0032bb10 verified in place */
+/* adopt: FUN_004649e8 verified in place */
 

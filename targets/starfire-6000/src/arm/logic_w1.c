@@ -3,7 +3,7 @@
 extern void *FUN_003718e0(void *p);
 extern void FUN_00345270(int *entry, int sign);
 extern void FUN_0035c354(unsigned int *self);
-extern void FUN_0035be48(unsigned int *self);
+extern void FUN_0035be48_dup(unsigned int *self);
 extern void FUN_0035bda8(unsigned int *self);
 
 /* 0x35c4c4: refresh local steering state from peer objects.  */
