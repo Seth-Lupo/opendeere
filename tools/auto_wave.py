@@ -94,12 +94,12 @@ def candidates(mn, mx):
         name, body = blocks[i], blocks[i + 1]
         if "symbol = " in body or not MODE["adopt"] and not re.search(r"(?m)^thumb = %s" % ("true" if MODE["thumb"] else "false"), body):
             continue
-        if name in done or name in skip:
-            continue
+        if name in done and not MODE["adopt"] or name in skip and not MODE["adopt"]:
+            continue  # adopt: a MATCHED report without a catalog mark still needs in-place verification
         if name in claims and not (MODE["adopt"] and now - claims[name].get("ts", now) > 3 * 3600):
             continue
-        if name in defined and not MODE["adopt"]:
-            continue
+        if name in defined and not MODE["adopt"] and name not in raw_set():
+            continue  # raw retry replaces a body that failed verification
         s = re.search(r'(?m)^size = "0x([0-9a-f]+)"', body)
         if not s:
             continue
@@ -210,7 +210,8 @@ def dedupe_iso(iso, out, mine):
             pairs.setdefault(name, (f1, f2))
     stripped = set()
     for name, files in pairs.items():
-        order = sorted(files, key=lambda b: (0 if re.search(r"logic_u\d+\.c$", b) else 1 if "accessors" not in b else 2, b))
+        order = sorted(files, key=lambda b: (0 if re.search(r"logic_u\d+\.c$", b) else 3 if "accessors" in b
+                                             else 2 if "auto" in b else 1, b))  # never strip the driver's own body first
         for base in order:
             hits = _glob.glob(os.path.join(iso, "targets/starfire-6000/src", "*", base))
             if hits and strip_function(hits[0], name):

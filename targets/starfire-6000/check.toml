@@ -59645,11 +59645,13 @@ offset = "0x4ee308"
 size = "0x34"
 thumb = false
 
+symbol = "FUN_004ee308"
 [functions.FUN_004ee33c]
 offset = "0x4ee33c"
 size = "0x48"
 thumb = false
 
+symbol = "FUN_004ee33c"
 [functions.FUN_004ee384]
 offset = "0x4ee384"
 size = "0xe4"
