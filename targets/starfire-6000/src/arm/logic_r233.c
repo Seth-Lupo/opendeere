@@ -4314,13 +4314,7 @@ __attribute__((naked, target("thumb"))) void FUN_0032b544(void)
 ".hword 0xbd30\n\t");
 }
 /* FUN_0032b590 @0x32b590 size 0xc slot 12 */
-__attribute__((naked, target("thumb"))) void FUN_0032b590(void)
-{
-    __asm__(
-        ".word 0xf000b510\n\t"
-".word 0xf144f803\n\t"
-".word 0xbd10fecd\n\t");
-}
+/* now plain C in src/thumb1/logic_t1_natural.c (needs the Thumb-1 build flags) */
 /* FUN_0032b59c @0x32b59c size 0x18 slot 24 */
 __attribute__((naked, target("thumb"))) void FUN_0032b59c(void)
 {
@@ -4345,13 +4339,7 @@ __attribute__((naked, target("thumb"))) void FUN_0032b5b8(void)
 ".hword 0xe7f6\n\t");
 }
 /* FUN_0032b5d2 @0x32b5d2 size 0xc slot 12 */
-__attribute__((naked, target("thumb"))) void FUN_0032b5d2(void)
-{
-    __asm__(
-        ".word 0xf000b510\n\t"
-".word 0xf144f804\n\t"
-".word 0xbd10feac\n\t");
-}
+/* now plain C in src/thumb1/logic_t1_natural.c (needs the Thumb-1 build flags) */
 /* FUN_0032b5e0 @0x32b5e0 size 0x16 slot 22 */
 __attribute__((naked, target("thumb"))) void FUN_0032b5e0(void)
 {
@@ -4376,13 +4364,7 @@ __attribute__((naked, target("thumb"))) void FUN_0032b5fc(void)
 ".hword 0xe7f6\n\t");
 }
 /* FUN_0032b690 @0x32b690 size 0xc slot 12 */
-__attribute__((naked, target("thumb"))) void FUN_0032b690(void)
-{
-    __asm__(
-        ".word 0xf000b510\n\t"
-".word 0xf144f803\n\t"
-".word 0xbd10fe4d\n\t");
-}
+/* now plain C in src/thumb1/logic_t1_natural.c (needs the Thumb-1 build flags) */
 /* FUN_0032b69c @0x32b69c size 0x18 slot 24 */
 __attribute__((naked, target("thumb"))) void FUN_0032b69c(void)
 {
@@ -4407,13 +4389,7 @@ __attribute__((naked, target("thumb"))) void FUN_0032b6b8(void)
 ".hword 0xe7f6\n\t");
 }
 /* FUN_0032b6d2 @0x32b6d2 size 0xc slot 12 */
-__attribute__((naked, target("thumb"))) void FUN_0032b6d2(void)
-{
-    __asm__(
-        ".word 0xf000b510\n\t"
-".word 0xf144f804\n\t"
-".word 0xbd10fe2c\n\t");
-}
+/* now plain C in src/thumb1/logic_t1_natural.c (needs the Thumb-1 build flags) */
 /* FUN_0032b6e0 @0x32b6e0 size 0x16 slot 22 */
 __attribute__((naked, target("thumb"))) void FUN_0032b6e0(void)
 {
@@ -4488,13 +4464,7 @@ __attribute__((naked, target("thumb"))) void FUN_0032ba84(void)
 ".hword 0xbd70\n\t");
 }
 /* FUN_0032bb10 @0x32bb10 size 0xc slot 12 */
-__attribute__((naked, target("thumb"))) void FUN_0032bb10(void)
-{
-    __asm__(
-        ".word 0xf000b510\n\t"
-".word 0xf144f803\n\t"
-".word 0xbd10fc0d\n\t");
-}
+/* now plain C in src/thumb1/logic_t1_natural.c (needs the Thumb-1 build flags) */
 /* FUN_0032bb24 @0x32bb24 size 0xc slot 12 */
 __attribute__((naked, target("thumb"))) void FUN_0032bb24(void)
 {

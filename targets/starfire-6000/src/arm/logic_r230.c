@@ -2961,12 +2961,10 @@ __asm__(
 }
 
 /* FUN_003ab7a8 @0x3ab7a8 size 0x8 */
-__attribute__((naked)) void FUN_003ab7a8(void)
+/* Getter for the word at +0x19c. */
+int FUN_003ab7a8(char *obj)
 {
-__asm__(
-".word 0xe590019c\n\t"
-".word 0xe12fff1e\n\t"
-);
+    return *(int *)(obj + 0x19c);
 }
 
 /* FUN_003ac12c @0x3ac12c size 0x164 */
@@ -11592,12 +11590,10 @@ __asm__(
 }
 
 /* FUN_0046ba10 @0x46ba10 size 0x8 */
-__attribute__((naked)) void FUN_0046ba10(void)
+/* return the byte flag at +0x204 */
+int FUN_0046ba10(const unsigned char *obj)
 {
-__asm__(
-".word 0xe5d00204\n\t"
-".word 0xe12fff1e\n\t"
-);
+    return obj[0x204];
 }
 
 /* FUN_0046dbb8 @0x46dbb8 size 0xf8 */
@@ -13890,21 +13886,17 @@ __asm__(
 }
 
 /* FUN_004f1c0c @0x4f1c0c size 0x8 */
-__attribute__((naked)) void FUN_004f1c0c(void)
+/* Address of the member at +0x2e40. */
+void *FUN_004f1c0c(char *p)
 {
-__asm__(
-".word 0xe2800db9\n\t"
-".word 0xe12fff1e\n\t"
-);
+    return p + 0x2e40;
 }
 
 /* FUN_004f1cb0 @0x4f1cb0 size 0x8 */
-__attribute__((naked)) void FUN_004f1cb0(void)
+/* Byte field at +0x90. */
+unsigned char FUN_004f1cb0(const unsigned char *p)
 {
-__asm__(
-".word 0xe5d00090\n\t"
-".word 0xe12fff1e\n\t"
-);
+    return p[0x90];
 }
 
 /* FUN_004f39e4 @0x4f39e4 size 0x38 */
@@ -14275,23 +14267,19 @@ __asm__(
 }
 
 /* FUN_004f9190 @0x4f9190 size 0x10 */
-__attribute__((naked)) void FUN_004f9190(void)
+/* Passes the result of FUN_0046dcb0 on to FUN_004341f4. */
+extern int FUN_0046dcb0(int);
+extern int FUN_004341f4(int);
+int FUN_004f9190(int a)
 {
-__asm__(
-".word 0xe92d4010\n\t"
-".word 0xebfdd2c5\n\t"
-".word 0xe8bd4010\n\t"
-".word 0xeafcec14\n\t"
-);
+    return FUN_004341f4(FUN_0046dcb0(a));
 }
 
 /* FUN_004f91a0 @0x4f91a0 size 0x8 */
-__attribute__((naked)) void FUN_004f91a0(void)
+/* Address of the member at +0x28. */
+void *FUN_004f91a0(char *p)
 {
-__asm__(
-".word 0xe2800028\n\t"
-".word 0xe12fff1e\n\t"
-);
+    return p + 0x28;
 }
 
 /* FUN_004f9278 @0x4f9278 size 0x7c */
@@ -14412,12 +14400,10 @@ __asm__(
 }
 
 /* FUN_0050971c @0x50971c size 0x8 */
-__attribute__((naked)) void FUN_0050971c(void)
+/* Address of the member at +0xdc0. */
+void *FUN_0050971c(char *p)
 {
-__asm__(
-".word 0xe2800d37\n\t"
-".word 0xe12fff1e\n\t"
-);
+    return p + 0xdc0;
 }
 
 /* FUN_00509760 @0x509760 size 0x34 */
@@ -14597,13 +14583,10 @@ __asm__(
 }
 
 /* FUN_0050a344 @0x50a344 size 0xc */
-__attribute__((naked)) void FUN_0050a344(void)
+/* Byte field at +0xa261. */
+unsigned char FUN_0050a344(const unsigned char *p)
 {
-__asm__(
-".word 0xe2800a0a\n\t"
-".word 0xe5d00261\n\t"
-".word 0xe12fff1e\n\t"
-);
+    return p[0xa261];
 }
 
 /* FUN_0050a394 @0x50a394 size 0xd4 */
@@ -15183,15 +15166,11 @@ __asm__(
 }
 
 /* FUN_0053d7cc @0x53d7cc size 0x14 */
-__attribute__((naked)) void FUN_0053d7cc(void)
+/* 16-bit result of FUN_0032a85c with a zero third argument */
+extern int FUN_0032a85c(int, int, int);
+unsigned short FUN_0053d7cc(int a, int b)
 {
-__asm__(
-".word 0xe92d4010\n\t"
-".word 0xe3a02000\n\t"
-".word 0xfaf7b420\n\t"
-".word 0xe6ff0070\n\t"
-".word 0xe8bd8010\n\t"
-);
+    return FUN_0032a85c(a, b, 0);
 }
 
 /* FUN_00541510 @0x541510 size 0x8 */

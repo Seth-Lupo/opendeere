@@ -149,12 +149,7 @@ __attribute__((naked, target("thumb"))) void FUN_00328942(void)
 }
 
 /* FUN_0032bb08 @0x32bb08 size 0x8 slot 8 */
-__attribute__((naked, target("thumb"))) void FUN_0032bb08(void)
-{
-    __asm__(
-	".word 0xf7ffb510\n\t"
-	".word 0xbd10ffbb\n\t");
-}
+/* now plain C in src/thumb1/logic_t1_natural.c (needs the Thumb-1 build flags) */
 
 /* FUN_0032bb74 @0x32bb74 size 0x10 slot 16 */
 __attribute__((naked, target("thumb"))) void FUN_0032bb74(void)

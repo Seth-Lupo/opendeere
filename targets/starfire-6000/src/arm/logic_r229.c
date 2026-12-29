@@ -1973,86 +1973,59 @@ __asm__(
 }
 
 /* FUN_0050a48c @0x50a48c size 0x8 */
-__attribute__((naked)) void FUN_0050a48c(void)
+/* Signed 16-bit field at +0x34. */
+short FUN_0050a48c(const short *p)
 {
-__asm__(
-".word 0xe1d003f4\n\t"
-".word 0xe12fff1e\n\t"
-);
+    return p[0x34 / 2];
 }
 
 /* FUN_0050a494 @0x50a494 size 0x8 */
-__attribute__((naked)) void FUN_0050a494(void)
+/* Signed 16-bit field at +0x36. */
+short FUN_0050a494(const short *p)
 {
-__asm__(
-".word 0xe1d003f6\n\t"
-".word 0xe12fff1e\n\t"
-);
+    return p[0x36 / 2];
 }
 
 /* FUN_0050a49c @0x50a49c size 0x8 */
-__attribute__((naked)) void FUN_0050a49c(void)
+/* Address of the member at +0x2c. */
+void *FUN_0050a49c(char *p)
 {
-__asm__(
-".word 0xe280002c\n\t"
-".word 0xe12fff1e\n\t"
-);
+    return p + 0x2c;
 }
 
 /* FUN_0050a4a4 @0x50a4a4 size 0x8 */
-__attribute__((naked)) void FUN_0050a4a4(void)
+/* Address of the member at +0x24. */
+void *FUN_0050a4a4(char *p)
 {
-__asm__(
-".word 0xe2800024\n\t"
-".word 0xe12fff1e\n\t"
-);
+    return p + 0x24;
 }
 
 /* FUN_0050a4ac @0x50a4ac size 0x8 */
-__attribute__((naked)) void FUN_0050a4ac(void)
+/* First byte of the object. */
+unsigned char FUN_0050a4ac(const unsigned char *p)
 {
-__asm__(
-".word 0xe5d00000\n\t"
-".word 0xe12fff1e\n\t"
-);
+    return *p;
 }
 
 /* FUN_0050a4b4 @0x50a4b4 size 0x8 */
-__attribute__((naked)) void FUN_0050a4b4(void)
+/* Address of the member at +4. */
+void *FUN_0050a4b4(char *p)
 {
-__asm__(
-".word 0xe2800004\n\t"
-".word 0xe12fff1e\n\t"
-);
+    return p + 4;
 }
 
 /* FUN_0050a4bc @0x50a4bc size 0x28 */
 /* FUN_0050a4e4 @0x50a4e4 size 0x8 */
-__attribute__((naked)) void FUN_0050a4e4(void)
-{
-__asm__(
-".word 0xe5d00058\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
+/* Returns the byte field at +0x58. */
+unsigned char FUN_0050a4e4(const unsigned char *self) { return self[0x58]; }
 
 /* FUN_0050a4ec @0x50a4ec size 0x8 */
-__attribute__((naked)) void FUN_0050a4ec(void)
-{
-__asm__(
-".word 0xe5d00048\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
+/* Returns the byte field at +0x48. */
+unsigned char FUN_0050a4ec(const unsigned char *self) { return self[0x48]; }
 
 /* FUN_0050a4f4 @0x50a4f4 size 0x8 */
-__attribute__((naked)) void FUN_0050a4f4(void)
-{
-__asm__(
-".word 0xe5d0010a\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
+/* Returns the byte field at +0x10a. */
+unsigned char FUN_0050a4f4(const unsigned char *self) { return self[0x10a]; }
 
 /* FUN_0050a4fc @0x50a4fc size 0xc */
 __attribute__((naked)) void FUN_0050a4fc(void)
@@ -2065,13 +2038,8 @@ __asm__(
 }
 
 /* FUN_0050a508 @0x50a508 size 0x8 */
-__attribute__((naked)) void FUN_0050a508(void)
-{
-__asm__(
-".word 0xe5d0010b\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
+/* Returns the byte field at +0x10b. */
+unsigned char FUN_0050a508(const unsigned char *self) { return self[0x10b]; }
 
 /* FUN_0050a510 @0x50a510 size 0x1c */
 __attribute__((naked)) void FUN_0050a510(void)
@@ -2118,13 +2086,8 @@ __asm__(
 }
 
 /* FUN_0050a56c @0x50a56c size 0x8 */
-__attribute__((naked)) void FUN_0050a56c(void)
-{
-__asm__(
-".word 0xe5801004\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
+/* Stores value in the word field at +4. */
+void FUN_0050a56c(int *self, int value) { self[1] = value; }
 
 /* FUN_0050a584 @0x50a584 size 0x38 */
 __attribute__((naked)) void FUN_0050a584(void)
@@ -2148,15 +2111,13 @@ __asm__(
 }
 
 /* FUN_0050a5bc @0x50a5bc size 0x14 */
-__attribute__((naked)) void FUN_0050a5bc(void)
+/* Passes the raw bits of a float on as an integer argument. */
+extern int FUN_004aeea4(void *out, unsigned int bits);
+__attribute__((pcs("aapcs-vfp"))) int FUN_0050a5bc(void *out, float value)
 {
-__asm__(
-".word 0xe24dd008\n\t"
-".word 0xed8d0a01\n\t"
-".word 0xe59d1004\n\t"
-".word 0xe28dd008\n\t"
-".word 0xeafe9234\n\t"
-);
+    volatile union { float f; unsigned int bits; } conv;
+    conv.f = value;
+    return FUN_004aeea4(out, conv.bits);
 }
 
 /* FUN_0050a5d0 @0x50a5d0 size 0x28 */
@@ -2185,13 +2146,9 @@ __asm__(
 }
 
 /* FUN_0050a5fc @0x50a5fc size 0x8 */
-__attribute__((naked)) void FUN_0050a5fc(void)
-{
-__asm__(
-".word 0xe2801014\n\t"
-".word 0xeafd77ae\n\t"
-);
-}
+/* Calls FUN_004684c0 with the object and its member at +0x14. */
+extern int FUN_004684c0(unsigned char *self, unsigned char *member);
+int FUN_0050a5fc(unsigned char *self) { return FUN_004684c0(self, self + 0x14); }
 
 /* thunk_FUN_00467b94 @0x50a604 size 0x4 */
 __attribute__((naked)) void thunk_FUN_00467b94(void)
@@ -2374,13 +2331,8 @@ __asm__(
 }
 
 /* FUN_0050a838 @0x50a838 size 0x8 */
-__attribute__((naked)) void FUN_0050a838(void)
-{
-__asm__(
-".word 0xe5900008\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
+/* Returns the word field at +8. */
+int FUN_0050a838(const unsigned char *self) { return *(const int *)(self + 8); }
 
 /* FUN_0050a840 @0x50a840 size 0x24 */
 __attribute__((naked)) void FUN_0050a840(void)
@@ -2490,22 +2442,13 @@ __asm__(
 }
 
 /* FUN_0050a91c @0x50a91c size 0x8 */
-__attribute__((naked)) void FUN_0050a91c(void)
-{
-__asm__(
-".word 0xe2800c07\n\t"
-".word 0xeafefa10\n\t"
-);
-}
+/* Forwards to FUN_004c9168 on the sub-object at +0x700. */
+extern int FUN_004c9168(unsigned char *obj);
+int FUN_0050a91c(unsigned char *self) { return FUN_004c9168(self + 0x700); }
 
 /* FUN_0050a928 @0x50a928 size 0x8 */
-__attribute__((naked)) void FUN_0050a928(void)
-{
-__asm__(
-".word 0xe59006f8\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
+/* Returns the word field at +0x6f8. */
+int FUN_0050a928(const unsigned char *self) { return *(const int *)(self + 0x6f8); }
 
 /* FUN_0050a930 @0x50a930 size 0x1c */
 __attribute__((naked)) void FUN_0050a930(void)
@@ -2523,33 +2466,21 @@ __asm__(
 
 /* FUN_0050a94c @0x50a94c size 0x38 */
 /* FUN_0050a984 @0x50a984 size 0x8 */
-__attribute__((naked)) void FUN_0050a984(void)
-{
-__asm__(
-".word 0xe5900e00\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
+/* Returns the word field at +0xe00. */
+int FUN_0050a984(const unsigned char *self) { return *(const int *)(self + 0xe00); }
 
 /* FUN_0050a98c @0x50a98c size 0x18 */
 /* FUN_0050a9a4 @0x50a9a4 size 0xc */
-__attribute__((naked)) void FUN_0050a9a4(void)
+/* Returns the double at +0x1f0 of the block that starts at +0xc00 (in d0). */
+__attribute__((pcs("aapcs-vfp"))) double FUN_0050a9a4(const unsigned char *self)
 {
-__asm__(
-".word 0xe2800b03\n\t"
-".word 0xed900b7c\n\t"
-".word 0xe12fff1e\n\t"
-);
+    const struct { double reserved[0x1f0 / 8]; double value; } *block = (const void *)(self + 0xc00);
+    return block->value;
 }
 
 /* FUN_0050a9b0 @0x50a9b0 size 0x8 */
-__attribute__((naked)) void FUN_0050a9b0(void)
-{
-__asm__(
-".word 0xe2800028\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
+/* Returns the address of the sub-object at +0x28. */
+unsigned char *FUN_0050a9b0(unsigned char *self) { return self + 0x28; }
 
 /* FUN_0050a9b8 @0x50a9b8 size 0xc */
 __attribute__((naked)) void FUN_0050a9b8(void)
@@ -2572,42 +2503,28 @@ __asm__(
 }
 
 /* FUN_0050a9d0 @0x50a9d0 size 0x8 */
-__attribute__((naked)) void FUN_0050a9d0(void)
-{
-__asm__(
-".word 0xe5d00de0\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
+/* Returns the byte field at +0xde0. */
+unsigned char FUN_0050a9d0(const unsigned char *self) { return self[0xde0]; }
 
 /* FUN_0050a9d8 @0x50a9d8 size 0xc */
-__attribute__((naked)) void FUN_0050a9d8(void)
+/* Returns the double at +0x1e8 of the block that starts at +0xc00 (in d0). */
+__attribute__((pcs("aapcs-vfp"))) double FUN_0050a9d8(const unsigned char *self)
 {
-__asm__(
-".word 0xe2800b03\n\t"
-".word 0xed900b7a\n\t"
-".word 0xe12fff1e\n\t"
-);
+    const struct { double reserved[0x1e8 / 8]; double value; } *block = (const void *)(self + 0xc00);
+    return block->value;
 }
 
 /* FUN_0050a9e4 @0x50a9e4 size 0xc */
-__attribute__((naked)) void FUN_0050a9e4(void)
+/* Returns the double at +0x1d0 of the block that starts at +0xc00 (in d0). */
+__attribute__((pcs("aapcs-vfp"))) double FUN_0050a9e4(const unsigned char *self)
 {
-__asm__(
-".word 0xe2800b03\n\t"
-".word 0xed900b74\n\t"
-".word 0xe12fff1e\n\t"
-);
+    const struct { double reserved[0x1d0 / 8]; double value; } *block = (const void *)(self + 0xc00);
+    return block->value;
 }
 
 /* FUN_0050a9f0 @0x50a9f0 size 0x8 */
-__attribute__((naked)) void FUN_0050a9f0(void)
-{
-__asm__(
-".word 0xe5900024\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
+/* Returns the word field at +0x24. */
+int FUN_0050a9f0(const unsigned char *self) { return *(const int *)(self + 0x24); }
 
 /* FUN_0050a9f8 @0x50a9f8 size 0x40 */
 __attribute__((naked)) void FUN_0050a9f8(void)
@@ -2681,13 +2598,11 @@ __asm__(
 }
 
 /* FUN_0050aac0 @0x50aac0 size 0xc */
-__attribute__((naked)) void FUN_0050aac0(void)
+/* Returns the double at +0x1d8 of the block that starts at +0xc00 (in d0). */
+__attribute__((pcs("aapcs-vfp"))) double FUN_0050aac0(const unsigned char *self)
 {
-__asm__(
-".word 0xe2800b03\n\t"
-".word 0xed900b76\n\t"
-".word 0xe12fff1e\n\t"
-);
+    const struct { double reserved[0x1d8 / 8]; double value; } *block = (const void *)(self + 0xc00);
+    return block->value;
 }
 
 /* FUN_0050aacc @0x50aacc size 0x54 */
@@ -2719,33 +2634,24 @@ __asm__(
 }
 
 /* FUN_0050ab20 @0x50ab20 size 0xc */
-__attribute__((naked)) void FUN_0050ab20(void)
+/* Returns the double at +0x1c8 of the block that starts at +0xc00 (in d0). */
+__attribute__((pcs("aapcs-vfp"))) double FUN_0050ab20(const unsigned char *self)
 {
-__asm__(
-".word 0xe2800b03\n\t"
-".word 0xed900b72\n\t"
-".word 0xe12fff1e\n\t"
-);
+    const struct { double reserved[0x1c8 / 8]; double value; } *block = (const void *)(self + 0xc00);
+    return block->value;
 }
 
 /* FUN_0050ab2c @0x50ab2c size 0xc */
-__attribute__((naked)) void FUN_0050ab2c(void)
+/* Returns the double at +0x1f8 of the block that starts at +0xc00 (in d0). */
+__attribute__((pcs("aapcs-vfp"))) double FUN_0050ab2c(const unsigned char *self)
 {
-__asm__(
-".word 0xe2800b03\n\t"
-".word 0xed900b7e\n\t"
-".word 0xe12fff1e\n\t"
-);
+    const struct { double reserved[0x1f8 / 8]; double value; } *block = (const void *)(self + 0xc00);
+    return block->value;
 }
 
 /* FUN_0050ab38 @0x50ab38 size 0x8 */
-__attribute__((naked)) void FUN_0050ab38(void)
-{
-__asm__(
-".word 0xe7900101\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
+/* Returns table[index]. */
+int FUN_0050ab38(const int *table, int index) { return table[index]; }
 
 /* FUN_0050ab40 @0x50ab40 size 0x4 */
 __attribute__((naked)) void FUN_0050ab40(void)
@@ -2772,31 +2678,17 @@ __asm__(
 }
 
 /* FUN_0050ab68 @0x50ab68 size 0x8 */
-__attribute__((naked)) void FUN_0050ab68(void)
-{
-__asm__(
-".word 0xe2800010\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
+/* Returns the address of the sub-object at +0x10. */
+unsigned char *FUN_0050ab68(unsigned char *self) { return self + 0x10; }
 
 /* FUN_0050ab70 @0x50ab70 size 0x8 */
-__attribute__((naked)) void FUN_0050ab70(void)
-{
-__asm__(
-".word 0xe5d00048\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
+/* Returns the byte field at +0x48. */
+unsigned char FUN_0050ab70(const unsigned char *self) { return self[0x48]; }
 
 /* FUN_0050ab78 @0x50ab78 size 0x8 */
-__attribute__((naked)) void FUN_0050ab78(void)
-{
-__asm__(
-".word 0xe2800028\n\t"
-".word 0xeafef979\n\t"
-);
-}
+/* Forwards to FUN_004c9168 on the sub-object at +0x28. */
+extern int FUN_004c9168(unsigned char *obj);
+int FUN_0050ab78(unsigned char *self) { return FUN_004c9168(self + 0x28); }
 
 /* FUN_0050ab80 @0x50ab80 size 0xc */
 __attribute__((naked)) void FUN_0050ab80(void)
@@ -2809,12 +2701,10 @@ __asm__(
 }
 
 /* FUN_0050ab8c @0x50ab8c size 0x8 */
-__attribute__((naked)) void FUN_0050ab8c(void)
+/* address of the member at +0x480 */
+void *FUN_0050ab8c(char *obj)
 {
-__asm__(
-".word 0xe2800d12\n\t"
-".word 0xe12fff1e\n\t"
-);
+    return obj + 0x480;
 }
 
 /* FUN_0050aba8 @0x50aba8 size 0x28 */
@@ -2855,22 +2745,18 @@ __asm__(
 }
 
 /* FUN_0050abe8 @0x50abe8 size 0x8 */
-__attribute__((naked)) void FUN_0050abe8(void)
+/* address of the member at +0x14c */
+void *FUN_0050abe8(char *obj)
 {
-__asm__(
-".word 0xe2800f53\n\t"
-".word 0xe12fff1e\n\t"
-);
+    return obj + 0x14c;
 }
 
 /* FUN_0050abf0 @0x50abf0 size 0xc */
-__attribute__((naked)) void FUN_0050abf0(void)
+/* address of element idx in an array of 0x480-byte records */
+__attribute__((optimize("O2")))
+void *FUN_0050abf0(char *base, int idx)
 {
-__asm__(
-".word 0xe0811181\n\t"
-".word 0xe0800381\n\t"
-".word 0xe12fff1e\n\t"
-);
+    return base + idx * 0x480;
 }
 
 /* FUN_0050abfc @0x50abfc size 0xc */
@@ -2885,12 +2771,10 @@ __asm__(
 
 /* FUN_0050ac08 @0x50ac08 size 0x88 */
 /* FUN_0050ac90 @0x50ac90 size 0x8 */
-__attribute__((naked)) void FUN_0050ac90(void)
+/* read the double at +8 */
+__attribute__((pcs("aapcs-vfp"))) double FUN_0050ac90(const double *obj)
 {
-__asm__(
-".word 0xed900b02\n\t"
-".word 0xe12fff1e\n\t"
-);
+    return obj[1];
 }
 
 /* FUN_0050ac98 @0x50ac98 size 0x88 */
@@ -3193,12 +3077,11 @@ __asm__(
 }
 
 /* FUN_0050b00c @0x50b00c size 0x8 */
-__attribute__((naked)) void FUN_0050b00c(void)
+/* forward to FUN_004af158 on the member at +4 */
+extern int FUN_004af158(void *);
+int FUN_0050b00c(char *obj)
 {
-__asm__(
-".word 0xe2800004\n\t"
-".word 0xeafe9050\n\t"
-);
+    return FUN_004af158(obj + 4);
 }
 
 /* FUN_0039a4a4 @0x39a4a4 size 0x1008 */

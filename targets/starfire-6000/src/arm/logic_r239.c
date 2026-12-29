@@ -1845,21 +1845,14 @@ __asm__(
 }
 
 /* FUN_003acee4 @0x3acee4 size 0x2c */
-__attribute__((naked)) void FUN_003acee4(void)
+/* Read the status byte that belongs to the current mode. */
+extern int FUN_0049d56c(int);
+extern void FUN_003acc24(void);
+unsigned char FUN_003acee4(void)
 {
-__asm__(
-".word 0xe92d4010\n\t"
-".word 0xe3a00000\n\t"
-".word 0xeb03c19e\n\t"
-".word 0xe3500000\n\t"
-".word 0x0a000002\n\t"
-".word 0xebffff49\n\t"
-".word 0xe5d000ac\n\t"
-".word 0xe8bd8010\n\t"
-".word 0xebffff46\n\t"
-".word 0xe5d00054\n\t"
-".word 0xe8bd8010\n\t"
-);
+    if (FUN_0049d56c(0) != 0)
+        return ((unsigned char *(*)(void))FUN_003acc24)()[0xac];
+    return ((unsigned char *(*)(void))FUN_003acc24)()[0x54];
 }
 
 /* FUN_003acf10 @0x3acf10 size 0x68 */
@@ -1896,12 +1889,10 @@ __asm__(
 }
 
 /* FUN_003acf78 @0x3acf78 size 0x8 */
-__attribute__((naked)) void FUN_003acf78(void)
+/* Constant getter: always 15. */
+int FUN_003acf78(void)
 {
-__asm__(
-".word 0xe3a0000f\n\t"
-".word 0xe12fff1e\n\t"
-);
+    return 15;
 }
 
 /* FUN_003acf80 @0x3acf80 size 0x8 */

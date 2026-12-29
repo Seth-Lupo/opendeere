@@ -9865,19 +9865,13 @@ __asm__(
 }
 
 /* FUN_0050b0e0 @0x50b0e0 size 0x24 */
-__attribute__((naked)) void FUN_0050b0e0(void)
+/* low 16 bits of FUN_0049f420(0, obj, n), where n comes from FUN_00514bf0(obj) */
+extern int FUN_00514bf0(void *);
+extern int FUN_0049f420(int, void *, int);
+__attribute__((optimize("no-schedule-insns2")))
+unsigned short FUN_0050b0e0(void *obj)
 {
-__asm__(
-".word 0xe92d4010\n\t"
-".word 0xe1a04000\n\t"
-".word 0xeb0026c0\n\t"
-".word 0xe1a02000\n\t"
-".word 0xe1a01004\n\t"
-".word 0xe3a00000\n\t"
-".word 0xebfe50c8\n\t"
-".word 0xe6ff0070\n\t"
-".word 0xe8bd8010\n\t"
-);
+    return FUN_0049f420(0, obj, FUN_00514bf0(obj));
 }
 
 /* FUN_0050cbd8 @0x50cbd8 size 0x24 */
@@ -9972,18 +9966,14 @@ __asm__(
 }
 
 /* FUN_0044631c @0x44631c size 0x20 */
-__attribute__((naked)) void FUN_0044631c(void)
+/* true when |x| is zero */
+__attribute__((optimize("no-if-conversion", "no-if-conversion2"))) __attribute__((pcs("aapcs-vfp"))) int FUN_0044631c(double x)
 {
-__asm__(
-".word 0xeeb00bc0\n\t"
-".word 0xeeb50bc0\n\t"
-".word 0xeef1fa10\n\t"
-".word 0x8a000001\n\t"
-".word 0xe3a00001\n\t"
-".word 0xe12fff1e\n\t"
-".word 0xe3a00000\n\t"
-".word 0xe12fff1e\n\t"
-);
+    if (__builtin_fabs(x) <= 0.0) {
+        __atomic_signal_fence(__ATOMIC_SEQ_CST); /* compiler-only barrier: keeps the branch */
+        return 1;
+    }
+    return 0;
 }
 
 /* FUN_0045dcf4 @0x45dcf4 size 0x20 */
@@ -10166,17 +10156,11 @@ __asm__(
 }
 
 /* FUN_00338980 @0x338980 size 0x1c */
-__attribute__((naked)) void FUN_00338980(void)
+/* scale a 64-bit tick count by 2/25 */
+extern unsigned long long FUN_003a9cbc(unsigned long long num, unsigned long long den);
+__attribute__((optimize("no-optimize-sibling-calls", "no-schedule-insns2"))) unsigned long long FUN_00338980(unsigned long long ticks)
 {
-__asm__(
-".word 0xe92d4010\n\t"
-".word 0xe0900000\n\t"
-".word 0xe0a11001\n\t"
-".word 0xe3a02019\n\t"
-".word 0xe3a03000\n\t"
-".word 0xeb01c4c8\n\t"
-".word 0xe8bd8010\n\t"
-);
+    return FUN_003a9cbc(ticks * 2, 25);
 }
 
 /* FUN_0033bb58 @0x33bb58 size 0x1c */
@@ -10250,17 +10234,13 @@ __asm__(
 }
 
 /* FUN_00371b14 @0x371b14 size 0x1c */
-__attribute__((naked)) void FUN_00371b14(void)
+/* Sign of x as an int: 1 when x >= 0, otherwise -1. */
+__attribute__((pcs("aapcs-vfp"), optimize("no-if-conversion", "no-if-conversion2", "no-reorder-blocks")))
+int FUN_00371b14(double x)
 {
-__asm__(
-".word 0xeeb50bc0\n\t"
-".word 0xeef1fa10\n\t"
-".word 0xba000001\n\t"
-".word 0xe3a00001\n\t"
-".word 0xe12fff1e\n\t"
-".word 0xe3e00000\n\t"
-".word 0xe12fff1e\n\t"
-);
+    if (x >= 0.0)
+        return 1;
+    return -1;
 }
 
 /* FUN_00410538 @0x410538 size 0x1c */
@@ -10278,17 +10258,14 @@ __asm__(
 }
 
 /* FUN_0044633c @0x44633c size 0x1c */
-__attribute__((naked)) void FUN_0044633c(void)
+/* isnan */
+__attribute__((optimize("no-if-conversion", "no-if-conversion2"))) __attribute__((pcs("aapcs-vfp"))) int FUN_0044633c(double x)
 {
-__asm__(
-".word 0xeeb40b40\n\t"
-".word 0xeef1fa10\n\t"
-".word 0x0a000001\n\t"
-".word 0xe3a00001\n\t"
-".word 0xe12fff1e\n\t"
-".word 0xe3a00000\n\t"
-".word 0xe12fff1e\n\t"
-);
+    if (x != x) {
+        __atomic_signal_fence(__ATOMIC_SEQ_CST); /* compiler-only barrier: keeps the branch */
+        return 1;
+    }
+    return 0;
 }
 
 /* FUN_00446390 @0x446390 size 0x1c */
@@ -10676,15 +10653,17 @@ __asm__(
 
 /* FUN_00446a2c @0x446a2c size 0x14 */
 /* FUN_00464164 @0x464164 size 0x14 */
-__attribute__((naked)) void FUN_00464164(void)
+/* true when either of flag bits 10 and 11 is set
+   (the signal fences are compiler-only barriers that keep the branches; they emit no code) */
+__attribute__((optimize("no-if-conversion", "no-if-conversion2"))) int FUN_00464164(const unsigned short *flags)
 {
-__asm__(
-".word 0xe1d000b0\n\t"
-".word 0xe2100b03\n\t"
-".word 0x0a000000\n\t"
-".word 0xe3a00001\n\t"
-".word 0xe12fff1e\n\t"
-);
+    int set = *flags & 0xc00;
+    if (set) {
+        __atomic_signal_fence(__ATOMIC_SEQ_CST);
+        set = 1;
+    }
+    __atomic_signal_fence(__ATOMIC_SEQ_CST);
+    return set;
 }
 
 /* FUN_004af248 @0x4af248 size 0x14 */
@@ -10724,15 +10703,11 @@ __asm__(
 }
 
 /* FUN_0053e330 @0x53e330 size 0x14 */
-__attribute__((naked)) void FUN_0053e330(void)
+/* 16-bit result of FUN_0053e2a0 started from 0 */
+extern int FUN_0053e2a0(void *, int);
+unsigned short FUN_0053e330(void *obj)
 {
-__asm__(
-".word 0xe92d4010\n\t"
-".word 0xe3a01000\n\t"
-".word 0xebffffd8\n\t"
-".word 0xe6ff0070\n\t"
-".word 0xe8bd8010\n\t"
-);
+    return FUN_0053e2a0(obj, 0);
 }
 
 /* FUN_003593d8 @0x3593d8 size 0x10 */
@@ -10822,23 +10797,17 @@ __asm__(
 }
 
 /* FUN_003b6004 @0x3b6004 size 0xc */
-__attribute__((naked)) void FUN_003b6004(void)
+long long FUN_003b6004(long long a, long long b)
 {
-__asm__(
-".word 0xe0500002\n\t"
-".word 0xe0c11003\n\t"
-".word 0xe12fff1e\n\t"
-);
+    return a - b;
 }
 
 /* FUN_004ae624 @0x4ae624 size 0xc */
-__attribute__((naked)) void FUN_004ae624(void)
+/* Length of the 2-D vector (x, y); FUN_00467998 is the square root. */
+extern __attribute__((pcs("aapcs-vfp"))) double FUN_00467998(double);
+__attribute__((pcs("aapcs-vfp"))) double FUN_004ae624(double x, double y)
 {
-__asm__(
-".word 0xee200b00\n\t"
-".word 0xee010b01\n\t"
-".word 0xeafee4d9\n\t"
-);
+    return FUN_00467998(y * y + x * x);
 }
 
 /* FUN_004aed08 @0x4aed08 size 0xc */

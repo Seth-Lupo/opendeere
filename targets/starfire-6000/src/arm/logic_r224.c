@@ -3747,16 +3747,14 @@ __attribute__((naked)) void switch8_r3(void)
 ".word 0xe12fff1c\n\t");
 }
 /* FUN_0047bdf4 @0x47bdf4 size 0x8 */
-__attribute__((naked)) void FUN_0047bdf4(void)
+/* fabsf */
+__attribute__((pcs("aapcs-vfp"))) float FUN_0047bdf4(float x)
 {
-    __asm__(
-        ".word 0xeeb00ac0\n\t"
-".word 0xe12fff1e\n\t");
+    return __builtin_fabsf(x);
 }
 /* FUN_004af23c @0x4af23c size 0x8 */
-__attribute__((naked)) void FUN_004af23c(void)
+/* fabs */
+__attribute__((pcs("aapcs-vfp"))) double FUN_004af23c(double x)
 {
-    __asm__(
-        ".word 0xeeb00bc0\n\t"
-".word 0xe12fff1e\n\t");
+    return __builtin_fabs(x);
 }

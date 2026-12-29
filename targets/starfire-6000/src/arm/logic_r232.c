@@ -3721,11 +3721,10 @@ __attribute__((naked, target("thumb"))) void FUN_003260b0(void)
 ".word 0x4770aa03\n\t");
 }
 /* FUN_0032610c @0x32610c size 0x8 slot 8 */
-__attribute__((naked, target("thumb"))) void FUN_0032610c(void)
+/* Heap block size for a request: add the header and round up to 8 bytes. */
+__attribute__((target("thumb"))) unsigned int FUN_0032610c(unsigned int size)
 {
-    __asm__(
-        ".word 0xf020300b\n\t"
-".word 0x47700007\n\t");
+    return (size + 11) & ~7u;
 }
 /* FUN_00326114 @0x326114 size 0x82 slot 130 */
 __attribute__((naked, target("thumb"))) void FUN_00326114(void)
