@@ -588,7 +588,7 @@ __attribute__((naked, target("thumb"))) void thunk_FUN_00361a94_dup(void)
         ".word 0xb999f10d\n\t");
 }
 /* thunk_FUN_00361a94 @0x3265de size 0x4 */
-__attribute__((naked, target("thumb"))) void thunk_FUN_00361a94_dup(void)
+__attribute__((naked, target("thumb"))) void thunk_FUN_00361a94_dup2(void)
 {
     __asm__(
         ".word 0xb999f10d\n\t");
