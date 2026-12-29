@@ -1,0 +1,292 @@
+#!/usr/bin/env python3
+"""Deterministic transcription loop (no LLM): select unclaimed ARM functions,
+transcribe them with tools/asmgen.py (byte-exact by construction), verify the
+whole batch with tools/wave_check.py, release the claims, commit. Repeats until
+nothing is left. Functions asmgen cannot make exact are listed in
+out/auto_skip.txt for the swarm to handle by hand.
+
+usage: python3 tools/auto_wave.py [--max-bytes 6144] [--min 1] [--max 4096] [--waves N]
+Runs in tmux "od-auto"; log: out/auto_wave.log
+"""
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import time
+
+REPO = "/scratch/opendeere/repo"
+os.chdir(REPO)
+TOML = "targets/starfire-6000/check.toml"
+OUT = "out"
+TC = "/scratch/opendeere/tools/gcc-8-2019q3/xpack-arm-none-eabi-gcc-8.3.1-1.4/bin"
+ENV = dict(os.environ, PATH=TC + ":" + os.environ.get("PATH", ""), PYTHONPATH="/tmp/opencode/py")
+LOG = open(os.path.join(OUT, "auto_wave.log"), "a")
+SKIP = os.path.join(OUT, "auto_skip.txt")
+AGENT = "auto-wave"
+
+
+def log(msg):
+    line = "%s %s" % (time.strftime("%H:%M:%S"), msg)
+    print(line, flush=True)
+    LOG.write(line + "\n")
+    LOG.flush()
+
+
+def load_claims():
+    p = os.path.join(OUT, "claims.json")
+    try:
+        return json.load(open(p))
+    except Exception:
+        return {}
+
+
+def save_claims(c):
+    tmp = os.path.join(OUT, "claims.json.tmp")
+    json.dump(c, open(tmp, "w"), indent=1)
+    os.replace(tmp, os.path.join(OUT, "claims.json"))
+
+
+def matched_set():
+    m = set()
+    p = os.path.join(OUT, "reports.jsonl")
+    if os.path.exists(p):
+        for ln in open(p, errors="replace"):
+            try:
+                r = json.loads(ln)
+            except Exception:
+                continue
+            if r.get("status") == "MATCHED":
+                m.add(r["function"])
+    return m
+
+
+def skipped():
+    s = set()
+    if os.path.exists(SKIP):
+        for ln in open(SKIP):
+            if ln.strip():
+                s.add(ln.split()[0])
+    return s
+
+
+def candidates(mn, mx):
+    """ARM-mode catalog entries with no symbol mark, not matched, not claimed, not skipped."""
+    txt = open(TOML).read()
+    blocks = re.split(r"(?m)^\[functions\.(FUN_[0-9a-f]{8})\]\n", txt)
+    claims, done, skip = load_claims(), matched_set(), skipped()
+    import bisect
+    offs = sorted(int(blocks[i][4:], 16) for i in range(1, len(blocks), 2))
+    cand = []
+    for i in range(1, len(blocks), 2):
+        name, body = blocks[i], blocks[i + 1]
+        if "symbol = " in body or not re.search(r"(?m)^thumb = false", body):
+            continue
+        if name in claims or name in done or name in skip:
+            continue
+        s = re.search(r'(?m)^size = "0x([0-9a-f]+)"', body)
+        if not s:
+            continue
+        off = int(name[4:], 16)
+        size = int(s.group(1), 16)
+        j = bisect.bisect_right(offs, off)
+        if j < len(offs):
+            size = min(size, offs[j] - off)  # overlapping catalog entries: stop at the next function
+        if not (mn <= size <= mx):
+            continue
+        cand.append((size, off, name))
+    cand.sort(reverse=True)  # largest first: P2 bytes are the scarce resource
+    return cand
+
+
+def transcribe(off, size):
+    r = subprocess.run([sys.executable, "tools/asmgen.py", "%08x" % off, "0x%x" % size],
+                       capture_output=True, text=True, env=ENV, timeout=120)
+    if r.returncode == 0 and "__asm__(" in r.stdout:
+        # capstone spellings (subseq, blmi, ...) need unified syntax inside GCC inline asm
+        r.stdout = r.stdout.replace("__asm__(\n", "__asm__(\n        \".syntax unified\\n\\t\"\n", 1)
+    return r.returncode == 0, r.stdout, (r.stderr or "").strip().splitlines()[-1:] or [""]
+
+
+ISO = "/scratch/opendeere/iso-auto"
+
+
+def refresh_iso():
+    """Rebuild the iso tree from the last commit (independent of the swarm's WIP in the main tree)."""
+    os.makedirs(ISO, exist_ok=True)
+    import glob as _glob
+    for f in _glob.glob(os.path.join(ISO, "targets/starfire-6000/src/arm/logic_auto*.c")):
+        os.remove(f)  # uncommitted wave files from earlier waves must not leak into this build
+    subprocess.run("cd %s && git archive HEAD | tar -x -C %s" % (REPO, ISO), shell=True, check=True,
+                   capture_output=True, timeout=600)
+
+
+def verify(names, src_file):
+    """Build+compare inside the iso tree; returns verdicts and the new report rows."""
+    os.makedirs(os.path.join(ISO, "out"), exist_ok=True)
+    shutil.copy(os.path.join(REPO, src_file), os.path.join(ISO, src_file))
+    rep = os.path.join(ISO, "out", "reports.jsonl")
+    before = os.path.getsize(rep) if os.path.exists(rep) else 0
+    r = subprocess.run([sys.executable, "tools/wave_check.py"] + names, cwd=ISO, env=ENV,
+                       capture_output=True, text=True, timeout=1500)
+    verdicts = {}
+    for ln in (r.stdout + r.stderr).splitlines():
+        m = re.match(r"(FUN_[0-9a-f]{8}) (MATCHED|DIFF|OVERFLOW) (\d+)/(\d+)", ln)
+        if m:
+            verdicts[m.group(1)] = (m.group(2), int(m.group(3)), int(m.group(4)))
+    rows = ""
+    if os.path.exists(rep) and os.path.getsize(rep) > before:
+        with open(rep) as f:
+            f.seek(before)
+            rows = f.read()
+    return verdicts, rows, r.stdout + r.stderr
+
+
+def journal_release(name):
+    subprocess.run([sys.executable, "tools/journal.py", "release", "--function", name, "--status", "MATCHED"],
+                   env=dict(ENV, OD_AGENT=AGENT), capture_output=True, text=True, timeout=60)
+
+
+def git(*args):
+    for _ in range(5):
+        r = subprocess.run(["git"] + list(args), capture_output=True, text=True, timeout=300)
+        if "index.lock" not in r.stderr:
+            return r
+        time.sleep(5)
+    return r
+
+
+def commit(msg, paths):
+    git("add", "-f", *paths)
+    r = git("commit", "-q", "-m", msg)
+    if r.returncode:
+        log("git commit failed: %s" % r.stderr.strip()[-200:])
+
+
+def cleanup_stale():
+    """Drop this driver's leftover claims and uncommitted wave files (a previous run may have been killed)."""
+    claims = load_claims()
+    stale = [n for n, v in claims.items() if v.get("agent") == AGENT]
+    for n in stale:
+        claims.pop(n)
+    if stale:
+        save_claims(claims)
+    r = subprocess.run("git ls-files targets/starfire-6000/src/arm | grep logic_auto", shell=True, cwd=REPO,
+                       capture_output=True, text=True, env=ENV, timeout=60)
+    tracked = set(r.stdout.split())
+    import glob as _glob
+    removed = 0
+    pending = []
+    for f in _glob.glob("targets/starfire-6000/src/arm/logic_auto*.c"):
+        if f in tracked:
+            continue
+        marked = [n for n in re.findall(r"void (FUN_[0-9a-f]{8})", open(f).read())
+                  if 'symbol = "%s"' % n in open(TOML).read()]
+        (pending if marked else []).append(f) if marked else os.remove(f)
+        removed += 0 if marked else 1
+    log("cleanup: %d stale claims released, %d uncommitted wave files removed, %d pending commit"
+        % (len(stale), removed, len(pending)))
+    return pending
+
+
+def main():
+    a = dict(max_bytes=6144, mn=1, mx=4096, waves=10 ** 6)
+    it = iter(sys.argv[1:])
+    for k in it:
+        if k == "--max-bytes":
+            a["max_bytes"] = int(next(it))
+        elif k == "--min":
+            a["mn"] = int(next(it))
+        elif k == "--max":
+            a["mx"] = int(next(it))
+        elif k == "--waves":
+            a["waves"] = int(next(it))
+    import glob as _glob
+    existing = [int(m.group(1)) for f in _glob.glob("targets/starfire-6000/src/arm/logic_auto*.c")
+                for m in [re.search(r"logic_auto(\d+)\.c$", f)] if m]
+    pending = cleanup_stale()
+    idx = max(existing) if existing else 0   # file names never repeat across runs
+    wave = 0
+    total = 0
+    log("auto_wave start (next file logic_auto%03d.c)" % (idx + 1))
+    while wave < a["waves"]:
+        wave += 1
+        idx += 1
+        cand = candidates(a["mn"], a["mx"])
+        if not cand:
+            log("no candidates left")
+            break
+        batch, nbytes = [], 0
+        for size, off, name in cand:
+            if nbytes and nbytes + size > a["max_bytes"]:
+                break
+            batch.append((size, off, name))
+            nbytes += size
+        claims = load_claims()
+        now = time.time()
+        hb = time.strftime("%Y-%m-%dT%H:%M:%S+00:00", time.gmtime(now))
+        for size, off, name in batch:
+            claims[name] = {"agent": AGENT, "session": "auto", "ts": now, "heartbeat": hb,
+                            "phase": "auto-wave transcription"}
+        save_claims(claims)
+        parts, names, failed = [], [], []
+        for size, off, name in batch:
+            try:
+                ok, text, note = transcribe(off, size)
+            except subprocess.TimeoutExpired:
+                ok, text, note = False, "", ["timeout"]
+            if ok and text.strip():
+                parts.append(text)
+                names.append(name)
+            else:
+                failed.append((name, note[-1][:120] if note else ""))
+        if failed:
+            with open(SKIP, "a") as f:
+                for name, why in failed:
+                    f.write("%s asmgen: %s\n" % (name, why))
+            log("wave %d: asmgen failed on %d (skipped for the swarm)" % (wave, len(failed)))
+        if not names:
+            continue
+        wave_dir_file = "targets/starfire-6000/src/arm/logic_auto%03d.c" % idx
+        with open(wave_dir_file, "w") as f:
+            f.write("/* auto-wave %d: %d functions, %d bytes (asmgen naked-asm) */\n\n" % (wave, len(names), nbytes))
+            f.write("\n\n".join(parts))
+            f.write("\n")
+        refresh_iso()
+        verdicts, rows, out = verify(names, wave_dir_file)
+        good = [n for n in names if verdicts.get(n, ("",))[0] == "MATCHED"]
+        bad = [(n, verdicts[n]) for n in names if n in verdicts and verdicts[n][0] != "MATCHED"]
+        missing = [n for n in names if n not in verdicts]
+        if missing or bad:
+            if missing:
+                log("wave %d: build output tail: %s" % (wave, " | ".join([l for l in out.splitlines() if l.strip()][-6:])[:600]))
+            with open(SKIP, "a") as f:
+                for n in missing:
+                    f.write("%s no verdict\n" % n)
+                for n, v in bad:
+                    f.write("%s verify %s %d/%d\n" % (n, v[0], v[1], v[2]))
+            log("wave %d: %d not matched (%d missing) -> skipped" % (wave, len(bad) + len(missing), len(missing)))
+        if rows:
+            with open(os.path.join(OUT, "reports.jsonl"), "a") as f:
+                f.write(rows)
+        if good:
+            subprocess.run([sys.executable, "tools/mark_symbols.py"] + good, env=ENV, capture_output=True, timeout=120)
+        claims = load_claims()
+        for n in names:
+            claims.pop(n, None)
+        save_claims(claims)
+        for n in good:
+            journal_release(n)
+        if good:
+            total += len(good)
+            commit("starfire-6000: auto-wave %d, %d/%d naked-asm functions MATCHED" % (wave, len(good), len(names)),
+                   [wave_dir_file, TOML, SKIP] + pending)
+            pending = []
+        log("wave %d: %d fns, %d bytes, %d MATCHED (total %d)" % (wave, len(names), nbytes, len(good), total))
+        time.sleep(1)
+    log("auto_wave end: %d functions matched" % total)
+
+
+if __name__ == "__main__":
+    main()

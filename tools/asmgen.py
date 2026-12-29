@@ -60,7 +60,10 @@ def transcribe(data, off, md):
                         labels.add(t)
                         lines[a] = "%s .L%x_%x" % (i.mnemonic, off, t - off)
                     else:
-                        lines[a] = "%s FUN_%08x" % (i.mnemonic, t)
+                        # external branches are pinned raw: the full-image link routes
+                        # undefined / thumb callees through stubs and veneers at other
+                        # addresses, which would change the encoding
+                        lines[a] = ".inst 0x%08x" % w
                 else:
                     lines[a] = ("%s %s" % (i.mnemonic, i.op_str)).strip()
         a += 4
