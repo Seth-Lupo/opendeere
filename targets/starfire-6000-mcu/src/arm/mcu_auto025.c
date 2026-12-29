@@ -854,12 +854,6 @@ __attribute__((naked, target("thumb"))) void FUN_0010e0d2(void)
         ".2byte 0x7225\n\t.2byte 0x6126\n\t.2byte 0xbd70\n"
     );
 }
-__attribute__((naked, target("thumb"))) void FUN_0010e0e8(void)
-{
-    __asm__(
-        ".2byte 0x7201\n\t.2byte 0x4770\n"
-    );
-}
 __attribute__((naked, target("thumb"))) void FUN_0010e0ec(void)
 {
     __asm__(
@@ -1640,12 +1634,6 @@ __attribute__((naked, target("thumb"))) void FUN_00110e94(void)
         ".2byte 0xf79a\n\t.2byte 0xfdfc\n\t.2byte 0x4607\n\t.2byte 0x4688\n\t.2byte 0x4638\n\t.2byte 0x4641\n\t.2byte 0xe8bd\n\t.2byte 0x81f0\n"
     );
 }
-__attribute__((naked, target("thumb"))) void FUN_00110eb4(void)
-{
-    __asm__(
-        ".2byte 0x4601\n\t.2byte 0x2001\n\t.2byte 0x4770\n"
-    );
-}
 __attribute__((naked, target("thumb"))) void FUN_00110eba(void)
 {
     __asm__(
@@ -1687,12 +1675,6 @@ __attribute__((naked, target("thumb"))) void FUN_00110fde(void)
 {
     __asm__(
         ".2byte 0xb510\n\t.2byte 0x4603\n\t.2byte 0x460c\n\t.2byte 0x4621\n\t.2byte 0x4618\n\t.2byte 0xf7ff\n\t.2byte 0xfff4\n\t.2byte 0xbd10\n"
-    );
-}
-__attribute__((naked, target("thumb"))) void FUN_00110fee(void)
-{
-    __asm__(
-        ".2byte 0x4601\n\t.2byte 0x2001\n\t.2byte 0x4770\n"
     );
 }
 __attribute__((naked, target("thumb"))) void FUN_00110ff4(void)
@@ -2056,12 +2038,6 @@ __attribute__((naked, target("thumb"))) void FUN_001119e0(void)
         ".2byte 0xd102\n\t.2byte 0x20f2\n\t.2byte 0xf7f8\n\t.2byte 0xf87a\n\t.2byte 0x79a0\n\t.2byte 0xb938\n\t.2byte 0x8820\n\t.2byte 0xf5a0\n"
         ".2byte 0x4170\n\t.2byte 0x392d\n\t.2byte 0xd102\n\t.2byte 0x20f3\n\t.2byte 0xf7f8\n\t.2byte 0xf870\n\t.2byte 0x2001\n\t.2byte 0xbd10\n"
         ".2byte 0xafd8\n\t.2byte 0x0812\n\t.2byte 0xfdc0\n\t.2byte 0x70b5\n\t.2byte 0x85e8\n\t.2byte 0x7173\n\t.2byte 0xfa48\n\t.2byte 0x70b5\n"
-    );
-}
-__attribute__((naked, target("thumb"))) void FUN_00111a38(void)
-{
-    __asm__(
-        ".2byte 0x4770\n"
     );
 }
 __attribute__((naked, target("thumb"))) void FUN_00111a3a(void)
