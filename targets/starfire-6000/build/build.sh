@@ -14,6 +14,8 @@ ROOT=$(cd "$B/../../.." && pwd)       # repo root
 # check.py -> build.sh bypasses iso_wave.sh's lock otherwise)
 exec 8>"$B/.tree.lock"; flock 8
 python3 "$ROOT/tools/gen_layout.py" link
+# gap-fill layout hook (whole-image byte-identical recipe; tools/gapfill/, validated in /scratch/opendeere/iso-gap via final_fix.sh)
+ISO="$ROOT" PYTHONPATH=/tmp/opencode/py python3 "$ROOT/tools/gapfill/gap_place.py"
 
 # prefer the validated native toolchain (18/18 objects byte-identical to the container)
 TC=/scratch/opendeere/tools/gcc-8-2019q3/xpack-arm-none-eabi-gcc-8.3.1-1.4/bin

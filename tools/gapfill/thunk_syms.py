@@ -28,11 +28,14 @@ for i, l in enumerate(lines):
 syms = subprocess.run(["arm-none-eabi-readelf", "-sW", ELF], capture_output=True, text=True).stdout
 orphan = {}
 val_of = {}
+weak = set()
 for l in syms.splitlines():
     p = l.split()
     if len(p) >= 8 and re.match(r"^(FUN_|od_|thunk_)", p[7]):
         v = int(p[1], 16)
         val_of.setdefault(p[7], v)
+        if p[4] == "WEAK":
+            weak.add(p[7])
         if STUB_LO <= v < STUB_HI or 0x7c0000 <= v < 0x7c1000:
             orphan.setdefault(p[7], set()).add(v)
 print("orphan callee symbols:", len(orphan))
@@ -62,12 +65,11 @@ def thumb_bl(ad):
         return None
     S = h1 >> 10 & 1
     imm10 = h1 & 0x3FF
-    I1 = h2 >> 13 & 1
-    I2 = h2 >> 11 & 1
+    # bits 13/11 are J1/J2; the immediate uses I = NOT(J ^ S)  (objdump-verified)
+    I1 = (h2 >> 13 & 1) ^ S ^ 1
+    I2 = (h2 >> 11 & 1) ^ S ^ 1
     imm11 = h2 & 0x7FF
     if h2 & 0x1000:
-        I1 ^= S
-        I2 ^= S
         imm = (S << 24) | (I1 << 23) | (I2 << 22) | (imm10 << 12) | (imm11 << 1)
         return ad + 4 + s25(imm)
     if I1 == 0:
@@ -149,8 +151,8 @@ with open("/scratch/opendeere/stub_syms.ld", "w") as f:
         if sym_thumb[s].get(True, 0) > 0 and r & 1 == 0:
             r |= 1
         lit = ("-0x%x" % -r) if r < 0 else ("0x%x" % r)
-        if val_of.get(s) == r or val_of.get(s, 0) == (r | 1):
-            continue  # already resolves there
+        if s not in weak or val_of.get(s) == r or val_of.get(s, 0) == (r | 1):
+            continue  # strong (real function) symbols keep their body's address
         f.write("%s = %s;\n" % (s, lit))
         n += 1
     print("assignments needed:", n)

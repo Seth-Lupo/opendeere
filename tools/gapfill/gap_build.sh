@@ -1,6 +1,6 @@
 #!/bin/bash
 # gap-fill two-pass build: pass 1 measures where ld's orphan stubs end, pass 2 fills the tail from there
-ISO=/scratch/opendeere/iso-gap
+ISO=${ISO:-/scratch/opendeere/iso-gap}
 export PATH=/scratch/opendeere/tools/gcc-8-2019q3/xpack-arm-none-eabi-gcc-8.3.1-1.4/bin:$PATH
 export PYTHONPATH=/tmp/opencode/py
 T=$ISO/targets/starfire-6000

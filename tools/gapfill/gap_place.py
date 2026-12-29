@@ -1,6 +1,7 @@
+import os
 import re, os, glob, subprocess
 
-ROOT = "/scratch/opendeere/iso-gap"
+ROOT = os.environ.get("ISO", "/scratch/opendeere/iso-gap")
 B = ROOT + "/targets/starfire-6000/build"
 L = B + "/link.ld"
 lines = open(L).read().split("\n")
@@ -81,6 +82,11 @@ if os.path.exists(SYM):
     k = next(i for i, l in enumerate(res) if l.startswith("SECTIONS"))
     res[k:k] = ["/* callee symbols at their original addresses (thunk_syms.py) */"] + open(SYM).read().splitlines()
     res.insert(k + 1 + len(open(SYM).read().splitlines()) + 2, "  .text.od_stubs 0x7c0000 (NOLOAD) : { *(.text.od_callee_*) }")
+    far = [l.split() for l in open(SYM) if l.startswith("ODFAR_")]
+    for nm, _, val in far:
+        v = int(val.rstrip(";"), 16) & 0xFFFFFFFF
+        res.insert(k + 3 + len(open(SYM).read().splitlines()), "  .text.od_far_%s 0x%x (NOLOAD) : { KEEP(*(.text.od_far_%s)) }" % (nm, v & ~1, nm))
+    print("far alias sections:", len(far))
     print("callee symbol assignments:", sum(1 for l in open(SYM)))
 s = "\n".join(res)
 orph = sorted(n for n in present - placed if not n.startswith("gap_") and not (n.startswith("od_") and n not in stubs))
