@@ -1,5 +1,5 @@
 
-__attribute__((naked)) void FUN_00321ec8(void)
+__attribute__((naked)) void FUN_00321ec8_dup(void)
 {
     __asm__(
         ".inst 0xb08db5ff\n\t"
@@ -259,7 +259,7 @@ __attribute__((naked)) void FUN_00326d6c(void)
 );
 }
 
-__attribute__((naked)) void FUN_00324320(void)
+__attribute__((naked)) void FUN_00324320_dup(void)
 {
     __asm__(
         "svcmi #0xf0e92d\n\t"
@@ -385,7 +385,7 @@ __attribute__((naked)) void FUN_00324320(void)
 );
 }
 
-__attribute__((naked)) void FUN_00325c3c(void)
+__attribute__((naked)) void FUN_00325c3c_dup(void)
 {
     __asm__(
         ".inst 0x4604b5f1\n\t"

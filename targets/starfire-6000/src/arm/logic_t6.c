@@ -1,4 +1,4 @@
-__attribute__((naked)) void FUN_00324934(void)
+__attribute__((naked)) void FUN_00324934_dup(void)
 {
     __asm__(
         ".word 0x4fffe92d\n\t"
@@ -76,7 +76,7 @@ __attribute__((naked)) void FUN_00324934(void)
         ".inst 0xe7a54620"
 );
 }
-__attribute__((naked)) void FUN_0032676c(void)
+__attribute__((naked)) void FUN_0032676c_dup(void)
 {
     __asm__(
         ".word 0x4fffe92d\n\t"

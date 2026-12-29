@@ -1,4 +1,4 @@
-__attribute__((naked)) void FUN_00322ecc(void)
+__attribute__((naked)) void FUN_00322ecc_dup(void)
 {
     __asm__(
         ".inst 0x4c7ff020\n\t"
@@ -179,7 +179,7 @@ __attribute__((naked)) void FUN_00322ecc(void)
 }
 
 
-__attribute__((naked)) void FUN_0032280c(void)
+__attribute__((naked)) void FUN_0032280c_dup(void)
 {
     __asm__(
         ".word 0x4fffe92d\n\t"
@@ -353,7 +353,7 @@ __attribute__((naked)) void FUN_0032280c(void)
 }
 
 
-__attribute__((naked)) void FUN_00323e24(void)
+__attribute__((naked)) void FUN_00323e24_dup(void)
 {
     __asm__(
         ".word 0x4ff1e92d\n\t"
@@ -671,7 +671,7 @@ __attribute__((naked, target("thumb"))) void FUN_003232ca(void)
 }
 
 
-__attribute__((naked)) void FUN_00322610(void)
+__attribute__((naked)) void FUN_00322610_dup(void)
 {
     __asm__(
         ".word 0x4fffe92d\n\t"

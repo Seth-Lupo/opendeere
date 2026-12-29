@@ -90,7 +90,7 @@ __attribute__((naked, target("thumb"))) void FUN_007af0c6(void)
         ".hword 0xfa01"
 );
 }
-__attribute__((naked)) void FUN_00326618(void)
+__attribute__((naked)) void FUN_00326618_dup(void)
 {
     __asm__(
         "svcmi #0xffe92d\n\t"
@@ -356,7 +356,7 @@ __attribute__((naked)) void FUN_003280f8(void)
         ".inst 0xe77e4638"
 );
 }
-__attribute__((naked)) void FUN_003241c8(void)
+__attribute__((naked)) void FUN_003241c8_dup(void)
 {
     __asm__(
         ".inst 0xc144f8df\n\t"
@@ -442,7 +442,7 @@ __attribute__((naked)) void FUN_003241c8(void)
         ".inst 0x0000f04f"
 );
 }
-__attribute__((naked)) void FUN_00325990(void)
+__attribute__((naked)) void FUN_00325990_dup(void)
 {
     __asm__(
         ".inst 0xb089b5ff\n\t"

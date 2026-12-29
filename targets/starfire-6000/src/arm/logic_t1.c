@@ -777,7 +777,7 @@ __attribute__((naked, section(".text.od_callee_FUN_0032d99c"))) void FUN_0032d74
 
 
 
-__attribute__((naked)) void FUN_00325714(void)
+__attribute__((naked)) void FUN_00325714_dup(void)
 {
     __asm__(
         ".word 0x490560d1\n\t"
@@ -1012,7 +1012,7 @@ __attribute__((naked)) void FUN_00325714(void)
 
 
 
-__attribute__((naked)) void FUN_00324614(void)
+__attribute__((naked)) void FUN_00324614_dup(void)
 {
     __asm__(
         ".word 0x4fffe92d\n\t"
