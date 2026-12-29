@@ -9388,6 +9388,7 @@ offset = "0x3649e4"
 size = "0x3c0"
 thumb = false
 
+symbol = "FUN_003649e4"
 [functions.FUN_00364f30]
 offset = "0x364f30"
 size = "0x4"
@@ -9613,6 +9614,7 @@ offset = "0x368050"
 size = "0x3b0"
 thumb = false
 
+symbol = "FUN_00368050"
 [functions.FUN_00368418]
 offset = "0x368418"
 size = "0x134"
@@ -21661,6 +21663,7 @@ offset = "0x3b3ecc"
 size = "0x3c0"
 thumb = false
 
+symbol = "FUN_003b3ecc"
 [functions.FUN_003b42a8]
 offset = "0x3b42a8"
 size = "0x2ac"
@@ -29237,6 +29240,7 @@ offset = "0x3e5eb4"
 size = "0x3d0"
 thumb = false
 
+symbol = "FUN_003e5eb4"
 [functions.FUN_003e62f0]
 offset = "0x3e62f0"
 size = "0x51c"
@@ -32530,6 +32534,7 @@ offset = "0x408644"
 size = "0x3b8"
 thumb = false
 
+symbol = "FUN_00408644"
 [functions.FUN_00408a1c]
 offset = "0x408a1c"
 size = "0x110"
@@ -33701,6 +33706,7 @@ offset = "0x41c290"
 size = "0x3b4"
 thumb = false
 
+symbol = "FUN_0041c290"
 [functions.FUN_0041c710]
 offset = "0x41c710"
 size = "0x190"
@@ -46328,6 +46334,7 @@ offset = "0x483cbc"
 size = "0x3c4"
 thumb = false
 
+symbol = "FUN_00483cbc"
 [functions.FUN_004840b0]
 offset = "0x4840b0"
 size = "0x4e8"
@@ -46938,6 +46945,7 @@ offset = "0x48afd4"
 size = "0x3c8"
 thumb = false
 
+symbol = "FUN_0048afd4"
 [functions.FUN_0048b3f4]
 offset = "0x48b3f4"
 size = "0xcc"
@@ -47832,6 +47840,7 @@ offset = "0x4967a0"
 size = "0x3b4"
 thumb = false
 
+symbol = "FUN_004967a0"
 [functions.FUN_00496b78]
 offset = "0x496b78"
 size = "0x28"
@@ -47932,6 +47941,7 @@ offset = "0x497a38"
 size = "0x3c4"
 thumb = false
 
+symbol = "FUN_00497a38"
 [functions.FUN_00497ea0]
 offset = "0x497ea0"
 size = "0x4c"
@@ -56064,6 +56074,7 @@ offset = "0x4d4604"
 size = "0x3b0"
 thumb = false
 
+symbol = "FUN_004d4604"
 [functions.FUN_004d49d4]
 offset = "0x4d49d4"
 size = "0x7c"
@@ -56138,6 +56149,7 @@ offset = "0x4d526c"
 size = "0x3b4"
 thumb = false
 
+symbol = "FUN_004d526c"
 [functions.FUN_004d5640]
 offset = "0x4d5640"
 size = "0x7c"
@@ -57156,6 +57168,7 @@ offset = "0x4e05fc"
 size = "0x3c0"
 thumb = false
 
+symbol = "FUN_004e05fc"
 [functions.FUN_004e09ec]
 offset = "0x4e09ec"
 size = "0x39c"
@@ -59757,6 +59770,7 @@ offset = "0x4fa920"
 size = "0x3bc"
 thumb = false
 
+symbol = "FUN_004fa920"
 [functions.FUN_004facfc]
 offset = "0x4facfc"
 size = "0x28"
@@ -64584,6 +64598,7 @@ offset = "0x5250d4"
 size = "0x3c8"
 thumb = false
 
+symbol = "FUN_005250d4"
 [functions.FUN_00525514]
 offset = "0x525514"
 size = "0x3c"
