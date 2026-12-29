@@ -1192,12 +1192,6 @@ __attribute__((naked, target("thumb"))) void FUN_00022ed6(void)
         ".2byte 0x4620\n\t.2byte 0x4790\n\t.2byte 0xf894\n\t.2byte 0x0070\n\t.2byte 0x42a8\n\t.2byte 0xd015\n"
     );
 }
-__attribute__((naked, target("thumb"))) void FUN_00022f2c(void)
-{
-    __asm__(
-        ".2byte 0x4601\n\t.2byte 0xf891\n\t.2byte 0x0070\n\t.2byte 0x4770\n"
-    );
-}
 __attribute__((naked, target("thumb"))) void FUN_00022f34(void)
 {
     __asm__(
@@ -1336,12 +1330,6 @@ __attribute__((naked, target("thumb"))) void FUN_0002359c(void)
     __asm__(
         ".2byte 0xb510\n\t.2byte 0x4604\n\t.2byte 0x4620\n\t.2byte 0xf088\n\t.2byte 0xfaa1\n\t.2byte 0x4604\n\t.2byte 0x480d\n\t.2byte 0x6020\n"
         ".2byte 0xa00d\n\t.2byte 0x60a0\n\t.2byte 0x2000\n\t.2byte 0x60e0\n\t.2byte 0xa00d\n\t.2byte 0x6120\n\t.2byte 0x4620\n\t.2byte 0xbd10\n"
-    );
-}
-__attribute__((naked, target("thumb"))) void FUN_000235bc(void)
-{
-    __asm__(
-        ".2byte 0xb510\n\t.2byte 0x4604\n\t.2byte 0x2000\n\t.2byte 0xbd10\n"
     );
 }
 __attribute__((naked, target("thumb"))) void FUN_000235c4(void)
@@ -2435,12 +2423,6 @@ __attribute__((naked, target("thumb"))) void FUN_000267ea(void)
     __asm__(
         ".2byte 0xe92d\n\t.2byte 0x41f0\n\t.2byte 0x4604\n\t.2byte 0x460e\n\t.2byte 0x4617\n\t.2byte 0x2500\n\t.2byte 0x4620\n\t.2byte 0xf01a\n"
         ".2byte 0xfbf4\n\t.2byte 0x2800\n\t.2byte 0xd040\n"
-    );
-}
-__attribute__((naked, target("thumb"))) void FUN_00026888(void)
-{
-    __asm__(
-        ".2byte 0x4601\n\t.2byte 0xf891\n\t.2byte 0x0028\n\t.2byte 0x4770\n"
     );
 }
 __attribute__((naked, target("thumb"))) void FUN_0002689c(void)
