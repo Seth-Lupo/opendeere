@@ -174,13 +174,13 @@ def refresh_iso(iso=ISO, worktree=False):
                        capture_output=True, timeout=600)
 
 
-DUP_RE = re.compile(r"([A-Za-z0-9_]+\.c)[^\n]*?multiple definition of `(FUN_[0-9a-f]{8})`[^\n]*?([A-Za-z0-9_]+\.c):")
+DUP_RE = re.compile(r"([A-Za-z0-9_]+\.c)[^\n]*?multiple definition of .(FUN_[0-9a-f]{8}[A-Za-z0-9_]*).[^\n]*?([A-Za-z0-9_]+\.c):")  # quote chars vary
 
 
 def strip_function(path, name):
     """Remove one naked-asm function body from a source file copy; returns True on success."""
     src = open(path).read()
-    m = re.search(r"(?m)^.*\bvoid %s\(" % name, src)
+    m = re.search(r"(?m)^.*\bvoid %s\(" % re.escape(name), src)
     if not m:
         return False
     start = src.rfind("\n", 0, m.start()) + 1
