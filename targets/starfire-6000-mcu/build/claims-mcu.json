@@ -172,11 +172,11 @@
 "phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
 },
 "FUN_00000c4c": {
-"agent": "opencode-m1a",
+"agent": "opencode-m8a",
 "session": "mcu1",
-"ts": 1798575769.693316,
-"heartbeat": "2026-12-29T20:33:09+00:00",
-"phase": "auto_skip batch A hand-fix (mcu_fix_a.c)"
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
 },
 "FUN_00000c54": {
 "agent": "opencode-m6a",
@@ -3071,11 +3071,11 @@
 "phase": "natural C batch 2 DONE (commit e571c67, 10362 MATCHED)"
 },
 "FUN_0004899e": {
-"agent": "opencode-m1b",
+"agent": "opencode-m8a",
 "session": "mcu1",
-"ts": 1798575796.4376323,
-"heartbeat": "2026-12-29T20:23:16+00:00",
-"phase": "auto_skip batch B hand-fix (lines 230-458 + 2 DIFF)"
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
 },
 "FUN_000489b4": {
 "agent": "opencode-m2a",
@@ -36308,5 +36308,873 @@
 "ts": 1798584363.7138877,
 "heartbeat": "2026-12-29T22:46:03.713761+00:00",
 "phase": "wave m7a natural C converted (mcu_nat_015.c), 19791 MATCHED"
+},
+"FUN_000ef4f4": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000ef4fc": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000fbb92": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000173fe": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_00017406": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_0009926e": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_00099276": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_0009988c": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_00099894": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_0009989c": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000c0872": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000cf4ee": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000d258a": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000daeca": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000daf08": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000e7d9c": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000e93b4": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f7f38": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f7f40": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f916a": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f9172": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f917a": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f92e4": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f9616": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_0010a81c": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_0010a824": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_0010a82c": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000a3cf2": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000a3cf8": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f9104": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f9134": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f91dc": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000fbb44": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000985f8": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000985fe": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_00098772": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000996ee": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_00099cca": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_00099d78": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000e2920": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000e7d48": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f9674": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_00103b10": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_0010c804": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_0001f65e": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_0001f666": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_0001f66e": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_0001f676": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_0007bc3e": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000d561c": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000e291a": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000e4ed0": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000e4ed6": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f683a": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_0007bc9e": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_0008f584": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_0008f588": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_00099d62": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000bee44": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000d7134": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000e8672": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f8378": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f8ef6": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f9700": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f9704": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f9708": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f970c": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f9714": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_001099a4": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_0010e854": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_00097c08": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_00098200": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_0009876c": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_00098a4a": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_00099668": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000996e8": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_0009976a": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_0009987e": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_00099c8e": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_00099cd0": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000a4708": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000c3c16": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000d1a3e": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000d257c": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000d6562": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000daec4": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000db4ac": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000e7da4": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000e8112": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000e81c8": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000e81dc": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000e86a4": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000e8730": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000e8742": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f910a": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f9140": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f9158": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f915e": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f9164": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f92d2": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f9352": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f9610": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f966e": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f9724": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f9910": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f9916": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f9922": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000fb7dc": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_00103cae": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_001044f2": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_00106a06": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_0001740e": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_00099e2e": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000e8676": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f9110": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000f95b4": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_0003c250": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_00049a98": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_00049aa0": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_0005cbbc": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000cabc8": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_001105b4": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000e2a20": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
+},
+"FUN_000e4edc": {
+"agent": "opencode-m8a",
+"session": "mcu1",
+"ts": 1798586563.617455,
+"heartbeat": "2026-12-29T23:22:43+00:00",
+"phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)"
 }
 }
