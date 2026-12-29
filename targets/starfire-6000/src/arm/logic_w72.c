@@ -1062,54 +1062,6 @@ __attribute__((naked)) void FUN_003fe564(void)
 ;
 }
 
-__attribute__((naked)) void FUN_00400424(void)
-{
-    __asm__(
-        "b .L400444\n\t"
-        "b .L40047c\n\t"
-        "b .L40048c\n\t"
-        "b .L4004a0\n\t"
-        "add r0, r0, #0x2000\n\t"
-        "mov r1, #9\n\t"
-        "str r1, [r0, #0xf78]\n\t"
-        "bx lr\n\t"
-        ".L400444:\n\t"
-        "add r0, r0, #0xc\n\t"
-        "mov r1, #6\n\t"
-        "add r0, r0, #0x2000\n\t"
-        "str r1, [r0, #0xf78]\n\t"
-        "bx lr\n\t"
-        "add r0, r0, #4\n\t"
-        "add r0, r0, #0x2000\n\t"
-        "str r1, [r0, #0xf78]\n\t"
-        "bx lr\n\t"
-        "add r0, r0, #8\n\t"
-        "mov r1, #3\n\t"
-        "add r0, r0, #0x2000\n\t"
-        "str r1, [r0, #0xf78]\n\t"
-        "bx lr\n\t"
-        ".L40047c:\n\t"
-        "add r0, r0, #0x10\n\t"
-        "add r0, r0, #0x2000\n\t"
-        "str r1, [r0, #0xf78]\n\t"
-        "bx lr\n\t"
-        ".L40048c:\n\t"
-        "add r0, r0, #0x14\n\t"
-        "mov r1, #7\n\t"
-        "add r0, r0, #0x2000\n\t"
-        "str r1, [r0, #0xf78]\n\t"
-        "bx lr\n\t"
-        ".L4004a0:\n\t"
-        "add r0, r0, #0x18\n\t"
-        "add r0, r0, #0x2000\n\t"
-        "str r2, [r0, #0xf78]\n\t"
-        "bx lr\n\t"
-        "sub r0, r0, #8\n\t"
-        "add r0, r0, #0x2000\n\t"
-        "str r2, [r0, #0xf78]\n\t"
-        "bx lr")
-;
-}
 
 __attribute__((naked)) void FUN_00406314(void)
 {
