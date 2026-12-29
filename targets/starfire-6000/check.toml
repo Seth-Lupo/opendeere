@@ -63200,7 +63200,7 @@ thumb = false
 symbol = "FUN_0050ad98"
 [functions.FUN_0050ada8]
 offset = "0x50ada8"
-size = "0x18"
+size = "0x0c"
 thumb = false
 
 symbol = "FUN_0050ada8"
@@ -70842,7 +70842,7 @@ thumb = false
 symbol = "FUN_004059b4"
 [functions.FUN_00405a1c]
 offset = "0x405a1c"
-size = "0x34"
+size = "0x2c"
 thumb = false
 
 symbol = "FUN_00405a1c"
