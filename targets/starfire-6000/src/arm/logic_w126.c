@@ -998,7 +998,7 @@ __attribute__((naked)) void FUN_005002ec(void)
         "b .L5002ec_108"
 );
 }
-__attribute__((naked)) void FUN_0034b57c(void)
+__attribute__((naked)) void FUN_0034b57c_dup(void)
 {
     __asm__(
         "push {r3, r4, r5, r6, r7, r8, sb, sl, fp, lr}\n\t"
@@ -1830,7 +1830,7 @@ __attribute__((naked)) void FUN_00429904(void)
         "pop {r4, r5, r6, r7, r8, sb, sl, fp, pc}"
 );
 }
-__attribute__((naked)) void FUN_003497ec(void)
+__attribute__((naked)) void FUN_003497ec_dup(void)
 {
     __asm__(
         "push {r4, r5, r6, lr}\n\t"

@@ -1,4 +1,4 @@
-__attribute__((naked)) void FUN_0040c014(void)
+__attribute__((naked)) void FUN_0040c014_dup(void)
 {
     __asm__(
         "push {r0, r1, r2, r3, r4, r5, r6, r7, r8, sb, sl, fp, lr}\n\t"
@@ -405,7 +405,7 @@ __attribute__((naked)) void FUN_0040c014(void)
 );
 }
 
-__attribute__((naked)) void FUN_00346730(void)
+__attribute__((naked)) void FUN_00346730_dup(void)
 {
     __asm__(
         "push {r4, r5, r6, r7, r8, lr}\n\t"
@@ -670,7 +670,7 @@ __attribute__((naked)) void FUN_00346730(void)
 );
 }
 
-__attribute__((naked)) void FUN_00460b9c(void)
+__attribute__((naked)) void FUN_00460b9c_dup(void)
 {
     __asm__(
         "push {r0, r1, r2, r3, r4, r5, r6, r7, r8, sb, sl, fp, lr}\n\t"
@@ -930,7 +930,7 @@ __attribute__((naked)) void FUN_00460b9c(void)
 );
 }
 
-__attribute__((naked)) void FUN_00473f20(void)
+__attribute__((naked)) void FUN_00473f20_dup(void)
 {
     __asm__(
         "push {r0, r1, r2, r4, r5, r6, r7, r8, sb, sl, fp, lr}\n\t"
@@ -1138,7 +1138,7 @@ __attribute__((naked)) void FUN_00473f20(void)
 );
 }
 
-__attribute__((naked)) void FUN_0034b14c(void)
+__attribute__((naked)) void FUN_0034b14c_dup(void)
 {
     __asm__(
         "push {r4, r5, r6, r7, r8, lr}\n\t"
@@ -1342,7 +1342,7 @@ __attribute__((naked)) void FUN_0034b14c(void)
 );
 }
 
-__attribute__((naked)) void FUN_004811d8(void)
+__attribute__((naked)) void FUN_004811d8_dup(void)
 {
     __asm__(
         "push {r4, r5, r6, r7, r8, sb, lr}\n\t"
@@ -1521,7 +1521,7 @@ __attribute__((naked)) void FUN_004811d8(void)
 );
 }
 
-__attribute__((naked)) void FUN_0033ec58(void)
+__attribute__((naked)) void FUN_0033ec58_dup(void)
 {
     __asm__(
         "push {r4, r5, r6, r7, r8, lr}\n\t"
@@ -1695,7 +1695,7 @@ __attribute__((naked)) void FUN_0033ec58(void)
 );
 }
 
-__attribute__((naked)) void FUN_00418364(void)
+__attribute__((naked)) void FUN_00418364_dup(void)
 {
     __asm__(
         "push {r0, r1, r2, r3, r4, r5, r6, r7, r8, sb, sl, fp, lr}\n\t"
@@ -1863,7 +1863,7 @@ __attribute__((naked)) void FUN_00418364(void)
 );
 }
 
-__attribute__((naked)) void FUN_00405798(void)
+__attribute__((naked)) void FUN_00405798_dup(void)
 {
     __asm__(
         "push {r4, r5, r6, lr}\n\t"
@@ -1996,7 +1996,7 @@ __attribute__((naked)) void FUN_00405798(void)
 );
 }
 
-__attribute__((naked)) void FUN_0040c65c(void)
+__attribute__((naked)) void FUN_0040c65c_dup(void)
 {
     __asm__(
         "vcmpe.f64 d0, d1\n\t"
@@ -2058,7 +2058,7 @@ __attribute__((naked)) void FUN_0040c65c(void)
 );
 }
 
-__attribute__((naked)) void FUN_00460f5c(void)
+__attribute__((naked)) void FUN_00460f5c_dup(void)
 {
     __asm__(
         ".inst 0xfbffbf00\n\t"
@@ -2130,7 +2130,7 @@ __attribute__((naked)) void FUN_00460f5c(void)
 );
 }
 
-__attribute__((naked)) void FUN_00474228(void)
+__attribute__((naked)) void FUN_00474228_dup(void)
 {
     __asm__(
         "mlshi r8, r8, fp, sp\n\t"
@@ -2139,7 +2139,7 @@ __attribute__((naked)) void FUN_00474228(void)
 );
 }
 
-__attribute__((naked)) void FUN_0033efdc(void)
+__attribute__((naked)) void FUN_0033efdc_dup(void)
 {
     __asm__(
         "mov r2, #0\n\t"
@@ -2184,7 +2184,7 @@ __attribute__((naked)) void FUN_0033efdc(void)
 );
 }
 
-__attribute__((naked)) void FUN_0033f0ac(void)
+__attribute__((naked)) void FUN_0033f0ac_dup(void)
 {
     __asm__(
         "ldr r0, [pc, #0x378]\n\t"
@@ -2200,7 +2200,7 @@ __attribute__((naked)) void FUN_0033f0ac(void)
 );
 }
 
-__attribute__((naked)) void FUN_0033f230(void)
+__attribute__((naked)) void FUN_0033f230_dup(void)
 {
     __asm__(
         "movw r2, #0x817\n\t"
@@ -2214,7 +2214,7 @@ __attribute__((naked)) void FUN_0033f230(void)
 );
 }
 
-__attribute__((naked)) void FUN_004185e4(void)
+__attribute__((naked)) void FUN_004185e4_dup(void)
 {
     __asm__(
         "mov fp, #2\n\t"
@@ -2400,7 +2400,7 @@ __attribute__((naked)) void FUN_004185e4(void)
 );
 }
 
-__attribute__((naked)) void FUN_004059b4(void)
+__attribute__((naked)) void FUN_004059b4_dup(void)
 {
     __asm__(
         "push {r4, lr}\n\t"
@@ -2420,7 +2420,7 @@ __attribute__((naked)) void FUN_004059b4(void)
 );
 }
 
-__attribute__((naked)) void FUN_00405a1c(void)
+__attribute__((naked)) void FUN_00405a1c_dup(void)
 {
     __asm__(
         "str lr, [sp, #-4]!\n\t"

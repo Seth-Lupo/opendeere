@@ -1,5 +1,5 @@
 /* r222: ARM rescue wave - asmgen naked transcriptions (auto_skip), truncated to the leading gap before the first nested catalog entry (full-range bodies overlap nested owners) */
-__attribute__((naked)) void FUN_00444868(void)
+__attribute__((naked)) void FUN_00444868_dup(void)
 {
     __asm__(
         "push {r0, r1, r2, r3, r4, r5, r6, r7, r8, sb, sl, fp, lr}\n\t"
@@ -228,7 +228,7 @@ __attribute__((naked)) void FUN_003ac12c_r222old(void)
         "pop {r4, r5, r6, r7, r8, pc}"
 );
 }
-__attribute__((naked)) void FUN_003eedb4(void)
+__attribute__((naked)) void FUN_003eedb4_dup(void)
 {
     __asm__(
         "push {r4, r5, r6, r7, r8, sb, sl, fp, lr}\n\t"
@@ -299,7 +299,7 @@ __attribute__((naked)) void FUN_003eedb4(void)
         "str r0, [sp]"
 );
 }
-__attribute__((naked)) void FUN_0046dbb8(void)
+__attribute__((naked)) void FUN_0046dbb8_dup(void)
 {
     __asm__(
         "push {r4, lr}\n\t"
@@ -372,7 +372,7 @@ __attribute__((naked)) void FUN_0046dbb8(void)
         ".word 0x00c65d40"
 );
 }
-__attribute__((naked)) void FUN_0041e400(void)
+__attribute__((naked)) void FUN_0041e400_dup(void)
 {
     __asm__(
         "push {r4, r5, r6, r7, r8, sb, sl, fp, ip, lr}\n\t"
@@ -426,7 +426,7 @@ __attribute__((naked)) void FUN_0041e400(void)
         "vldr d0, [r0]"
 );
 }
-__attribute__((naked)) void FUN_00448278(void)
+__attribute__((naked)) void FUN_00448278_dup(void)
 {
     __asm__(
         "push {r3, r4, r5, r6, r7, r8, sb, lr}\n\t"
@@ -469,7 +469,7 @@ __attribute__((naked)) void FUN_00448278(void)
 );
 }
 /* FUN_0042c050: raw transcription of the leading gap 0x42c050..0x42c0c4 (nested FUN_0042c0c4 owns 0x42c0c4..0x42c774); tail gap 0x42c774..0x42c960 (492 B) has no catalog entry - r228 */
-__attribute__((naked)) void FUN_0042c050(void)
+__attribute__((naked)) void FUN_0042c050_dup(void)
 {
     __asm__(
         ".word 0xe92d4ff0\n\t"
@@ -502,7 +502,7 @@ __attribute__((naked)) void FUN_0042c050(void)
         ".word 0xe1a00005\n\t"
         ".word 0xebfea15e\n\t");
 }
-__attribute__((naked)) void FUN_0049c1bc(void)
+__attribute__((naked)) void FUN_0049c1bc_dup(void)
 {
     __asm__(
         "ldr r0, [pc, #0x190]\n\t"
@@ -536,7 +536,7 @@ __attribute__((naked)) void FUN_0049c1bc(void)
         "pop {r4, r5, r6, pc}"
 );
 }
-__attribute__((naked)) void FUN_00363aa0(void)
+__attribute__((naked)) void FUN_00363aa0_dup(void)
 {
     __asm__(
         "push {r4, lr}\n\t"

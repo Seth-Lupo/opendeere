@@ -2535,7 +2535,7 @@ __attribute__((naked)) void FUN_003364d8(void)
 }
 
 
-__attribute__((naked)) void FUN_00537d4c(void)
+__attribute__((naked)) void FUN_00537d4c_dup(void)
 {
     __asm__(
         ".syntax unified\n\t"
@@ -4586,7 +4586,7 @@ __attribute__((naked)) void FUN_0040ebe8(void)
 }
 
 
-__attribute__((naked)) void FUN_00409874(void)
+__attribute__((naked)) void FUN_00409874_dup(void)
 {
     __asm__(
         ".syntax unified\n\t"
@@ -4881,7 +4881,7 @@ __attribute__((naked)) void FUN_0038acb0(void)
 }
 
 
-__attribute__((naked)) void FUN_0033f160(void)
+__attribute__((naked)) void FUN_0033f160_dup(void)
 {
     __asm__(
         ".syntax unified\n\t"

@@ -1,6 +1,6 @@
 /* thumb small-shape raw transcription (session opencode-p0) */
 /* FUN_003f0004 @0x3f0004 size 0xfdc */
-__attribute__((naked)) void FUN_003f0004(void)
+__attribute__((naked)) void FUN_003f0004_dup(void)
 {
     __asm__(
         ".word 0xe92d4fff\n\t"
@@ -3492,7 +3492,7 @@ __attribute__((naked)) void FUN_0035bda8(void)
 ".word 0xe8bd8010\n\t");
 }
 /* FUN_003c0004 @0x3c0004 size 0xa0 */
-__attribute__((naked)) void FUN_003c0004(void)
+__attribute__((naked)) void FUN_003c0004_dup(void)
 {
     __asm__(
         ".word 0xe92d4010\n\t"
@@ -3571,7 +3571,7 @@ __attribute__((naked)) void FUN_00509e18(void)
 ".word 0xe12fff1e\n\t");
 }
 /* FUN_003d1144 @0x3d1144 size 0x6c */
-__attribute__((naked)) void FUN_003d1144(void)
+__attribute__((naked)) void FUN_003d1144_dup(void)
 {
     __asm__(
         ".word 0xe5801014\n\t"
@@ -3678,7 +3678,7 @@ __attribute__((naked)) void FUN_003d33ac(void)
 ".word 0xe8bd8010\n\t");
 }
 /* FUN_0050a10c @0x50a10c size 0x48 */
-__attribute__((naked)) void FUN_0050a10c(void)
+__attribute__((naked)) void FUN_0050a10c_dup(void)
 {
     __asm__(
         ".word 0xe59f2004\n\t"

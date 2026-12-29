@@ -2697,7 +2697,7 @@ __attribute__((naked)) void FUN_00448304(void)
 ;
 }
 
-__attribute__((naked)) void FUN_0044bc24(void)
+__attribute__((naked)) void FUN_0044bc24_dup(void)
 {
     __asm__(
         ".inst 0xe28f1f5c\n\t"

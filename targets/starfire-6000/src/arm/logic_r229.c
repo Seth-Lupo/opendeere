@@ -1,7 +1,7 @@
 /* slot-sized raw ARM transcription (nested catalog entries) — opencode-orch */
 
 /* FUN_003ac12c @0x3ac12c size 0x164 */
-__attribute__((naked)) void FUN_003ac12c(void)
+__attribute__((naked)) void FUN_003ac12c_dup(void)
 {
 __asm__(
 ".word 0xe92d41f0\n\t"
@@ -190,7 +190,7 @@ __asm__(
 }
 
 /* FUN_003ac3e8 @0x3ac3e8 size 0x550 */
-__attribute__((naked)) void FUN_003ac3e8(void)
+__attribute__((naked)) void FUN_003ac3e8_dup(void)
 {
 __asm__(
 ".word 0xe92d4ff0\n\t"
@@ -1026,7 +1026,7 @@ __asm__(
 }
 
 /* FUN_003ad2f0 @0x3ad2f0 size 0x88 */
-__attribute__((naked)) void FUN_003ad2f0(void)
+__attribute__((naked)) void FUN_003ad2f0_dup(void)
 {
 __asm__(
 ".word 0xe92d40f0\n\t"
@@ -1469,7 +1469,7 @@ __asm__(
 }
 
 /* FUN_0043ff04 @0x43ff04 size 0x1384 */
-__attribute__((naked)) void FUN_0043ff04(void)
+__attribute__((naked)) void FUN_0043ff04_dup(void)
 {
 __asm__(
 ".word 0xe92d4ff7\n\t"
@@ -4492,7 +4492,7 @@ __asm__(
 }
 
 /* FUN_00455cdc @0x455cdc size 0xb10 */
-__attribute__((naked)) void FUN_00455cdc(void)
+__attribute__((naked)) void FUN_00455cdc_dup(void)
 {
 __asm__(
 ".word 0xe92d4fff\n\t"
@@ -5369,7 +5369,7 @@ __asm__(
 }
 
 /* FUN_0050a394 @0x50a394 size 0xd4 */
-__attribute__((naked)) void FUN_0050a394(void)
+__attribute__((naked)) void FUN_0050a394_dup(void)
 {
 __asm__(
 ".word 0xe92d41f0\n\t"
@@ -5497,7 +5497,7 @@ __asm__(
 }
 
 /* FUN_0050a4bc @0x50a4bc size 0x28 */
-__attribute__((naked)) void FUN_0050a4bc(void)
+__attribute__((naked)) void FUN_0050a4bc_dup(void)
 {
 __asm__(
 ".word 0xed900b00\n\t"
@@ -5819,7 +5819,7 @@ __asm__(
 }
 
 /* FUN_0050a78c @0x50a78c size 0x60 */
-__attribute__((naked)) void FUN_0050a78c(void)
+__attribute__((naked)) void FUN_0050a78c_dup(void)
 {
 __asm__(
 ".word 0xe92d47ff\n\t"
@@ -6038,7 +6038,7 @@ __asm__(
 }
 
 /* FUN_0050a94c @0x50a94c size 0x38 */
-__attribute__((naked)) void FUN_0050a94c(void)
+__attribute__((naked)) void FUN_0050a94c_dup(void)
 {
 __asm__(
 ".word 0xe92d4010\n\t"
@@ -6068,7 +6068,7 @@ __asm__(
 }
 
 /* FUN_0050a98c @0x50a98c size 0x18 */
-__attribute__((naked)) void FUN_0050a98c(void)
+__attribute__((naked)) void FUN_0050a98c_dup(void)
 {
 __asm__(
 ".word 0xed900a09\n\t"
@@ -6432,7 +6432,7 @@ __asm__(
 }
 
 /* FUN_0050ac08 @0x50ac08 size 0x88 */
-__attribute__((naked)) void FUN_0050ac08(void)
+__attribute__((naked)) void FUN_0050ac08_dup(void)
 {
 __asm__(
 ".word 0xe92d4010\n\t"
@@ -6482,7 +6482,7 @@ __asm__(
 }
 
 /* FUN_0050ac98 @0x50ac98 size 0x88 */
-__attribute__((naked)) void FUN_0050ac98(void)
+__attribute__((naked)) void FUN_0050ac98_dup(void)
 {
 __asm__(
 ".word 0xe92d4010\n\t"
@@ -6584,7 +6584,7 @@ __asm__(
 }
 
 /* FUN_0050ada8 @0x50ada8 size 0x18 */
-__attribute__((naked)) void FUN_0050ada8(void)
+__attribute__((naked)) void FUN_0050ada8_dup(void)
 {
 __asm__(
 ".word 0xe59f1004\n\t"
@@ -6780,7 +6780,7 @@ __asm__(
 }
 
 /* FUN_0050af70 @0x50af70 size 0x38 */
-__attribute__((naked)) void FUN_0050af70(void)
+__attribute__((naked)) void FUN_0050af70_dup(void)
 {
 __asm__(
 ".word 0xe3510000\n\t"
@@ -6862,7 +6862,7 @@ __asm__(
 }
 
 /* FUN_0039a4a4 @0x39a4a4 size 0x1008 */
-__attribute__((naked)) void FUN_0039a4a4(void)
+__attribute__((naked)) void FUN_0039a4a4_dup(void)
 {
 __asm__(
 ".word 0xe92d4010\n\t"
