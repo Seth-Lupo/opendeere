@@ -99,9 +99,18 @@ if [ -n "${OD_SKIP_FUNCS:-}" ]; then
   done
 fi
 
+# gap-fill layout: regenerate link.ld from the objects just compiled (the pre-compile run
+# in build.sh only sees the previous build's objects, which are often stale in a shared tree)
+_gp="${B:-.}/../../../tools/gapfill/gap_place.py"; [ -f "$_gp" ] && ISO="${ISO:-$(cd "${B:-.}/../../.." && pwd)}" PYTHONPATH=/tmp/opencode/py python3 "$_gp" >/dev/null 2>&1
 "$CC" $LDFLAGS -o "$OUT/out.elf" "${OBJS[@]}"
 arm-none-eabi-objcopy -O binary --gap-fill=0xff "$OUT/out.elf" "$B/out.raw.bin"
 # objcopy -O binary starts at the lowest section LMA, not at the first PT_LOAD
 # (whose paddr is page-aligned down to include the ELF headers), so take the
 # base from the __od_image_base symbol gen_layout.py emits.
-arm-none-eabi-nm "$OUT/out.elf" | awk '$3 == "__od_image_base" {print "0x" $1}' > "$B/lma.txt"
+# lowest loaded section LMA (objcopy -O binary starts there). The gap-fill head blob sits at
+# VMA 0, so the __od_image_base symbol alone would mis-pad the image in a gap-filled tree.
+arm-none-eabi-readelf -SW "$OUT/out.elf" | python3 -c 'import sys,re; lo=None
+for l in sys.stdin:
+    m=re.match(r"\s*\[\s*\d+\]\s+(\S+)\s+PROGBITS\s+([0-9a-f]+)\s", l)
+    if m: lo=min(lo, int(m.group(2),16)) if lo is not None else int(m.group(2),16)
+print("0x%x" % (lo if lo is not None else 0))' > "$B/lma.txt"
