@@ -747,63 +747,6 @@ __attribute__((naked)) void FUN_00433338(void)
 }
 
 
-__attribute__((naked)) void FUN_0041e400(void)
-{
-    __asm__(
-        ".syntax unified\n\t"
-        "push {r4, r5, r6, r7, r8, sb, sl, fp, ip, lr}\n\t"
-        "mov r5, r0\n\t"
-        "mov r4, r1\n\t"
-        "mov r7, r2\n\t"
-        "vpush {d8, d9, d10}\n\t"
-        "mov r6, #0\n\t"
-        "mov r0, r4\n\t"
-        ".inst 0xeb024365\n\t"
-        "mov r8, r0\n\t"
-        "mov r0, r4\n\t"
-        ".inst 0xeb024364\n\t"
-        "mov r4, r0\n\t"
-        "mov r1, #0x3e\n\t"
-        "mov r2, #1\n\t"
-        "mov r0, r7\n\t"
-        ".inst 0xeb00ee2e\n\t"
-        "ubfx r1, r4, #8, #4\n\t"
-        "add r1, r1, #0xe0\n\t"
-        "and r1, r1, #0xff\n\t"
-        "mov r2, #1\n\t"
-        ".inst 0xeb00ee29\n\t"
-        "and r1, r4, #0xff\n\t"
-        "mov r2, #1\n\t"
-        ".inst 0xeb00ee26\n\t"
-        "mov r1, #0\n\t"
-        "add r4, r5, #0x14000\n\t"
-        "ldrb r2, [r4, #0x148]\n\t"
-        "cmp r2, #0\n\t"
-        "beq .L41e400_78\n\t"
-        "mov r1, #2\n\t"
-        ".L41e400_78:\n\t"
-        "ldrb r2, [r4, #0x14b]\n\t"
-        "cmp r2, #0\n\t"
-        "beq .L41e400_88\n\t"
-        "orr r1, r1, #1\n\t"
-        ".L41e400_88:\n\t"
-        "mov r2, #1\n\t"
-        ".inst 0xeb00ee1a\n\t"
-        "mov sl, r0\n\t"
-        "mov sb, #0\n\t"
-        "ldrb r0, [r4, #0x149]\n\t"
-        "cmp r0, #0\n\t"
-        "beq .L41e400_a8\n\t"
-        "mov sb, #0x80\n\t"
-        ".L41e400_a8:\n\t"
-        "mov r1, #0\n\t"
-        "mov r0, r8\n\t"
-        ".inst 0xeb012553\n\t"
-        "vldr d0, [r0]"
-);
-}
-
-
 __attribute__((naked)) void FUN_00407884(void)
 {
     __asm__(

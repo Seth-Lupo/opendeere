@@ -4701,21 +4701,6 @@ __attribute__((naked)) void FUN_003d1e50(void)
 }
 
 
-__attribute__((naked)) void FUN_003d1144(void)
-{
-    __asm__(
-        ".syntax unified\n\t"
-        "str r1, [r0, #0x14]\n\t"
-        "sub r1, r1, #0x1f4\n\t"
-        "vmov s0, r1\n\t"
-        "vcvt.f64.s32 d0, s0\n\t"
-        "vstr d0, [r0, #8]\n\t"
-        "str r2, [r0, #0x10]\n\t"
-        ".inst 0xeaffffe4"
-);
-}
-
-
 __attribute__((naked)) void FUN_00371b14(void)
 {
     __asm__(
@@ -5354,18 +5339,6 @@ __attribute__((naked)) void FUN_0035a488(void)
         "vstmia r0!, {d0, d1, d2, d3}\n\t"
         "vstmia r0, {d0, d1, d2, d3}\n\t"
         "bx lr"
-);
-}
-
-
-__attribute__((naked)) void FUN_0050a10c(void)
-{
-    __asm__(
-        ".syntax unified\n\t"
-        "ldr r2, [pc, #4]\n\t"
-        "add r0, r0, r2\n\t"
-        ".inst 0xea001bb3\n\t"
-        "andseq r7, r8, r0, asr r7"
 );
 }
 

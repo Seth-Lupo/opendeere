@@ -10,7 +10,6 @@ FUN_004f9e38 asmgen: /* FUN_004f9e38: 472 lines, 55 .inst, 4 .word, exact=False 
 FUN_0042d810 asmgen: /* FUN_0042d810: 405 lines, 271 .inst, 4 .word, exact=False */
 FUN_004ab7bc asmgen: /* FUN_004ab7bc: 404 lines, 230 .inst, 0 .word, exact=False */
 FUN_00424f1c asmgen: /* FUN_00424f1c: 409 lines, 42 .inst, 8 .word, exact=False */
-FUN_0040c014 verify DIFF 1585/1820
 FUN_004308dc asmgen: /* FUN_004308dc: 365 lines, 57 .inst, 2 .word, exact=False */
 FUN_004c0fd8 asmgen: /* FUN_004c0fd8: 364 lines, 69 .inst, 1 .word, exact=False */
 FUN_004aa4bc asmgen: /* FUN_004aa4bc: 340 lines, 192 .inst, 4 .word, exact=False */
@@ -29,27 +28,3 @@ FUN_0042a244 asmgen: /* FUN_0042a244: 209 lines, 22 .inst, 5 .word, exact=False 
 FUN_00520ab0 asmgen: /* FUN_00520ab0: 184 lines, 63 .inst, 0 .word, exact=False */
 FUN_004687c0 asmgen: AssertionError: (214, 214)
 FUN_003ed850 asmgen: /* FUN_003ed850: 21 lines, 6 .inst, 4 .word, exact=False */
-FUN_00346730 verify DIFF 1175/1184
-FUN_00460b9c verify DIFF 965/1224
-FUN_00473f20 verify DIFF 773/788
-FUN_0034b14c verify DIFF 2140/2164
-FUN_004443e8 no verdict
-FUN_00423258 no verdict
-FUN_00365094 no verdict
-FUN_004811d8 verify DIFF 737/740
-FUN_0033ec58 verify DIFF 1185/1648
-FUN_00418364 verify DIFF 648/1312
-FUN_00405798 verify DIFF 588/696
-FUN_00444868 verify DIFF 1142/1148
-FUN_003ac12c verify DIFF 4917/6496
-FUN_003eedb4 verify DIFF 989/992
-FUN_0046dbb8 verify DIFF 737/752
-FUN_0033eb70 verify DIFF 232/256
-FUN_0041e400 verify DIFF 205/772
-FUN_00448278 verify DIFF 166/172
-FUN_0042c050 verify DIFF 1838/2320
-FUN_0049c1bc verify DIFF 134/140
-FUN_00363aa0 verify DIFF 121/124
-FUN_003c0004 verify DIFF 157/160
-FUN_003d1144 verify DIFF 102/108
-FUN_0050a10c verify DIFF 68/72

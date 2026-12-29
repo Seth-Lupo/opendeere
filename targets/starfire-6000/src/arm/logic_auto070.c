@@ -4273,43 +4273,6 @@ __attribute__((naked)) void FUN_0044a20c(void)
 }
 
 
-__attribute__((naked)) void FUN_0042c050(void)
-{
-    __asm__(
-        ".syntax unified\n\t"
-        "push {r4, r5, r6, r7, r8, sb, sl, fp, lr}\n\t"
-        "mov r4, r1\n\t"
-        "sub sp, sp, #0x164\n\t"
-        "mov sb, r2\n\t"
-        "ldr r7, [pc, #0xc54]\n\t"
-        "mov r2, r4\n\t"
-        "add r1, r0, r7\n\t"
-        "add r0, r0, #0xd0000\n\t"
-        "add r0, r0, #0x70\n\t"
-        ".inst 0xeb018769\n\t"
-        "sub r0, r0, #0xd0000\n\t"
-        "sub r0, r0, #0x70\n\t"
-        "add r1, r0, r7\n\t"
-        "add r0, r0, #0xdb000\n\t"
-        "add r0, r0, #0xab0\n\t"
-        ".inst 0xeb018584\n\t"
-        "sub r5, r0, #0xdb000\n\t"
-        "sub r5, r5, #0xab0\n\t"
-        "add r0, r5, #0xd8000\n\t"
-        "add r0, r0, #0x3c0\n\t"
-        ".inst 0xeb020c42\n\t"
-        "mov r8, #1\n\t"
-        "mov r2, r0\n\t"
-        "add r6, r7, #0xa10\n\t"
-        "str r8, [sp]\n\t"
-        "add r3, r5, r6\n\t"
-        "add r1, r5, r7\n\t"
-        "mov r0, r5\n\t"
-        ".inst 0xebfea15e"
-);
-}
-
-
 __attribute__((naked)) void FUN_00422358(void)
 {
     __asm__(

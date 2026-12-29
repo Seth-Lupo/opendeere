@@ -4678,32 +4678,6 @@ __attribute__((naked)) void FUN_003c1354(void)
 }
 
 
-__attribute__((naked)) void FUN_003c0004(void)
-{
-    __asm__(
-        ".syntax unified\n\t"
-        "push {r4, lr}\n\t"
-        "ldr r1, [pc, #0x27c]\n\t"
-        "sxth r2, r0\n\t"
-        "ldrsh r1, [r1]\n\t"
-        "cmp r2, r1\n\t"
-        "beq .L3c0004_24\n\t"
-        "mov r2, r0\n\t"
-        "add r0, pc, #0x288\n\t"
-        ".inst 0xeb02b9e3\n\t"
-        ".L3c0004_24:\n\t"
-        "pop {r4, lr}\n\t"
-        ".inst 0xeaffffcc\n\t"
-        "mov r1, #0\n\t"
-        "strb r1, [r0, #0xe9]\n\t"
-        "strb r1, [r0, #0xe8]\n\t"
-        "strb r1, [r0, #0xe1]\n\t"
-        "str r1, [r0, #0xe4]\n\t"
-        "bx lr"
-);
-}
-
-
 __attribute__((naked)) void FUN_003b5fc0(void)
 {
     __asm__(

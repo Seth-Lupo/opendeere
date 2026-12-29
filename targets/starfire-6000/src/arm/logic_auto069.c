@@ -1802,51 +1802,6 @@ __attribute__((naked)) void FUN_0045acc8(void)
 }
 
 
-__attribute__((naked)) void FUN_00448278(void)
-{
-    __asm__(
-        ".syntax unified\n\t"
-        "push {r3, r4, r5, r6, r7, r8, sb, lr}\n\t"
-        "mov r7, r1\n\t"
-        "mov r8, r2\n\t"
-        "mov r1, #0\n\t"
-        "str r1, [sp]\n\t"
-        "ldr r3, [r7, #8]\n\t"
-        "ldr r2, [r8, #0x10]\n\t"
-        "ldr r1, [r7, #0xc]\n\t"
-        ".inst 0xebfffd1a\n\t"
-        "mov r5, #0\n\t"
-        ".inst 0xea00001b\n\t"
-        "mov r4, #0\n\t"
-        ".inst 0xea000015\n\t"
-        ".inst 0xf2800010\n\t"
-        "mov r3, #0\n\t"
-        "ldr r6, [r7, #0x10]\n\t"
-        "b .L448278_70\n\t"
-        ".L448278_44:\n\t"
-        "mla ip, r5, r6, r3\n\t"
-        "ldr r2, [r7, #0x14]\n\t"
-        "add r2, r2, ip, lsl #3\n\t"
-        "ldr ip, [r8, #0x10]\n\t"
-        "vldr d1, [r2]\n\t"
-        "mla ip, r3, ip, r4\n\t"
-        "ldr r2, [r8, #0x14]\n\t"
-        "add r2, r2, ip, lsl #3\n\t"
-        "vldr d2, [r2]\n\t"
-        "vmla.f64 d0, d1, d2\n\t"
-        "add r3, r3, #1\n\t"
-        ".L448278_70:\n\t"
-        "cmp r6, r3\n\t"
-        "bhi .L448278_44\n\t"
-        "ldr r2, [r0, #0x14]\n\t"
-        "mla r1, r5, r1, r4\n\t"
-        "add r1, r2, r1, lsl #3\n\t"
-        "vstr d0, [r1]\n\t"
-        "add r4, r4, #1"
-);
-}
-
-
 __attribute__((naked)) void FUN_004463ac(void)
 {
     __asm__(

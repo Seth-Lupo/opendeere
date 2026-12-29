@@ -542,43 +542,6 @@ __attribute__((naked)) void FUN_004a3c18(void)
 }
 
 
-__attribute__((naked)) void FUN_0049c1bc(void)
-{
-    __asm__(
-        ".syntax unified\n\t"
-        "ldr r0, [pc, #0x190]\n\t"
-        "vldr d2, [r0]\n\t"
-        ".inst 0xeaffffdc\n\t"
-        "vmov.f64 d3, d1\n\t"
-        "push {r4, r5, r6, lr}\n\t"
-        "mov r4, r0\n\t"
-        "mov r5, #0\n\t"
-        "ldr r6, [pc, #0x190]\n\t"
-        "ldr r0, [r6]\n\t"
-        "cmp r4, r0\n\t"
-        "blt .L49c1bc_64\n\t"
-        "ldr r0, [pc, #0x184]\n\t"
-        "ldr r0, [r0]\n\t"
-        "cmp r4, r0\n\t"
-        "bgt .L49c1bc_64\n\t"
-        "vabs.f64 d1, d0\n\t"
-        "vmov.f64 d0, d3\n\t"
-        "vldr d2, [pc, #0x160]\n\t"
-        ".inst 0xebfea822\n\t"
-        "cmp r0, #0\n\t"
-        "beq .L49c1bc_60\n\t"
-        "ldr r0, [r6]\n\t"
-        "cmp r0, r4\n\t"
-        "bne .L49c1bc_64\n\t"
-        ".L49c1bc_60:\n\t"
-        "mov r5, #1\n\t"
-        ".L49c1bc_64:\n\t"
-        "mov r0, r5\n\t"
-        "pop {r4, r5, r6, pc}"
-);
-}
-
-
 __attribute__((naked)) void FUN_00446dc4(void)
 {
     __asm__(
@@ -2678,39 +2641,6 @@ __attribute__((naked)) void FUN_0036efd0(void)
         "vldr d1, [r4]\n\t"
         "vadd.f64 d0, d1, d0\n\t"
         "pop {r4, r5, r6, r7, r8, pc}"
-);
-}
-
-
-__attribute__((naked)) void FUN_00363aa0(void)
-{
-    __asm__(
-        ".syntax unified\n\t"
-        "push {r4, lr}\n\t"
-        "mov r4, r0\n\t"
-        "add r0, r4, #0x10\n\t"
-        ".inst 0xeb011ef8\n\t"
-        "add r0, r4, #0x324\n\t"
-        ".inst 0xeb009d40\n\t"
-        "add r0, r4, #0x24\n\t"
-        ".inst 0xeb000048\n\t"
-        "ldr r0, [r4, #0x57c]\n\t"
-        "ldr r1, [r0, #0x110]\n\t"
-        "add r0, r4, #0x324\n\t"
-        ".inst 0xeb009d51\n\t"
-        "mov r0, r4\n\t"
-        "pop {r4, lr}\n\t"
-        ".inst 0xea00007d\n\t"
-        "push {r4, lr}\n\t"
-        "ldr r0, [pc, #0x10]\n\t"
-        ".inst 0xfa042fef\n\t"
-        "pop {r4, lr}\n\t"
-        "ldr r2, [pc, #8]\n\t"
-        "ldr r1, [pc, #8]\n\t"
-        ".inst 0xea0431d6\n\t"
-        ".word 0x813ce4ff\n\t"
-        ".inst 0x08320000\n\t"
-        ".inst 0x80328291"
 );
 }
 
