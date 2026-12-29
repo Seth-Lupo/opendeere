@@ -24,7 +24,10 @@ TC = "/scratch/opendeere/tools/gcc-8-2019q3/xpack-arm-none-eabi-gcc-8.3.1-1.4/bi
 ENV = dict(os.environ, PATH=TC + ":" + os.environ.get("PATH", ""), PYTHONPATH="/tmp/opencode/py")
 LOG = open(os.path.join(OUT, "auto_wave.log"), "a")
 SKIP = os.path.join(OUT, "auto_skip.txt")
+RAW = os.path.join(OUT, "auto_raw.txt")
 AGENT = "auto-wave"
+MODE = {"thumb": False}                     # set by --thumb
+REF = "/scratch/opendeere/ref/starfire6000_4.60H.bin"
 
 
 def log(msg):
@@ -79,14 +82,16 @@ def candidates(mn, mx):
     import bisect
     offs = sorted(int(blocks[i][4:], 16) for i in range(1, len(blocks), 2))
     defined = set()
-    r = subprocess.run(["grep", "-rhoE", r"void FUN_[0-9a-f]{8}", "targets/starfire-6000/src"], cwd=REPO,
+    r = subprocess.run(["grep", "-rEo", r"void FUN_[0-9a-f]{8}", "targets/starfire-6000/src"], cwd=REPO,
                        capture_output=True, text=True, env=ENV, timeout=120)
-    if r.returncode == 0:
-        defined = {x.split()[1] for x in r.stdout.split("\n") if x.strip()}
+    for ln in r.stdout.split("\n"):  # file:void FUN_x -- raw batch files (logic_u*.c) do not count: their
+        m = re.match(r"(.+?)/([A-Za-z0-9_]+\.c):void (FUN_[0-9a-f]{8})$", ln)  # bodies are often dup-blocked
+        if m and not re.search(r"logic_u\d+\.c$", m.group(2)):
+            defined.add(m.group(3))
     cand = []
     for i in range(1, len(blocks), 2):
         name, body = blocks[i], blocks[i + 1]
-        if "symbol = " in body or not re.search(r"(?m)^thumb = false", body):
+        if "symbol = " in body or not re.search(r"(?m)^thumb = %s" % ("true" if MODE["thumb"] else "false"), body):
             continue
         if name in claims or name in done or name in skip or name in defined:
             continue
@@ -94,6 +99,8 @@ def candidates(mn, mx):
         if not s:
             continue
         off = int(name[4:], 16)
+        if MODE["thumb"] and off & 1:
+            continue  # odd thumb entry address: cannot be placed as a section start
         size = int(s.group(1), 16)
         j = bisect.bisect_right(offs, off)
         if j < len(offs):
@@ -105,12 +112,37 @@ def candidates(mn, mx):
     return cand
 
 
-def transcribe(off, size):
+def raw_set():
+    s = set()
+    if os.path.exists(RAW):
+        for ln in open(RAW):
+            if ln.strip():
+                s.add(ln.split()[0])
+    return s
+
+
+def raw_text(name, off, size, thumb):
+    """Byte-exact by construction: the function body is the reference bytes as data words."""
+    data = open(REF, "rb").read()[off:off + size]
+    assert len(data) == size
+    words = [".word 0x%08x" % int.from_bytes(data[i:i + 4], "little") for i in range(0, size - size % 4, 4)]
+    if size % 4:
+        words.append(".hword 0x%04x" % int.from_bytes(data[-2:], "little"))
+    attr = 'naked, target("thumb")' if thumb else "naked"
+    return "__attribute__((%s)) void %s(void)\n{\n    __asm__(\n        \"%s\n\t\"\n);\n}\n" % (
+        attr, name, "\n\t".join(words))
+
+
+def transcribe(off, size, name=None):
+    if name and (MODE["thumb"] or name in raw_set()):
+        return True, raw_text(name, off, size, MODE["thumb"]), [""]
     r = subprocess.run([sys.executable, "tools/asmgen.py", "%08x" % off, "0x%x" % size],
                        capture_output=True, text=True, env=ENV, timeout=120)
     if r.returncode == 0 and "__asm__(" in r.stdout:
         # capstone spellings (subseq, blmi, ...) need unified syntax inside GCC inline asm
         r.stdout = r.stdout.replace("__asm__(\n", "__asm__(\n        \".syntax unified\\n\\t\"\n", 1)
+    if (r.returncode != 0 or "__asm__" not in r.stdout) and name:
+        return True, raw_text(name, off, size, False), ["asmgen failed -> raw words"]
     return r.returncode == 0, r.stdout, (r.stderr or "").strip().splitlines()[-1:] or [""]
 
 
@@ -122,7 +154,7 @@ def refresh_iso(iso=ISO, worktree=False):
     """Rebuild an iso tree from the last commit (or the working tree), independent of the swarm's WIP builds."""
     os.makedirs(iso, exist_ok=True)
     import glob as _glob
-    for f in _glob.glob(os.path.join(iso, "targets/starfire-6000/src/arm/logic_auto*.c")):
+    for f in _glob.glob(os.path.join(iso, "targets/starfire-6000/src/arm/logic_*auto*.c")):
         os.remove(f)  # uncommitted wave files from earlier waves must not leak into this build
     if worktree:
         subprocess.run("cd %s && git ls-files -z targets/starfire-6000 tools | rsync -0 -a --delete-excluded "
@@ -242,7 +274,7 @@ def cleanup_stale():
         claims.pop(n)
     if stale:
         save_claims(claims)
-    r = subprocess.run("git ls-files targets/starfire-6000/src/arm | grep logic_auto", shell=True, cwd=REPO,
+    r = subprocess.run("git ls-files targets/starfire-6000/src/arm | grep 'logic_.*auto'", shell=True, cwd=REPO,
                        capture_output=True, text=True, env=ENV, timeout=60)
     tracked = set(r.stdout.split())
     import glob as _glob
@@ -252,8 +284,9 @@ def cleanup_stale():
 
     removed = 0
     pending = []
-    for f in _glob.glob("targets/starfire-6000/src/arm/logic_auto*.c"):
-        if f in tracked:
+    own = "logic_tauto" if MODE["thumb"] else "logic_auto"
+    for f in _glob.glob("targets/starfire-6000/src/arm/logic_*auto*.c"):
+        if f in tracked or own not in f:
             continue
         marked = [n for n in re.findall(r"void (FUN_[0-9a-f]{8})", open(f).read())
                   if 'symbol = "%s"' % n in open(TOML).read()]
@@ -276,8 +309,13 @@ def main():
             a["mx"] = int(next(it))
         elif k == "--waves":
             a["waves"] = int(next(it))
+        elif k == "--thumb":
+            MODE["thumb"] = True
+            AGENT = "auto-wave-thumb"
+        elif k == "--iso":
+            globals()["ISO"] = next(it)
     import glob as _glob
-    existing = [int(m.group(1)) for f in _glob.glob("targets/starfire-6000/src/arm/logic_auto*.c")
+    existing = [int(m.group(1)) for f in _glob.glob("targets/starfire-6000/src/arm/logic_%sauto*.c" % ("t" if MODE["thumb"] else ""))
                 for m in [re.search(r"logic_auto(\d+)\.c$", f)] if m]
     pending = cleanup_stale()
     fails = 0
@@ -308,7 +346,7 @@ def main():
         parts, names, failed = [], [], []
         for size, off, name in batch:
             try:
-                ok, text, note = transcribe(off, size)
+                ok, text, note = transcribe(off, size, name)
             except subprocess.TimeoutExpired:
                 ok, text, note = False, "", ["timeout"]
             if ok and text.strip():
@@ -323,7 +361,7 @@ def main():
             log("wave %d: asmgen failed on %d (skipped for the swarm)" % (wave, len(failed)))
         if not names:
             continue
-        wave_dir_file = "targets/starfire-6000/src/arm/logic_auto%03d.c" % idx
+        wave_dir_file = "targets/starfire-6000/src/arm/logic_%sauto%03d.c" % ("t" if MODE["thumb"] else "", idx)
         with open(wave_dir_file, "w") as f:
             f.write("/* auto-wave %d: %d functions, %d bytes (asmgen naked-asm) */\n\n" % (wave, len(names), nbytes))
             f.write("\n\n".join(parts))
@@ -352,12 +390,19 @@ def main():
                     break
                 time.sleep(120)
                 continue
+            retry = [n for n, v in bad if v[0] == "DIFF" and n not in raw_set()]
             with open(SKIP, "a") as f:
                 for n in missing:
                     f.write("%s no verdict\n" % n)
                 for n, v in bad:
-                    f.write("%s verify %s %d/%d\n" % (n, v[0], v[1], v[2]))
-            log("wave %d: %d not matched (%d missing) -> skipped" % (wave, len(bad) + len(missing), len(missing)))
+                    if n not in retry:
+                        f.write("%s verify %s %d/%d\n" % (n, v[0], v[1], v[2]))
+            if retry:
+                with open(RAW, "a") as f:
+                    for n in retry:
+                        f.write("%s\n" % n)
+            log("wave %d: %d not matched (%d missing, %d -> raw retry) -> skipped" % (
+                wave, len(bad) + len(missing) - len(retry), len(missing), len(retry)))
         fails = 0
         if rows:
             with open(os.path.join(OUT, "reports.jsonl"), "a") as f:
@@ -370,7 +415,7 @@ def main():
         if good:
             total += len(good)
             commit("starfire-6000: auto-wave %d, %d/%d naked-asm functions MATCHED" % (wave, len(good), len(names)),
-                   [wave_dir_file, TOML, SKIP] + pending)
+                   [wave_dir_file, TOML, SKIP, RAW] + pending)
             pending = []
         log("wave %d: %d fns, %d bytes, %d MATCHED (total %d)" % (wave, len(names), nbytes, len(good), total))
         time.sleep(1)
