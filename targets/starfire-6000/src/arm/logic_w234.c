@@ -1,5 +1,5 @@
 /* raw transcriptions (session opencode-w234) */
-__attribute__((naked)) void FUN_0036f940(void)
+__attribute__((naked)) void FUN_0036f940_dup(void)
 {
     __asm__(
         ".word 0xe92d4010\n\t" /* push {r4, lr} */
