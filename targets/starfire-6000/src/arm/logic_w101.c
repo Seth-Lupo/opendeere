@@ -280,7 +280,7 @@ __attribute__((naked)) void FUN_003a2740(void)
 );
 }
 
-__attribute__((naked)) void FUN_003c15d4(void)
+__attribute__((naked)) void FUN_003c15d4_dupFUN_003c15d4(void)
 {
     __asm__(
         "push {r4, r5, r6, r7, r8, lr}\n\t"
@@ -555,7 +555,7 @@ __attribute__((naked)) void FUN_003d1e84(void)
 );
 }
 
-__attribute__((naked)) void FUN_004031f0(void)
+__attribute__((naked)) void FUN_004031f0_dupFUN_004031f0(void)
 {
     __asm__(
         "push {r3, r4, r5, r6, r7, r8, sb, sl, fp, lr}\n\t"

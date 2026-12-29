@@ -150,7 +150,7 @@ __attribute__((naked)) void FUN_0048310c(void)
 ;
 }
 
-__attribute__((naked)) void FUN_00484fd8(void)
+__attribute__((naked)) void FUN_00484fd8_dupFUN_00484fd8(void)
 {
     __asm__(
         ".L484fd8:\n\t"

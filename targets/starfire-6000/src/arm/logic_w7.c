@@ -1,6 +1,6 @@
 /* raw transcription of the first 88 bytes (0x4a23d4..0x4a242c); the bodies at
    0x4a242c / 0x4a2470 are placed by their own catalog entries */
-__attribute__((naked)) void FUN_004a23d4(void)
+__attribute__((naked)) void FUN_004a23d4_dupFUN_004a23d4(void)
 {
     __asm__(
         ".word 0xe3a0205e\n\t"
@@ -28,7 +28,7 @@ __attribute__((naked)) void FUN_004a23d4(void)
 }
 
 
-__attribute__((naked)) void FUN_004ee2d4(void)
+__attribute__((naked)) void FUN_004ee2d4_dupFUN_004ee2d4(void)
 {
     __asm__(
         "push {r4, lr}\n\t"

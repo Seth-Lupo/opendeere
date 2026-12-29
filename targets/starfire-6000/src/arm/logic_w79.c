@@ -803,7 +803,7 @@ __attribute__((naked)) void FUN_004f5268(void)
 }
 
 
-__attribute__((naked)) void FUN_005224a4(void)
+__attribute__((naked)) void FUN_005224a4_dupFUN_005224a4(void)
 {
     __asm__(
         ".L5224a4:\n\t"

@@ -405,7 +405,7 @@ __attribute__((naked)) void FUN_00437560(void)
 ;
 }
 
-__attribute__((naked)) void FUN_004469cc(void)
+__attribute__((naked)) void FUN_004469cc_dupFUN_004469cc(void)
 {
     __asm__(
         "vldr d1, [pc, #0x1ec]\n\t"

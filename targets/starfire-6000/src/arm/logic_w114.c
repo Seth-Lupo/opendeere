@@ -737,7 +737,7 @@ __attribute__((naked)) void FUN_0044c990(void)
         "b .L44c990_34"
 );
 }
-__attribute__((naked)) void FUN_0044ce64(void)
+__attribute__((naked)) void FUN_0044ce64_dupFUN_0044ce64(void)
 {
     __asm__(
         "push {r4, r5, r6, r7, r8, lr}\n\t"
