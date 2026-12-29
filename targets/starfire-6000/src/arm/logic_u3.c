@@ -63,20 +63,6 @@ __attribute__((naked, target("thumb"))) void FUN_00325b10(void)
         ".word 0x60014901\n\t"
 ".hword 0x4770\n\t");
 }
-/* FUN_00324e8a @0x324e8a size 0x8 */
-__attribute__((naked, target("thumb"))) void FUN_00324e8a(void)
-{
-    __asm__(
-        ".word 0x00896800\n\t"
-".word 0x47701840\n\t");
-}
-/* FUN_00325adc @0x325adc size 0x8 */
-__attribute__((naked, target("thumb"))) void FUN_00325adc(void)
-{
-    __asm__(
-        ".word 0xf14ab510\n\t"
-".word 0xbd10fc29\n\t");
-}
 /* FUN_00322258 @0x322258 size 0xa */
 __attribute__((naked, target("thumb"))) void FUN_00322258(void)
 {
