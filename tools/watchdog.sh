@@ -49,14 +49,18 @@ session_stats() {  # parent_id parent_idle_min active_children children  (active
 import sqlite3, time
 db = sqlite3.connect("file:/scratch/opendeere/oc-state/data/opencode/opencode.db?mode=ro", uri=True)
 now = time.time()*1000
-rows = db.execute("select id, parent_id, (select max(time_updated) from message m where m.session_id=s.id) from session s").fetchall()
+rows = db.execute("select id, parent_id, time_created, (select max(time_updated) from message m where m.session_id=s.id) from session s").fetchall()
 kids = {}
-for sid, par, last in rows:
+for sid, par, cre, last in rows:
     if par: kids.setdefault(par, []).append(last or 0)
 if not kids: print("none 0 0 0"); raise SystemExit
-parent = max(kids, key=lambda p: len(kids[p]))
-plast = [last for sid, par, last in rows if sid == parent][0] or 0
-print(parent, (now-plast)/60000, sum(1 for l in kids[parent] if now-l < 1800000), len(kids[parent]))
+own = {sid: last or 0 for sid, par, cre, last in rows}
+fam = {p: max([own.get(p, 0)] + kids[p]) for p in kids}
+# the live orchestrator = the newest root session whose family (itself + subagents) was active in the last 3h
+cands = [p for p in kids if now - fam[p] < 3*3600*1000] or list(kids)
+created = {sid: cre for sid, par, cre, last in rows}
+parent = max(cands, key=lambda p: created.get(p, 0))
+print(parent, (now-own.get(parent, 0))/60000, sum(1 for l in kids[parent] if now-l < 1800000), len(kids[parent]))
 EOF
 }
 
