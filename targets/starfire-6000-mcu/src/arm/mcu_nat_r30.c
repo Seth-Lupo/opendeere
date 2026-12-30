@@ -26,27 +26,17 @@ register uint32_t od_r11 __asm__("r11");
 
 /* 0x00095b8e FUN_00095b8e */
 __attribute__((naked, target("thumb"))) void FUN_00095b8e(void) {
-__asm__(
-"ldr r0, [pc, #0x168]\n"
-"ldrb r1, [r0]\n"
-"adr r0, .+0x1a4\n"
-"bl .+0x4b88c\n"
-"nop\n"
-"nop\n"
-"pop {r4, pc}");
+uint8_t v = *(const uint8_t *)POOL("r0", "ldr r0, [pc, #0x168]");
+FUN_000e1420(POOL("r0", "adr r0, .text.FUN_00095b8e+0x1a8"), v);
+EPILOGUE("nop; nop; pop {r4, pc}");
 }
 
 
 /* 0x00095c52 FUN_00095c52 */
 __attribute__((naked, target("thumb"))) void FUN_00095c52(void) {
-__asm__(
-"mov r1, r4\n"
-".inst.n 0xa046\n"
-"bl .+0x4b7ca\n"
-"nop\n"
-"nop\n"
-"mov r0, r5\n"
-"pop {r4, r5, r6, pc}");
+uint32_t a1 = PIN("r1", od_r4);
+FUN_000e1420(POOL("r0", "adr r0, .text.FUN_00095c52+0x11c"), a1);
+EPILOGUE("nop; nop; mov r0, r5; pop {r4, r5, r6, pc}");
 }
 
 
@@ -568,14 +558,10 @@ __asm__(
 
 /* 0x000a4f12 FUN_000a4f12 */
 __attribute__((naked, target("thumb"))) void FUN_000a4f12(void) {
-__asm__(
-"movs r3, #1\n"
-"movs r2, #2\n"
-"ldr r0, [pc, #0x1b4]\n"
-"ldrb r1, [r0]\n"
-"movs r0, #0x58\n"
-"bl .+0x10c0\n"
-"pop {r4, r5, r6, pc}");
+od_r3 = 1;
+od_r2 = 2;
+FUN_000a5fdc(0x58, *(volatile uint8_t *)POOL("r0", "ldr r0, [pc, #0x1b4]"), od_r2, od_r3);
+EPILOGUE("pop {r4, r5, r6, pc}");
 }
 
 
@@ -624,17 +610,13 @@ __asm__(
 
 /* 0x000a5df4 FUN_000a5df4 */
 __attribute__((naked, target("thumb"))) void FUN_000a5df4(void) {
-__asm__(
-"movs r0, #3\n"
-"ldr r1, [pc, #0x74]\n"
-"strb r0, [r1]\n"
-"movs r0, #0\n"
-"strh r0, [r1, #2]\n"
-"ldr r0, [pc, #0xb8]\n"
-"ldrb r0, [r0]\n"
-"strh r0, [r1, #4]\n"
-"mov.w r0, #-1\n"
-"pop {r4, r5, r6, pc}");
+struct cfg { volatile uint8_t mode; volatile uint16_t lo; volatile uint16_t hi; };
+struct cfg *c = (struct cfg *)POOLNV("r1", "ldr r1, [pc, #0x74]");
+c->mode = 3;
+c->lo = 0;
+c->hi = *(volatile uint8_t *)POOL("r0", "ldr r0, [pc, #0xb8]");
+RET(~0u);
+EPILOGUE("pop {r4, r5, r6, pc}");
 }
 
 
@@ -923,26 +905,20 @@ __asm__(
 
 /* 0x000acb34 FUN_000acb34 */
 __attribute__((naked, target("thumb"))) void FUN_000acb34(void) {
-__asm__(
-"rsb r1, r6, r6, lsl #3\n"
-"ldr r0, [pc, #0x3e0]\n"
-"add.w r5, r0, r1, lsl #2\n"
-"movs r1, #1\n"
-"add.w r0, r5, #0x14\n"
-".inst.w 0xf7fcfe2b\n"
-"ldr r0, [r5, #0xc]\n"
-"cmp r0, r4\n"
-"bne.n .+0x6\n"
-"ldr r0, [r4, #4]\n"
-"str r0, [r5, #0xc]\n"
-"mov r1, r4\n"
-"mov r0, r5\n"
-"bl .+0x1f52\n"
-"movs r0, #0xff\n"
-"strb r0, [r4, #0x10]\n"
-"add.w r0, r5, #0x14\n"
-".inst.w 0xf7fcfea6\n"
-"pop {r4, r5, r6, pc}");
+struct rec { volatile uint32_t a[3]; volatile uint32_t key; };
+#define P ((struct rec *)(uint32_t)od_r5)
+uint32_t k = PIN("r1", od_r6 * 7);
+od_r5 = PIN("r5", POOL("r0", "ldr r0, [pc, #0x3e0]") + (k << 2));
+uint32_t one = PIN("r1", 1);
+FUN_000a979e(PIN("r0", P->a + 5), one);
+if (PIN("r0", P->key) == PIN("r4", od_r4)) { GUARD(1); P->key = PIN("r0", *(volatile uint32_t *)(od_r4 + 4)); }
+od_r5 = PIN("r5", od_r5);
+uint32_t a1 = PIN("r1", od_r4);
+FUN_000aeaa8(PIN("r0", od_r5), a1);
+*(volatile uint8_t *)(od_r4 + 0x10) = 0xff;
+FUN_000a98b2(PIN("r0", P->a + 5));
+EPILOGUE("pop {r4, r5, r6, pc}");
+#undef P
 }
 
 
@@ -976,12 +952,9 @@ __asm__(
 
 /* 0x000ad10a FUN_000ad10a */
 __attribute__((naked, target("thumb"))) void FUN_000ad10a(void) {
-__asm__(
-"nop\n"
-"ldr r0, [pc, #0x2c4]\n"
-".inst.w 0xf7fcfbd0\n"
-"mov r0, sl\n"
-"pop.w {r4, r5, r6, r7, r8, sb, sl, fp, ip, pc}");
+FUN_000a98b2(POOL("r0", "nop; ldr r0, [pc, #0x2c4]"));
+RET(od_r10);
+EPILOGUE("pop.w {r4, r5, r6, r7, r8, r9, r10, r11, ip, pc}");
 }
 
 
@@ -1276,22 +1249,17 @@ __asm__(
 
 /* 0x000b905c FUN_000b905c */
 __attribute__((naked, target("thumb"))) void FUN_000b905c(void) {
-__asm__(
-"adr r1, .+0x274\n"
-".inst.n 0xa08a\n"
-".inst.w 0xf7e8ffc7\n"
-"pop.w {r4, r5, r6, r7, r8, pc}");
+uint32_t a1 = POOL("r1", "adr r1, .text.FUN_000b905c+0x274");
+FUN_000a1ff2(POOL("r0", "adr r0, .text.FUN_000b905c+0x22c"), a1);
+EPILOGUE("pop.w {r4, r5, r6, r7, r8, pc}");
 }
 
 
 /* 0x000b90fa FUN_000b90fa */
 __attribute__((naked, target("thumb"))) void FUN_000b90fa(void) {
-__asm__(
-"nop\n"
-"cmp r4, r5\n"
-"beq.n .+0x4\n"
-"str r4, [r5]\n"
-"pop.w {r4, r5, r6, r7, r8, pc}");
+EPILOGUE("nop");
+if (od_r4 != od_r5) { GUARD(1); __asm volatile("str r4, [r5]" : : : "memory"); }
+EPILOGUE("pop.w {r4, r5, r6, r7, r8, pc}");
 }
 
 

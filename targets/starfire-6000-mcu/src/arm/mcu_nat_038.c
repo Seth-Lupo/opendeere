@@ -1252,18 +1252,17 @@ __asm__(
 
 /* 0x000a64b4 FUN_000a64b4 */
 __attribute__((naked, target("thumb"))) void FUN_000a64b4(void) {
-__asm__(
-"movs r0, #0\n"
-"ldr r3, [pc, #0x30]\n"
-"strh r0, [r3, #4]\n"
-"strh r0, [r3, #2]\n"
-"ldr r0, [pc, #0x38]\n"
-"ldrb.w r0, [r0, #0xf0]\n"
-"strh r0, [r3, #6]\n"
-"movs r0, #2\n"
-"strb r0, [r3]\n"
-"mov.w r0, #-1\n"
-"bx lr");
+struct cfg { volatile uint8_t m; volatile uint8_t p; volatile uint16_t b; volatile uint16_t c; volatile uint16_t d; };
+PIN("r0", 0);
+struct cfg *c = (struct cfg *)POOL("r3", "ldr r3, [pc, #0x30]");
+EPILOGUE("strh r0, [r3, #4]; strh r0, [r3, #2]");
+POOL("r0", "ldr r0, [pc, #0x38]");
+POOL("r0", "ldrb r0, [r0, #0xf0]");
+EPILOGUE("strh r0, [r3, #6]");
+PIN("r0", 2);
+EPILOGUE("strb r0, [r3]");
+RET(~0u);
+EPILOGUE("bx lr");
 }
 
 
@@ -1518,11 +1517,9 @@ __asm__(
 
 
 /* 0x000ababc FUN_000ababc */
-__attribute__((naked, target("thumb"))) void FUN_000ababc(void) {
-__asm__(
-"lsl.w r1, r0, r3\n"
-"mov.w r0, #0\n"
-"bx lr");
+__attribute__((naked, target("thumb"))) void FUN_000ababc(uint32_t a, uint32_t b, uint32_t c, uint32_t d) {
+PIN("r1", a << d);
+EPILOGUE("mov.w r0, #0; bx lr");
 }
 
 
