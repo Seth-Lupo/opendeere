@@ -40,6 +40,8 @@ register uint32_t od_r11 __asm__("r11");
 #define INC64(x) ({ uint64_t __x64 = (x); register uint32_t __l64 __asm__("r0"); register uint32_t __h64 __asm__("r1"); __asm volatile(".inst.n 0x1c40\n\tadc %1, %1, #0" : "=r"(__l64), "=r"(__h64) : "0"((uint32_t)__x64), "1"((uint32_t)(__x64 >> 32)) : "cc"); ((uint64_t)__h64 << 32) | __l64; })
 /* DEC1P pins an ARMCC imm3 `subs Rd, Rd, #1` for any register (code = 0x1e40 + 9*reg). */
 #define DEC1P(reg, code, x) ({ register uint32_t __dp_v __asm__(reg); __asm volatile(".inst.n " code : "=r"(__dp_v) : "0"(x) : "cc"); __dp_v; })
+/* INC1P pins an ARMCC imm3 `adds Rd, Rd, #1` for any register (code = 0x1c40 + 9*reg). */
+#define INC1P(reg, code, x) ({ register uint32_t __ip_v __asm__(reg); __asm volatile(".inst.n " code : "=r"(__ip_v) : "0"(x) : "cc"); __ip_v; })
 /* RETM is RET with a memory clobber, so it stays behind preceding stores. */
 #define RETM(x) ({ register uint32_t rv __asm__("r0"); __asm volatile("" : "=r"(rv) : "0"(x) : "memory"); })
 
@@ -120,59 +122,40 @@ __attribute__((noinline)) uint32_t FUN_000bd71a(void)
 
 /* 0x080bd80e (60 bytes): mov r0, r6; bl #0xbd658; ands r0, r7; and.w r1, r1, r8; movs r3, #0; eors r0, r3; eors r1, r3; orrs r0, r1; beq #0xbd844; movs r5, #0; b #0xbd83e; adds r1, r4, #4; ldr.w r0, [r1, r5, lsl #2]; ldr.w r1, [r1, r5, lsl #2]; ldr r1, [r1]; movs r2, #0; ldr r3, [r1, #0xc]; mov r1, r6; blx r3; adds r5, r5, #1; ldr r0, [r4]; cmp r0, r5; bhi #0xbd828; add sp, #0x18; pop.w {r4, r5, r6, r7, r8, pc} */
 
-__attribute__((naked)) void FUN_000bd80e(void)
+__attribute__((noinline)) void FUN_000bd80e(void)
 {
-    __asm volatile(
-        "mov r0, r6\n"
-
-        "bl .-0x1b8\n"
-
-        "ands r0, r7\n"
-
-        "and.w r1, r1, r8\n"
-
-        "movs r3, #0\n"
-
-        "eors r0, r3\n"
-
-        "eors r1, r3\n"
-
-        "orrs r0, r1\n"
-
-        "beq .+0x22\n"
-
-        "movs r5, #0\n"
-
-        "b .+0x18\n"
-
-        ".inst.n 0x1d21\n"
-
-        "ldr.w r0, [r1, r5, lsl #2]\n"
-
-        "ldr.w r1, [r1, r5, lsl #2]\n"
-
-        "ldr r1, [r1]\n"
-
-        "movs r2, #0\n"
-
-        "ldr r3, [r1, #0xc]\n"
-
-        "mov r1, r6\n"
-
-        "blx r3\n"
-
-        ".inst.n 0x1c6d\n"
-
-        "ldr r0, [r4]\n"
-
-        "cmp r0, r5\n"
-
-        "bhi .-0x1a\n"
-
-        "add sp, #0x18\n"
-
-        "pop.w {r4, r5, r6, r7, r8, pc}\n"
-    );
+    __asm volatile("mov r0, r6\n\tbl .-0x1b8" ::: "memory", "r0", "r1", "r2", "r3");
+    uint32_t x = PINR("r0");
+    uint32_t l = PIN("r0", x & od_r7);
+    uint32_t y = PINR("r1");
+    uint32_t h = POOLD("r1", "and.w r1, r1, r8", y);
+    uint32_t z = POOL("r3", "movs r3, #0");
+    uint32_t a = PIN("r0", l ^ z);
+    uint32_t b = PIN("r1", h ^ z);
+    EPILOGUE("orrs r0, r0, r1\n\tbeq .+0x22");
+    POOL("r5", "movs r5, #0");
+    EPILOGUE("b .+0x18");
+body:
+    {
+        uint32_t base = PIN("r1", od_r4 + 4u);
+        uint32_t o = PIN("r0", *(uint32_t * volatile *)(uintptr_t)(base + 4u * od_r5));
+        uint32_t e = PIN("r1", *(uint32_t * volatile *)(uintptr_t)(base + 4u * od_r5));
+        uint32_t vt = PIN("r1", *(uint32_t *)(uintptr_t)e);
+        uint32_t z2 = PIN("r2", 0u);
+        uint32_t fn = PIN("r3", *(uint32_t *)(uintptr_t)(vt + 0xcu));
+        uint32_t r6v = PINR("r6");
+        PIN("r1", r6v);
+        __asm volatile("blx r3" : : : "r0", "r1", "r2", "r3", "memory");
+        od_r5 = INC1P("r5", "0x1c6d", od_r5);
+    }
+    {
+        uint32_t n = PIN("r0", *(volatile uint32_t *)(uintptr_t)od_r4);
+        EPILOGUE("cmp r0, r5\n\tbhi .-0x1a");
+    }
+done:
+    EPILOGUE("add sp, #0x18");
+    EPILOGUE("pop.w {r4, r5, r6, r7, r8, pc}");
+    __builtin_unreachable();
 }
 
 

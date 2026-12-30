@@ -24988,12 +24988,12 @@
   "ts": 1798604391.222086
  },
  "FUN_000bd80e": {
-  "agent": "opencode-m15c",
-  "heartbeat": "2026-12-30T05:26:22+00:00",
-  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+  "agent": "opencode-m14c",
+  "heartbeat": "2026-12-30T06:35:22.277470+00:00",
+  "ts": 1798612522.2774868,
   "session": "mcu1",
-  "ts": 1798608382.446973,
-  "wave": "m11b"
+  "phase": "m14c batch4 part2: converted to real C (INC1P imm3 pin), full build 19791 MATCHED",
+  "status": "MATCHED"
  },
  "FUN_000bda84": {
   "agent": "opencode-m14e",
