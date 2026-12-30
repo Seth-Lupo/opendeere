@@ -74,3 +74,11 @@ uint32_t FUN_000175ee(uint32_t x) { ICF(0x175ee); register uint32_t q __asm__("r
 void FUN_0002808a(void) { ICF(0x2808a); uint32_t v = PIN("r0", 1); uint32_t p = POOL("r1", 86); *(uint8_t *)p = v; }
 
 __attribute__((naked)) void FUN_0001e5f2(void) { ICF(0x1e5f2); extern void FUN_0001e560(); extern void FUN_00038150(); FUN_0001e560(); FUN_00038150(); EPILOGUE("pop {r4, r5, r6, pc}"); }
+
+uint32_t FUN_0001ae74(uint32_t idx) { ICF(0x1ae74u); uint32_t b = PIN("r0", 0x939u); uint32_t q = ({ register uint32_t v __asm__("r1"); __asm volatile("" : "=r"(v) : "0"(idx)); v; }); return ((volatile uint8_t *)b)[q]; }
+
+void FUN_000312a2(volatile uint32_t *p, uint32_t v) { ICF(0x312a2u); uint32_t t = PIN("r2", *p); *p = t + v; }
+
+void FUN_00040c22(volatile uint8_t *p, uint8_t v) { ICF(0x40c22u); p[0] = v; uint32_t q = PIN("r0", (uint32_t)p); __asm volatile("movs r2, #1\n\tstrb r2, [r0, #1]" : : "r"(q) : "r2", "memory"); }
+
+void FUN_0003c344(volatile uint8_t *p) { ICF(0x3c344u); uint32_t q = PIN("r2", (uint32_t)p); uint32_t v = PIN("r0", *(uint8_t *)q); __asm volatile(".inst.n 0x1c40\n\tuxtb r0, r0" : "+r"(v)); *(uint8_t *)q = v; }

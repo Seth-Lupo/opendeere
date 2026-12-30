@@ -28,3 +28,13 @@ __attribute__((naked)) void FUN_00035304(void) { GUARD(0x35304u); extern void FU
 __attribute__((naked)) void FUN_00035244(void) { GUARD(0x35244u); extern void FUN_000a98b2(); FUN_000a98b2(od_r8 + 0x1d4); EPILOGUE("pop.w {r1, r2, r3, r4, r5, r6, r7, r8, sb, pc}"); }
 
 __attribute__((naked)) void FUN_000336ce(void) { GUARD(0x336ceu); register uint32_t od_r3 __asm__("r3"); uint32_t m = POOL("r4", 56); uint32_t a = od_r1 & m; *(uint32_t *)(uintptr_t)(a + 4 * od_r2) = od_r3; RET(a); EPILOGUE("pop {r4, pc}"); }
+
+__attribute__((naked)) void FUN_0001a3c0(void) { GUARD(0x1a3c0u); uint32_t p = POOL("r0", 0x310); int32_t v = *(int32_t *)p; register uint32_t w __asm__("r0") = (uint32_t)((int32_t)v >> 31); __asm volatile(".inst.n 0x1c40" : "+r"(w)); RET(w); EPILOGUE("pop {r4, pc}"); }
+
+__attribute__((naked)) void FUN_0002621e(void) { GUARD(0x2621eu); uint32_t p = POOL("r0", 0x1ec); uint32_t v = ({ register uint32_t v __asm__("r0"); __asm volatile("" : "=r"(v) : "0"(*(uint32_t *)p)); v; }); RET(*(uint32_t *)(v + 0x24)); EPILOGUE("pop {r4, r5, r6, pc}"); }
+
+__attribute__((naked)) void FUN_00022ec8(void) { GUARD(0x22ec8u); register uint32_t od_r0 __asm__("r0"); uint32_t vt = ({ register uint32_t v __asm__("r0"); __asm volatile("" : "=r"(v) : "0"(*(uint32_t *)od_r4)); v; }); void (*fp)(uint32_t) = ({ register uint32_t v __asm__("r1"); __asm volatile("" : "=r"(v) : "0"(*(uint32_t *)(vt + 0xd0))); v; }); fp(od_r4); __asm volatile(""); }
+
+__attribute__((naked)) void FUN_00025588(uint32_t od_r0) { GUARD(0x25588u); uint32_t z = ({ register uint32_t v __asm__("r2"); __asm volatile("" : "=r"(v) : "0"(0) : "memory"); v; }); uint32_t p = POOL("r1", 0x332); *(uint8_t *)(p + od_r0) = z; EPILOGUE("bx lr"); }
+
+__attribute__((naked)) void FUN_00039bf2(void) { GUARD(0x39bf2u); uint32_t z = ({ register uint32_t v __asm__("r1"); __asm volatile("" : "=r"(v) : "0"(0) : "memory"); v; }); uint32_t p = POOL("r2", 0x3b2); *(uint8_t *)p = z; EPILOGUE("bx lr"); }
