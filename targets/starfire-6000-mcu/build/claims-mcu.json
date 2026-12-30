@@ -20864,32 +20864,32 @@
   "ts": 1798585768.2305958
  },
  "FUN_00096a4c": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_00096a98": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_00096ad2": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_00096ba8": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_00096c6c": {
   "agent": "opencode-m11a",
@@ -20915,18 +20915,18 @@
   "wave": "m11a"
  },
  "FUN_00096ef0": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_00096f40": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_00096fc2": {
   "agent": "opencode-m7e",
@@ -20936,25 +20936,25 @@
   "ts": 1798585768.2305958
  },
  "FUN_00097012": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_00097070": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000970f6": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_00097160": {
   "agent": "opencode-m7e",
@@ -20964,109 +20964,109 @@
   "ts": 1798585768.2305958
  },
  "FUN_000971d8": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_00097220": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_00097298": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000972e2": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009734e": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_00097390": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000973ee": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_00097430": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009747c": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000974bc": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000974d8": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009751a": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_00097578": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000975cc": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_00097624": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009767a": {
   "agent": "opencode-m11a",
@@ -21077,39 +21077,39 @@
   "wave": "m11a"
  },
  "FUN_00097760": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009782a": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_00097858": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009789e": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000978d4": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009797c": {
   "agent": "opencode-m11a",
@@ -21134,11 +21134,11 @@
   "ts": 1798586563.617455
  },
  "FUN_00097e74": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_00097f6c": {
   "agent": "opencode-m9e",
@@ -21178,25 +21178,25 @@
   "wave": "m11a"
  },
  "FUN_0009851c": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009855e": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000985a0": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000985f8": {
   "agent": "opencode-m8a",
@@ -21264,32 +21264,32 @@
   "ts": 1798586563.617455
  },
  "FUN_00098ce6": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_00098d14": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_00098d5e": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_00098d98": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_00098e3a": {
   "agent": "opencode-m11a",
@@ -21414,11 +21414,11 @@
   "ts": 1798586563.617455
  },
  "FUN_00099994": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_00099bd4": {
   "agent": "opencode-m11a",
@@ -21524,11 +21524,11 @@
   "ts": 1798600552.3755782
  },
  "FUN_00099ed8": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_00099f00": {
   "agent": "opencode-m11a",
@@ -21546,60 +21546,60 @@
   "ts": 1798578622.2677846
  },
  "FUN_00099f5e": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_00099fc0": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_00099fe0": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009a000": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009a01a": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009a058": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009a206": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009a27e": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009a2c8": {
   "agent": "opencode-m11a",
@@ -21610,53 +21610,53 @@
   "wave": "m11a"
  },
  "FUN_0009a324": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009a392": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009a3bc": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009a490": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009aa3e": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009aa64": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009aacc": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009ab7a": {
   "agent": "opencode-m11a",
@@ -21681,88 +21681,88 @@
   "ts": 1798597546.4554784
  },
  "FUN_0009ccac": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009cd34": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009d904": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009d928": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009da1e": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009da66": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009da96": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009dafc": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009db82": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009dbae": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009dbda": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009dbfe": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009dc20": {
   "agent": "opencode-m11a",
@@ -21773,25 +21773,25 @@
   "wave": "m11a"
  },
  "FUN_0009dc4e": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009dc68": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009dc9e": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009dcc4": {
   "agent": "opencode-m7e",
@@ -21808,116 +21808,116 @@
   "ts": 1798585768.2305958
  },
  "FUN_0009dd0a": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009dd24": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009dd54": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009dd9a": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009ddd4": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009de26": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009de8c": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009deb0": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009def8": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009df22": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009e20c": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009e3c2": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009e4e0": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009e628": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009e78a": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009e7b4": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_0009e7f0": {
   "agent": "opencode-m11a",
@@ -22066,11 +22066,11 @@
   "wave": "m11a"
  },
  "FUN_000a253a": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000a26ac": {
   "agent": "opencode-m11a",
@@ -22110,11 +22110,11 @@
   "ts": 1798586563.617455
  },
  "FUN_000a3da2": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000a3eb2": {
   "agent": "opencode-m10e",
@@ -22179,11 +22179,11 @@
   "ts": 1798597546.4554784
  },
  "FUN_000a491e": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000a499c": {
   "agent": "opencode-m12e",
@@ -22260,18 +22260,18 @@
   "ts": 1798597546.4554784
  },
  "FUN_000a5300": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000a531a": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000a5424": {
   "agent": "opencode-m12e",
@@ -23053,18 +23053,18 @@
   "wave": "m11a"
  },
  "FUN_000a79b2": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000a79f8": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000a79fc": {
   "agent": "opencode-m7a",
@@ -23119,11 +23119,11 @@
   "wave": "m11a"
  },
  "FUN_000a8b76": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000a8bd6": {
   "agent": "opencode-m11a",
@@ -23246,11 +23246,11 @@
   "ts": 1798597546.4554784
  },
  "FUN_000a95b8": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000a95fa": {
   "agent": "opencode-m12e",
@@ -23318,32 +23318,32 @@
   "ts": 1798597546.4554784
  },
  "FUN_000aa428": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000aa444": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000aa8f0": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000aa90e": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000aa9e2": {
   "agent": "opencode-m11a",
@@ -23698,18 +23698,18 @@
   "ts": 1798584363.7138515
  },
  "FUN_000abb90": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000abbb0": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000abbf8": {
   "agent": "opencode-m7e",
@@ -23719,11 +23719,11 @@
   "ts": 1798585768.2305958
  },
  "FUN_000abc70": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000abc92": {
   "agent": "opencode-m11a",
@@ -23741,11 +23741,11 @@
   "ts": 1798585768.2305958
  },
  "FUN_000abdbc": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000ac07c": {
   "agent": "opencode-m9e",
@@ -23808,11 +23808,11 @@
   "wave": "m11a"
  },
  "FUN_000ac9ee": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000acaa6": {
   "agent": "opencode-m13c",
@@ -23859,11 +23859,11 @@
   "wave": "m11a"
  },
  "FUN_000ad0c8": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000ad10a": {
   "agent": "opencode-m12a",
@@ -23889,11 +23889,11 @@
   "ts": 1798583071
  },
  "FUN_000ad2dc": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000add16": {
   "agent": "opencode-m11a",
@@ -23904,25 +23904,25 @@
   "wave": "m11a"
  },
  "FUN_000ae062": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000ae0a6": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000ae106": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000ae11c": {
   "agent": "opencode-m11a",
@@ -23933,11 +23933,11 @@
   "wave": "m11a"
  },
  "FUN_000ae986": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000aea0c": {
   "agent": "opencode-m2a",
@@ -23947,18 +23947,18 @@
   "ts": 1798577447.4304342
  },
  "FUN_000aeaa4": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000aeb1c": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000aeb6e": {
   "agent": "opencode-m12e",
@@ -23975,11 +23975,11 @@
   "ts": 1798577447.4304342
  },
  "FUN_000aebb6": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000aed9a": {
   "agent": "opencode-m7e",
@@ -23997,25 +23997,25 @@
   "wave": "m11a"
  },
  "FUN_000aeea0": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000aef28": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000aef5e": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000af074": {
   "agent": "opencode-m12e",
@@ -24040,25 +24040,25 @@
   "ts": 1798588214.606307
  },
  "FUN_000af4d4": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000af554": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000af860": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000af87e": {
   "agent": "opencode-m11a",
@@ -24069,11 +24069,11 @@
   "wave": "m11a"
  },
  "FUN_000afa04": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000afb92": {
   "agent": "opencode-m12e",
@@ -24107,11 +24107,11 @@
   "wave": "m11a"
  },
  "FUN_000afdd6": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000afe1a": {
   "agent": "opencode-m10e",
@@ -24139,11 +24139,11 @@
   "wave": "m11a"
  },
  "FUN_000b06f0": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000b0a56": {
   "agent": "opencode-m11a",
@@ -24162,11 +24162,11 @@
   "wave": "m11a"
  },
  "FUN_000b0b64": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000b0d12": {
   "agent": "opencode-m11a",
@@ -24177,11 +24177,11 @@
   "wave": "m11a"
  },
  "FUN_000b0ff4": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000b1088": {
   "agent": "opencode-m12e",
@@ -24191,11 +24191,11 @@
   "ts": 1798597546.4554784
  },
  "FUN_000b11ca": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000b124a": {
   "agent": "opencode-m11a",
@@ -24323,11 +24323,11 @@
   "ts": 1798597546.4554784
  },
  "FUN_000b2dbc": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000b3084": {
   "agent": "opencode-m11a",
@@ -24345,11 +24345,11 @@
   "ts": 1798597546.4554784
  },
  "FUN_000b34fe": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000b3576": {
   "agent": "opencode-m9e",
@@ -24359,11 +24359,11 @@
   "ts": 1798588214.606307
  },
  "FUN_000b358c": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000b36f8": {
   "agent": "opencode-m11a",
@@ -24383,18 +24383,18 @@
   "wave": "m10e"
  },
  "FUN_000b5a38": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000b5cb6": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000b5d26": {
   "agent": "opencode-m12e",
@@ -24443,11 +24443,11 @@
   "wave": "m11a"
  },
  "FUN_000b6fc8": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000b6ff0": {
   "agent": "opencode-m12e",
@@ -24609,11 +24609,11 @@
   "wave": "m11a"
  },
  "FUN_000b969e": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000b9d8a": {
   "agent": "opencode-m11a",
@@ -24700,11 +24700,11 @@
   "ts": 1798597546.4554784
  },
  "FUN_000bba60": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000bbc26": {
   "agent": "opencode-m11a",
@@ -24770,11 +24770,11 @@
   "wave": "m11a"
  },
  "FUN_000bcfea": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000bd028": {
   "agent": "opencode-m11a",
@@ -24827,11 +24827,11 @@
   "ts": 1798597546.4554784
  },
  "FUN_000bd4a2": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000bd4c0": {
   "agent": "opencode-m12e",
@@ -24901,11 +24901,11 @@
   "wave": "m11b"
  },
  "FUN_000bd7c4": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000bd80e": {
   "agent": "opencode-m11b",
@@ -24954,25 +24954,25 @@
   "wave": "m11b"
  },
  "FUN_000be76a": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000be7b8": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000be816": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000be832": {
   "agent": "opencode-m7e",
@@ -24989,11 +24989,11 @@
   "ts": 1798585768.2305958
  },
  "FUN_000be8be": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000beab2": {
   "agent": "opencode-m11b",
@@ -25004,11 +25004,11 @@
   "wave": "m11b"
  },
  "FUN_000beb78": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000beb8a": {
   "agent": "opencode-m2a",
@@ -25113,18 +25113,18 @@
   "ts": 1798597546.4554784
  },
  "FUN_000bfbc0": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000bfbda": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000bfc10": {
   "agent": "opencode-m11b",
@@ -25173,11 +25173,11 @@
   "ts": 1798597546.4554784
  },
  "FUN_000bfe8c": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000bfe9c": {
   "agent": "opencode-m11b",
@@ -25233,18 +25233,18 @@
   "ts": 1798597546.4554784
  },
  "FUN_000c048c": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c0566": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c05ac": {
   "agent": "opencode-m11b",
@@ -25277,11 +25277,11 @@
   "ts": 1798586563.617455
  },
  "FUN_000c0c66": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c0cb4": {
   "agent": "opencode-m12e",
@@ -25388,18 +25388,18 @@
   "ts": 1798597546.4554784
  },
  "FUN_000c230a": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c234e": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c23c0": {
   "agent": "opencode-m7e",
@@ -25423,18 +25423,18 @@
   "ts": 1798578622.2677925
  },
  "FUN_000c243e": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c2490": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c25a8": {
   "agent": "opencode-m7a",
@@ -25509,11 +25509,11 @@
   "ts": 1798584363.7138562
  },
  "FUN_000c2c6a": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c2d6c": {
   "agent": "opencode-m7a",
@@ -25537,11 +25537,11 @@
   "ts": 1798597546.4554784
  },
  "FUN_000c2e0a": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c2e20": {
   "agent": "opencode-m11b",
@@ -25626,11 +25626,11 @@
   "ts": 1798584363.7138581
  },
  "FUN_000c3200": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c3232": {
   "agent": "opencode-m13c",
@@ -25655,11 +25655,11 @@
   "ts": 1798578622.2677913
  },
  "FUN_000c3422": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c35e4": {
   "agent": "opencode-m11b",
@@ -25685,18 +25685,18 @@
   "ts": 1798597546.4554784
  },
  "FUN_000c36b2": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c3780": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c3942": {
   "agent": "opencode-m11b",
@@ -25828,11 +25828,11 @@
   "ts": 1798597546.4554784
  },
  "FUN_000c4dcc": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c4dea": {
   "agent": "opencode-m7e",
@@ -25940,11 +25940,11 @@
   "ts": 1798585768.2305958
  },
  "FUN_000c61a0": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c623a": {
   "agent": "opencode-m11b",
@@ -25971,11 +25971,11 @@
   "wave": "m11b"
  },
  "FUN_000c665c": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c6680": {
   "agent": "opencode-m11b",
@@ -26002,18 +26002,18 @@
   "wave": "m11b"
  },
  "FUN_000c6872": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c6916": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c6932": {
   "agent": "opencode-m11b",
@@ -26024,11 +26024,11 @@
   "wave": "m11b"
  },
  "FUN_000c6b3e": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c6b64": {
   "agent": "opencode-m11b",
@@ -26063,11 +26063,11 @@
   "wave": "m11b"
  },
  "FUN_000c6f32": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c70e4": {
   "agent": "opencode-m7e",
@@ -26114,11 +26114,11 @@
   "ts": 1798588214.606307
  },
  "FUN_000c79b0": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c7a16": {
   "agent": "opencode-m9e",
@@ -26209,11 +26209,11 @@
   "status": "MATCHED"
  },
  "FUN_000c8320": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c8324": {
   "agent": "opencode-m7a",
@@ -26237,67 +26237,67 @@
   "status": "MATCHED"
  },
  "FUN_000c8c54": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c8c8c": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c8cc4": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c8cfe": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c8d38": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c8d72": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c8dac": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c8de6": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c8e20": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c8e74": {
   "agent": "opencode-m11b",
@@ -26308,39 +26308,39 @@
   "wave": "m11b"
  },
  "FUN_000c8ece": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c8f08": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c8f42": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c8f7c": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c8fb6": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c9006": {
   "agent": "opencode-m11b",
@@ -26351,11 +26351,11 @@
   "wave": "m11b"
  },
  "FUN_000c9050": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000c937e": {
   "agent": "opencode-m12e",
@@ -26459,11 +26459,11 @@
   "wave": "m11b"
  },
  "FUN_000ca69a": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000ca6be": {
   "agent": "opencode-m11b",
@@ -26474,11 +26474,11 @@
   "wave": "m11b"
  },
  "FUN_000ca784": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000ca7da": {
   "agent": "opencode-m11b",
@@ -26503,11 +26503,11 @@
   "ts": 1798597546.4554784
  },
  "FUN_000caaaa": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000cab2a": {
   "agent": "opencode-m12b",
@@ -26585,11 +26585,11 @@
   "wave": "m11b"
  },
  "FUN_000cb422": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000cb44e": {
   "agent": "opencode-m12e",
@@ -26631,11 +26631,11 @@
   "wave": "m11b"
  },
  "FUN_000cbbc0": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000cbbde": {
   "agent": "opencode-m11b",
@@ -26646,18 +26646,18 @@
   "wave": "m11b"
  },
  "FUN_000cbeca": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000cc0ae": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000cc17a": {
   "agent": "opencode-m7e",
@@ -26667,11 +26667,11 @@
   "ts": 1798585768.2305958
  },
  "FUN_000cc330": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000cc3ee": {
   "agent": "opencode-m14c",
@@ -26681,11 +26681,11 @@
   "status": "MATCHED"
  },
  "FUN_000cc4c6": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000cc5d8": {
   "agent": "opencode-m7e",
@@ -26709,11 +26709,11 @@
   "ts": 1798597546.4554784
  },
  "FUN_000ccde8": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000ccee4": {
   "agent": "opencode-m11b",
@@ -26891,11 +26891,11 @@
   "wave": "m11b"
  },
  "FUN_000cf394": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000cf43e": {
   "agent": "opencode-m12e",
@@ -26921,11 +26921,11 @@
   "ts": 1798586563.617455
  },
  "FUN_000cf5bc": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000cf5ec": {
   "agent": "opencode-m11b",
@@ -26936,11 +26936,11 @@
   "wave": "m11b"
  },
  "FUN_000cf822": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000cf82e": {
   "agent": "opencode-m11b",
@@ -27118,11 +27118,11 @@
   "ts": 1798578622.2677882
  },
  "FUN_000d1b88": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d1bc8": {
   "agent": "opencode-m7e",
@@ -27181,18 +27181,18 @@
   "ts": 1798602085.22044
  },
  "FUN_000d2274": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d22c6": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d230e": {
   "agent": "opencode-m12c",
@@ -27202,32 +27202,32 @@
   "ts": 1798596995.560115
  },
  "FUN_000d233e": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d2374": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d23aa": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d251c": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d256c": {
   "agent": "opencode-m12c",
@@ -27594,11 +27594,11 @@
   "ts": 1798597546.4554784
  },
  "FUN_000d5a0c": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d5a5e": {
   "agent": "opencode-m7e",
@@ -27608,11 +27608,11 @@
   "ts": 1798585768.2305958
  },
  "FUN_000d5b24": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d5e2c": {
   "agent": "opencode-m12c",
@@ -27622,11 +27622,11 @@
   "ts": 1798596995.560115
  },
  "FUN_000d5ebe": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d5f06": {
   "agent": "opencode-m12c",
@@ -27736,11 +27736,11 @@
   "ts": 1798578622.26779
  },
  "FUN_000d68c6": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d6948": {
   "agent": "opencode-m13e",
@@ -27750,39 +27750,39 @@
   "ts": 1798602085.2204452
  },
  "FUN_000d69dc": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d6a2c": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d6ab4": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d6bc2": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d6c1a": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d6d90": {
   "agent": "opencode-m12e",
@@ -27883,11 +27883,11 @@
   "ts": 1798597546.4554784
  },
  "FUN_000d7458": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d7474": {
   "agent": "opencode-m7e",
@@ -27897,11 +27897,11 @@
   "ts": 1798585768.2305958
  },
  "FUN_000d74c2": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d75a6": {
   "agent": "opencode-m12e",
@@ -27911,39 +27911,39 @@
   "ts": 1798597546.4554784
  },
  "FUN_000d7660": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d7676": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d7886": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d790e": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d7dc6": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d7e00": {
   "agent": "opencode-m12c",
@@ -27960,11 +27960,11 @@
   "ts": 1798596995.560115
  },
  "FUN_000d8320": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d8410": {
   "agent": "opencode-m12e",
@@ -27981,11 +27981,11 @@
   "ts": 1798597546.4554784
  },
  "FUN_000d8abc": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d8b4e": {
   "agent": "opencode-m12c",
@@ -28023,18 +28023,18 @@
   "ts": 1798596995.560115
  },
  "FUN_000d9300": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d931c": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d933a": {
   "agent": "opencode-m12c",
@@ -28051,18 +28051,18 @@
   "ts": 1798602085.220441
  },
  "FUN_000d9966": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d9a32": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000d9b20": {
   "agent": "opencode-m12c",
@@ -28079,18 +28079,18 @@
   "ts": 1798597546.4554784
  },
  "FUN_000da00c": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000da0b2": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000da338": {
   "agent": "opencode-m12c",
@@ -28107,18 +28107,18 @@
   "ts": 1798596995.560115
  },
  "FUN_000da466": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000da4aa": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000da52e": {
   "agent": "opencode-m7e",
@@ -28135,11 +28135,11 @@
   "ts": 1798585768.2305958
  },
  "FUN_000da5f8": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000da63e": {
   "agent": "opencode-m7e",
@@ -28191,11 +28191,11 @@
   "ts": 1798584363.713863
  },
  "FUN_000da7fc": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000da7fe": {
   "agent": "opencode-m7a",
@@ -28233,11 +28233,11 @@
   "ts": 1798596995.560115
  },
  "FUN_000da96a": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000da9b4": {
   "agent": "opencode-m12e",
@@ -28247,11 +28247,11 @@
   "ts": 1798597546.4554784
  },
  "FUN_000daa14": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000dad4c": {
   "agent": "opencode-m7e",
@@ -28261,11 +28261,11 @@
   "ts": 1798585768.2305958
  },
  "FUN_000dad78": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000dade8": {
   "agent": "opencode-m12c",
@@ -28303,11 +28303,11 @@
   "ts": 1798586563.617455
  },
  "FUN_000db0dc": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000db21c": {
   "agent": "opencode-m13e",
@@ -28338,11 +28338,11 @@
   "ts": 1798602085.2204437
  },
  "FUN_000db57e": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000db5ba": {
   "agent": "opencode-m4e",
@@ -28352,11 +28352,11 @@
   "ts": 1798578622.2677906
  },
  "FUN_000db5f4": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000db73a": {
   "agent": "opencode-m13e",
@@ -28366,25 +28366,25 @@
   "ts": 1798602085.2204418
  },
  "FUN_000db7b4": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000db7f4": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000db890": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000db9be": {
   "agent": "opencode-m12c",
@@ -28394,11 +28394,11 @@
   "ts": 1798598653.0684729
  },
  "FUN_000dbc4c": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000dbc5e": {
   "agent": "opencode-m12e",
@@ -28457,11 +28457,11 @@
   "ts": 1798577694.5641222
  },
  "FUN_000dc28a": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000dc344": {
   "agent": "opencode-m12c",
@@ -28499,18 +28499,18 @@
   "ts": 1798588214.606307
  },
  "FUN_000dd8f0": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000ddaa4": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000ddc48": {
   "agent": "opencode-m12c",
@@ -28520,11 +28520,11 @@
   "ts": 1798596995.560115
  },
  "FUN_000de964": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000de992": {
   "agent": "opencode-m13e",
@@ -28548,18 +28548,18 @@
   "ts": 1798596995.560115
  },
  "FUN_000deca6": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000decdc": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000decfc": {
   "agent": "opencode-m12c",
@@ -28618,11 +28618,11 @@
   "ts": 1798577694.5641222
  },
  "FUN_000e0d50": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000e0d72": {
   "agent": "opencode-m7a",
@@ -28653,11 +28653,11 @@
   "ts": 1798577694.5641222
  },
  "FUN_000e0e6c": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000e0f14": {
   "agent": "opencode-m12c",
@@ -28702,11 +28702,11 @@
   "ts": 1798596995.560115
  },
  "FUN_000e12b6": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000e12c8": {
   "agent": "opencode-m12c",
@@ -28802,11 +28802,11 @@
   "ts": 1798596995.560115
  },
  "FUN_000e1d70": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000e1e02": {
   "agent": "opencode-m12c",
@@ -28830,18 +28830,18 @@
   "ts": 1798596995.560115
  },
  "FUN_000e228e": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000e233c": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000e2454": {
   "agent": "opencode-m12c",
@@ -28858,11 +28858,11 @@
   "ts": 1798596995.560115
  },
  "FUN_000e2918": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000e291a": {
   "agent": "opencode-m8a",
@@ -28972,11 +28972,11 @@
   "wave": "m10e"
  },
  "FUN_000e340a": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000e37ca": {
   "agent": "opencode-m12e",
@@ -29014,18 +29014,18 @@
   "ts": 1798597546.4554784
  },
  "FUN_000e44fe": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000e4650": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000e4762": {
   "agent": "opencode-m12e",
@@ -29035,11 +29035,11 @@
   "ts": 1798597546.4554784
  },
  "FUN_000e4838": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000e491a": {
   "agent": "opencode-m12c",
@@ -29156,11 +29156,11 @@
   "ts": 1798602085.2204447
  },
  "FUN_000e549a": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000e59e2": {
   "agent": "opencode-m12c",
@@ -29198,11 +29198,11 @@
   "ts": 1798598653.0684729
  },
  "FUN_000e5d38": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000e5d8a": {
   "agent": "opencode-m5d",
@@ -29212,11 +29212,11 @@
   "ts": 1798579671.8837016
  },
  "FUN_000e5e2e": {
-  "agent": "opencode-m8e",
-  "heartbeat": "2026-12-29T18:20:22.501700",
-  "phase": "m8e-nat",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586422.5016975
+  "ts": 1798603761.3703167
  },
  "FUN_000e5f82": {
   "agent": "opencode-m7e",
@@ -29373,11 +29373,11 @@
   "ts": 1798601525.3387523
  },
  "FUN_000e7fb2": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278256
+  "ts": 1798603761.3703167
  },
  "FUN_000e7fdc": {
   "agent": "opencode-m9d",
@@ -29506,11 +29506,11 @@
   "ts": 1798588019.4267259
  },
  "FUN_000e8884": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.227826
+  "ts": 1798603761.3703167
  },
  "FUN_000e88a2": {
   "agent": "opencode-m9d",
@@ -29767,32 +29767,32 @@
   "ts": 1798584363.7138674
  },
  "FUN_000ea020": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278311
+  "ts": 1798603761.3703167
  },
  "FUN_000ea0ee": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278316
+  "ts": 1798603761.3703167
  },
  "FUN_000ea186": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.227832
+  "ts": 1798603761.3703167
  },
  "FUN_000ea212": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278326
+  "ts": 1798603761.3703167
  },
  "FUN_000ea26a": {
   "agent": "opencode-m9d",
@@ -29802,11 +29802,11 @@
   "ts": 1798588019.426741
  },
  "FUN_000ea5dc": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.227833
+  "ts": 1798603761.3703167
  },
  "FUN_000ea5fe": {
   "agent": "opencode-m8d",
@@ -29816,11 +29816,11 @@
   "ts": 1798586385.2278335
  },
  "FUN_000ea630": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278342
+  "ts": 1798603761.3703167
  },
  "FUN_000eac58": {
   "agent": "opencode-m6d",
@@ -30131,11 +30131,11 @@
   "ts": 1798583682.2576962
  },
  "FUN_000ecdfc": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278347
+  "ts": 1798603761.3703167
  },
  "FUN_000ecf28": {
   "agent": "opencode-m6d",
@@ -30835,11 +30835,11 @@
   "ts": 1798588019.4267926
  },
  "FUN_000f4928": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278385
+  "ts": 1798603761.3703167
  },
  "FUN_000f4986": {
   "agent": "opencode-m9d",
@@ -31101,18 +31101,18 @@
   "ts": 1798588019.4268098
  },
  "FUN_000f653c": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278392
+  "ts": 1798603761.3703167
  },
  "FUN_000f6576": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278397
+  "ts": 1798603761.3703167
  },
  "FUN_000f6834": {
   "agent": "opencode-m13a",
@@ -31402,11 +31402,11 @@
   "ts": 1798588019.4268236
  },
  "FUN_000f90ec": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.227843
+  "ts": 1798603761.3703167
  },
  "FUN_000f9104": {
   "agent": "opencode-m8a",
@@ -31570,11 +31570,11 @@
   "ts": 1798600552.375622
  },
  "FUN_000f95b0": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278457
+  "ts": 1798603761.3703167
  },
  "FUN_000f95b4": {
   "agent": "opencode-m13c",
@@ -31759,39 +31759,39 @@
   "ts": 1798588019.426832
  },
  "FUN_000f99e0": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.227848
+  "ts": 1798603761.3703167
  },
  "FUN_000f99f6": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278485
+  "ts": 1798603761.3703167
  },
  "FUN_000f9a0c": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.227849
+  "ts": 1798603761.3703167
  },
  "FUN_000f9a30": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278495
+  "ts": 1798603761.3703167
  },
  "FUN_000f9a56": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278502
+  "ts": 1798603761.3703167
  },
  "FUN_000f9c4c": {
   "agent": "opencode-m13a",
@@ -31808,18 +31808,18 @@
   "ts": 1798588019.426833
  },
  "FUN_000f9e52": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278507
+  "ts": 1798603761.3703167
  },
  "FUN_000fa004": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.227851
+  "ts": 1798603761.3703167
  },
  "FUN_000fa01a": {
   "agent": "opencode-m9d",
@@ -31829,11 +31829,11 @@
   "ts": 1798588019.4268334
  },
  "FUN_000fa48c": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278512
+  "ts": 1798603761.3703167
  },
  "FUN_000fa4d4": {
   "agent": "opencode-m9d",
@@ -31850,18 +31850,18 @@
   "ts": 1798588019.4268343
  },
  "FUN_000fa68e": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278519
+  "ts": 1798603761.3703167
  },
  "FUN_000fa70e": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278526
+  "ts": 1798603761.3703167
  },
  "FUN_000fa714": {
   "agent": "opencode-m7a",
@@ -31878,25 +31878,25 @@
   "ts": 1798584363.7138715
  },
  "FUN_000fa74e": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278528
+  "ts": 1798603761.3703167
  },
  "FUN_000fa77a": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278535
+  "ts": 1798603761.3703167
  },
  "FUN_000fa7a6": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.227854
+  "ts": 1798603761.3703167
  },
  "FUN_000fa83e": {
   "agent": "opencode-m9d",
@@ -31906,11 +31906,11 @@
   "ts": 1798588019.4268353
  },
  "FUN_000fa8b6": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.227855
+  "ts": 1798603761.3703167
  },
  "FUN_000fa9a6": {
   "agent": "opencode-m13c",
@@ -31948,11 +31948,11 @@
   "ts": 1798600552.375627
  },
  "FUN_000faf26": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.227857
+  "ts": 1798603761.3703167
  },
  "FUN_000faf64": {
   "agent": "opencode-m13c",
@@ -31962,11 +31962,11 @@
   "ts": 1798600552.3756275
  },
  "FUN_000fafae": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.227858
+  "ts": 1798603761.3703167
  },
  "FUN_000fafd0": {
   "agent": "opencode-m9d",
@@ -31976,18 +31976,18 @@
   "ts": 1798588019.4268367
  },
  "FUN_000fb142": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278585
+  "ts": 1798603761.3703167
  },
  "FUN_000fb1b6": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278593
+  "ts": 1798603761.3703167
  },
  "FUN_000fb232": {
   "agent": "opencode-m9d",
@@ -32193,11 +32193,11 @@
   "ts": 1798588019.4268503
  },
  "FUN_000fcbf4": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278624
+  "ts": 1798603761.3703167
  },
  "FUN_000fcc92": {
   "agent": "opencode-m9d",
@@ -32228,11 +32228,11 @@
   "ts": 1798577699.1524718
  },
  "FUN_000fe122": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278638
+  "ts": 1798603761.3703167
  },
  "FUN_000fe194": {
   "agent": "opencode-m9d",
@@ -32319,39 +32319,39 @@
   "ts": 1798588019.4268568
  },
  "FUN_000ffafc": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278647
+  "ts": 1798603761.3703167
  },
  "FUN_000ffbc6": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278655
+  "ts": 1798603761.3703167
  },
  "FUN_000ffd66": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.227866
+  "ts": 1798603761.3703167
  },
  "FUN_000ffdac": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278664
+  "ts": 1798603761.3703167
  },
  "FUN_000ffde2": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.227867
+  "ts": 1798603761.3703167
  },
  "FUN_000ffea6": {
   "agent": "opencode-m9d",
@@ -32361,18 +32361,18 @@
   "ts": 1798588019.4268572
  },
  "FUN_00100108": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278674
+  "ts": 1798603761.3703167
  },
  "FUN_001002b2": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.227868
+  "ts": 1798603761.3703167
  },
  "FUN_001002f2": {
   "agent": "opencode-m13c",
@@ -32419,11 +32419,11 @@
   "ts": 1798588019.426859
  },
  "FUN_001008d4": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278693
+  "ts": 1798603761.3703167
  },
  "FUN_00100a22": {
   "agent": "opencode-m13c",
@@ -32463,11 +32463,11 @@
   "ts": 1798588019.4268606
  },
  "FUN_0010124c": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278707
+  "ts": 1798603761.3703167
  },
  "FUN_00101370": {
   "agent": "opencode-m13c",
@@ -32890,11 +32890,11 @@
   "ts": 1798583682.2577188
  },
  "FUN_0010536e": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278807
+  "ts": 1798603761.3703167
  },
  "FUN_001054cc": {
   "agent": "opencode-m1d",
@@ -33240,11 +33240,11 @@
   "ts": 1798584363.7138734
  },
  "FUN_00107de2": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278817
+  "ts": 1798603761.3703167
  },
  "FUN_00107dfc": {
   "agent": "opencode-m9d",
@@ -33356,11 +33356,11 @@
   "ts": 1798588019.4268963
  },
  "FUN_0010904c": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.227882
+  "ts": 1798603761.3703167
  },
  "FUN_001090c8": {
   "agent": "opencode-m7a",
@@ -33489,11 +33489,11 @@
   "ts": 1798588019.426901
  },
  "FUN_00109f8c": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.227885
+  "ts": 1798603761.3703167
  },
  "FUN_0010a236": {
   "agent": "opencode-m9d",
@@ -33650,11 +33650,11 @@
   "ts": 1798600552.375647
  },
  "FUN_0010b7c8": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278874
+  "ts": 1798603761.3703167
  },
  "FUN_0010b908": {
   "agent": "opencode-m7a",
@@ -33748,25 +33748,25 @@
   "ts": 1798588019.4269135
  },
  "FUN_0010c05c": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278898
+  "ts": 1798603761.3703167
  },
  "FUN_0010c0b4": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278903
+  "ts": 1798603761.3703167
  },
  "FUN_0010c102": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278912
+  "ts": 1798603761.3703167
  },
  "FUN_0010c450": {
   "agent": "opencode-m9d",
@@ -33776,11 +33776,11 @@
   "ts": 1798588019.426914
  },
  "FUN_0010c53e": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278914
+  "ts": 1798603761.3703167
  },
  "FUN_0010c59a": {
   "agent": "opencode-m9d",
@@ -33902,11 +33902,11 @@
   "ts": 1798588019.426921
  },
  "FUN_0010da8e": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.227894
+  "ts": 1798603761.3703167
  },
  "FUN_0010dace": {
   "agent": "opencode-m13c",
@@ -33965,18 +33965,18 @@
   "ts": 1798588019.4269228
  },
  "FUN_0010e390": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.227895
+  "ts": 1798603761.3703167
  },
  "FUN_0010e3bc": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278955
+  "ts": 1798603761.3703167
  },
  "FUN_0010e3d8": {
   "agent": "opencode-m13c",
@@ -34014,18 +34014,18 @@
   "ts": 1798588019.4269254
  },
  "FUN_0010e7a4": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278972
+  "ts": 1798603761.3703167
  },
  "FUN_0010e84e": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278976
+  "ts": 1798603761.3703167
  },
  "FUN_0010e854": {
   "agent": "opencode-m8a",
@@ -34049,11 +34049,11 @@
   "ts": 1798588521.6827059
  },
  "FUN_0010eac0": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278984
+  "ts": 1798603761.3703167
  },
  "FUN_0010ece4": {
   "agent": "opencode-m13c",
@@ -34163,11 +34163,11 @@
   "ts": 1798588019.4269307
  },
  "FUN_0010f8b6": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2278996
+  "ts": 1798603761.3703167
  },
  "FUN_0010f9aa": {
   "agent": "opencode-m6d",
@@ -34296,11 +34296,11 @@
   "ts": 1798588019.4269378
  },
  "FUN_001106d8": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2279015
+  "ts": 1798603761.3703167
  },
  "FUN_001106fc": {
   "agent": "opencode-m9d",
@@ -34466,11 +34466,11 @@
   "ts": 1798588019.426943
  },
  "FUN_0011119a": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.227902
+  "ts": 1798603761.3703167
  },
  "FUN_001111b2": {
   "agent": "opencode-m5e",
@@ -34571,46 +34571,46 @@
   "ts": 1798601525.3387513
  },
  "FUN_001122bc": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2279027
+  "ts": 1798603761.3703167
  },
  "FUN_0011233e": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2279031
+  "ts": 1798603761.3703167
  },
  "FUN_001123ac": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2279038
+  "ts": 1798603761.3703167
  },
  "FUN_0011241a": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.227904
+  "ts": 1798603761.3703167
  },
  "FUN_0011249a": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2279046
+  "ts": 1798603761.3703167
  },
  "FUN_0011251a": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.227905
+  "ts": 1798603761.3703167
  },
  "FUN_00112540": {
   "agent": "opencode-m13c",
@@ -34753,11 +34753,11 @@
   "ts": 1798588019.426953
  },
  "FUN_00113b24": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2279108
+  "ts": 1798603761.3703167
  },
  "FUN_00113d4c": {
   "agent": "opencode-m9d",
@@ -34767,11 +34767,11 @@
   "ts": 1798588019.4269536
  },
  "FUN_001141a6": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2279112
+  "ts": 1798603761.3703167
  },
  "FUN_001141be": {
   "agent": "opencode-m13c",
@@ -38296,11 +38296,11 @@
   "ts": 1798576575.432217
  },
  "FUN_00123b10": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2279167
+  "ts": 1798603761.3703167
  },
  "FUN_00123b18": {
   "agent": "opencode-m2b",
@@ -38331,11 +38331,11 @@
   "ts": 1798576575.432217
  },
  "FUN_00123b46": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.2279172
+  "ts": 1798603761.3703167
  },
  "FUN_00123b4e": {
   "agent": "opencode-m1c",
@@ -39012,11 +39012,11 @@
   "ts": 1798600552.3756676
  },
  "FUN_0014f5e0": {
-  "agent": "opencode-m8d",
-  "heartbeat": "2026-12-29T23:19:45+00:00",
-  "phase": "nat wave m8d: converted (verified standalone)",
+  "agent": "opencode-m14d",
+  "heartbeat": "2026-12-30T04:09:21.370303+00:00",
+  "phase": "m14d real C: noinline + EPILOGUE + __builtin_unreachable + dummy pointer (mcu_nat_r19.c/mcu_nat_r18.c)",
   "session": "mcu1",
-  "ts": 1798586385.227921
+  "ts": 1798603761.3703167
  },
  "FUN_0014fa34": {
   "agent": "opencode-m7a",
