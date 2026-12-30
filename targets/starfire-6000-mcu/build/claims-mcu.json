@@ -25020,12 +25020,12 @@
 "ts": 1798608382.446966
 },
 "FUN_000be0d4": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4470675,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000be33c": {
 "agent": "opencode-m14c",
@@ -25078,10 +25078,10 @@
 },
 "FUN_000beab2": {
 "agent": "opencode-m16c",
-"heartbeat": "2026-12-30T06:49:46+00:00",
+"heartbeat": "2026-12-30T06:49:58+00:00",
 "phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798613386.8210058,
+"ts": 1798613398.5575182,
 "wave": "m16c"
 },
 "FUN_000beb78": {
@@ -25164,12 +25164,12 @@
 "wave": "m11b"
 },
 "FUN_000bf14c": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.446976,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000bf620": {
 "agent": "opencode-m15c",
@@ -25238,12 +25238,12 @@
 "ts": 1798604512.47024
 },
 "FUN_000bfdce": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4470558,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000bfe22": {
 "agent": "opencode-m14e",
@@ -25277,12 +25277,12 @@
 "ts": 1798604512.47024
 },
 "FUN_000c011a": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4471002,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c01d6": {
 "agent": "opencode-m14e",
@@ -25292,20 +25292,20 @@
 "ts": 1798604512.47024
 },
 "FUN_000c0202": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4470866,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c0312": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4470851,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c039e": {
 "agent": "opencode-m14e",
@@ -25329,12 +25329,12 @@
 "ts": 1798604391.222086
 },
 "FUN_000c05ac": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.447105,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c06c2": {
 "agent": "opencode-m14c",
@@ -25400,12 +25400,12 @@
 "file": "src/arm/mcu_nat_039.c"
 },
 "FUN_000c19b2": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4470787,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c1ac6": {
 "agent": "opencode-m14c",
@@ -25417,12 +25417,12 @@
 "wave": "m15c-real-C-b3"
 },
 "FUN_000c1b6c": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4470904,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c1bf4": {
 "agent": "opencode-m7a",
@@ -25633,12 +25633,12 @@
 "ts": 1798604391.222086
 },
 "FUN_000c2e20": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4470541,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c2e6c": {
 "agent": "opencode-m14e",
@@ -25648,20 +25648,20 @@
 "ts": 1798604512.47024
 },
 "FUN_000c2e96": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4470978,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c2f08": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.446997,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c2fd8": {
 "agent": "opencode-m14e",
@@ -25694,12 +25694,12 @@
 "ts": 1798608382.446972
 },
 "FUN_000c309a": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4470708,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c315a": {
 "agent": "opencode-m15c",
@@ -25731,12 +25731,12 @@
 "ts": 1798600552.3756008
 },
 "FUN_000c32a2": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4470382,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c3330": {
 "agent": "opencode-m4e",
@@ -25753,12 +25753,12 @@
 "ts": 1798604391.222086
 },
 "FUN_000c35e4": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.447097,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c3628": {
 "agent": "opencode-m15c",
@@ -25792,12 +25792,12 @@
 "ts": 1798604391.222086
 },
 "FUN_000c3942": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4469922,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c397e": {
 "agent": "opencode-m14e",
@@ -25814,12 +25814,12 @@
 "ts": 1798604512.47024
 },
 "FUN_000c3a24": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4469857,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c3c00": {
 "agent": "opencode-m15b",
@@ -25846,12 +25846,12 @@
 "file": "src/arm/mcu_nat_039.c"
 },
 "FUN_000c3c7e": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4469867,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c3d92": {
 "agent": "opencode-m15c",
@@ -25878,12 +25878,12 @@
 "wave": "m11b"
 },
 "FUN_000c3f54": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4469743,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c3fba": {
 "agent": "opencode-m15c",
@@ -25910,12 +25910,12 @@
 "wave": "m10e"
 },
 "FUN_000c48f4": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4471233,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c4d14": {
 "agent": "opencode-m14e",
@@ -25953,20 +25953,20 @@
 "ts": 1798609172.910004
 },
 "FUN_000c5288": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.447075,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c532e": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4470365,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c56c8": {
 "agent": "opencode-m15c",
@@ -26056,20 +26056,20 @@
 "file": "src/arm/mcu_nat_039.c"
 },
 "FUN_000c62dc": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4469702,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c6362": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.447039,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c665c": {
 "agent": "opencode-m14d",
@@ -26087,12 +26087,12 @@
 "wave": "m11b"
 },
 "FUN_000c66bc": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4471302,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c6770": {
 "agent": "opencode-m15c",
@@ -26117,12 +26117,12 @@
 "ts": 1798604391.222086
 },
 "FUN_000c6932": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4471493,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c6b3e": {
 "agent": "opencode-m14d",
@@ -26132,28 +26132,28 @@
 "ts": 1798604391.222086
 },
 "FUN_000c6b64": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4471364,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c6c02": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4470136,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c6d18": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4470963,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c6dbe": {
 "agent": "opencode-m15c",
@@ -26178,12 +26178,12 @@
 "ts": 1798605750.9602683
 },
 "FUN_000c73f8": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4471061,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c74aa": {
 "agent": "opencode-m14e",
@@ -26238,12 +26238,12 @@
 "ts": 1798608382.447128
 },
 "FUN_000c7b1a": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4470873,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c7bde": {
 "agent": "opencode-m15c",
@@ -26255,12 +26255,12 @@
 "ts": 1798608382.447014
 },
 "FUN_000c7e2c": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4469995,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c7f66": {
 "agent": "opencode-m15c",
@@ -26421,12 +26421,12 @@
 "ts": 1798604391.222086
 },
 "FUN_000c8e74": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4471016,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c8ece": {
 "agent": "opencode-m14d",
@@ -26464,12 +26464,12 @@
 "ts": 1798604391.222086
 },
 "FUN_000c9006": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4469774,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c9050": {
 "agent": "opencode-m14d",
@@ -26486,12 +26486,12 @@
 "ts": 1798604512.47024
 },
 "FUN_000c9448": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4469783,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c9668": {
 "agent": "opencode-m14e",
@@ -26564,20 +26564,20 @@
 "ts": 1798604512.47024
 },
 "FUN_000c99f0": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4471347,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000c9b4a": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4470437,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000ca69a": {
 "agent": "opencode-m14d",
@@ -26602,12 +26602,12 @@
 "ts": 1798604391.222086
 },
 "FUN_000ca7da": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4470153,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000ca8ec": {
 "agent": "opencode-m15b",
@@ -26640,12 +26640,12 @@
 "wave": "m12b"
 },
 "FUN_000cab6c": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4470408,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000caba8": {
 "agent": "opencode-m7a",
@@ -26690,20 +26690,20 @@
 "ts": 1798605750.9602687
 },
 "FUN_000caeca": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4470794,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000cb2d8": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.446995,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000cb422": {
 "agent": "opencode-m14d",
@@ -26720,28 +26720,28 @@
 "ts": 1798604512.47024
 },
 "FUN_000cb812": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4470887,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000cb8ce": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4470763,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000cb95e": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4470487,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000cbace": {
 "agent": "opencode-m15c",
@@ -26855,20 +26855,20 @@
 "wave": "m11b"
 },
 "FUN_000cd092": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4470882,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000cd13a": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4470034,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000cd266": {
 "agent": "opencode-m15b",
@@ -26943,12 +26943,12 @@
 "file": "src/arm/mcu_nat_039.c"
 },
 "FUN_000cde8a": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.44703,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000cdf92": {
 "agent": "opencode-m15c",
@@ -26959,20 +26959,20 @@
 "wave": "m11b"
 },
 "FUN_000ce32a": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4470987,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000ce8d4": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.447017,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000cf040": {
 "agent": "opencode-m5d",
@@ -27090,12 +27090,12 @@
 "wave": "m11b"
 },
 "FUN_000cfb8a": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4471147,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000cfc7e": {
 "agent": "opencode-m14e",
@@ -27121,12 +27121,12 @@
 "ts": 1798584363.7138608
 },
 "FUN_000d01f0": {
-"agent": "opencode-m15c",
-"heartbeat": "2026-12-30T05:26:22+00:00",
-"phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+"agent": "opencode-m16c",
+"heartbeat": "2026-12-30T06:49:58+00:00",
+"phase": "m16c real-C converted (naked->noinline)",
 "session": "mcu1",
-"ts": 1798608382.4470725,
-"wave": "m11b"
+"ts": 1798613398.5575182,
+"wave": "m16c"
 },
 "FUN_000d02ba": {
 "agent": "opencode-m15c",
