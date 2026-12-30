@@ -52,3 +52,18 @@ is still required before claiming.
 ## Remaining
 - ~93 naked functions left in mcu_nat_039.c -> next batches.
 - Resistant shapes: `adr`, sp-relative struct args, IT blocks.
+
+## Batch 3 (commit 45767ca) - 18 fns converted, 31/31 wave fns MATCHED, 19765 MATCHED
+bd5a4 bd68e bd6ac bd71a bdb2a bf620 c15b0 c191c c3e1e c576c c5a0a c6770 c6dbe
+ca6be cbace ccee4 cfabe cdf92. File: 76 naked + 43 noinline.
+- **push.w rule (proven)**: gcc inserts `push.w {r7,fp,lr}` before a `bl` asm whose inputs are
+  materialised non-PIN expressions. Make every bl input a PIN/SPLOAD temporary (opaque asm
+  output) -> push disappears in all 18.
+- `adr r0, #imm` assembles as addw (4B); write the pc-relative distance `adr r0, .+imm+4` -> narrow ADR.
+- gcc folds `str x,[r2]` + `r3=r2+4` into a writeback store even through PINs (post-reload
+  pass). Emit `adds r3, r2, #4` + indexed store as one raw asm with PIN-pinned r1/r2 inputs.
+- gcc knows od_r6==0 and emits `mov r0, r6` for `RETM(0u)`; use `EPILOGUE("movs r0, #0")`.
+- Reload inputs to `mov r1, r0` get hoisted above a pop; emit the copy as EPILOGUE raw asm.
+- `RETM(x)` where the reference has no return copy -> drop it; keep only the raw cbz.
+- `cbz/cbnz .+N`: N is target minus insn start (gas subtracts the 4-byte PC bias itself).
+- volatile store + volatile reload of the same slot forces `str` + `ldr` (ccee4).
