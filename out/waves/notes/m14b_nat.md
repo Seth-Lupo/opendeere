@@ -51,3 +51,8 @@ apply.py -> isolated build + check-mcu.py.
 - Resistant shapes (left as-is): single `b`/`cbz`/`cbnz` tails, sp-relative
   struct-arg loads, `bfi`, IT blocks, armcc signed-div fixup, asm literals
   containing register-name strings.
+
+## Batch-5 (2026-12-29) — 6 more naked-C hybrids, tally 54
+- FUN_000d9088: pool pointer passed raw as arg0 (POOL, no deref), ldrb of it as arg2. FUN_000dade8: block1 arg = raw pool ptr (`ldr r4,[pc]; mov r0,r4`); blocks 2/3 deref (`ldr r0,[pc]; ldr r0,[r0]; add.w r4,r0,#imm`).
+- Rule (y): pool `ldr` directly before `bl` as an arg = the pointer itself -> pass POOL() result raw, no deref.
+- Full build: 19777 MATCHED; 6 DIFF + 8 MISSING all in mcu_nat_031.c (other agent); head 3281536/3281640. bak5ok saved.

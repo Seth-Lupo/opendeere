@@ -27096,10 +27096,10 @@
  },
  "FUN_000d1750": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000d1830": {
   "agent": "opencode-m9e",
@@ -27180,10 +27180,10 @@
  },
  "FUN_000d1f2a": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000d1fb4": {
   "agent": "opencode-m12c",
@@ -27327,38 +27327,38 @@
  },
  "FUN_000d2dba": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000d2eaa": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000d2fe6": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000d30e6": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000d32d4": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000d33f4": {
   "agent": "opencode-m14e",
@@ -27376,10 +27376,10 @@
  },
  "FUN_000d3484": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000d360e": {
   "agent": "opencode-m14e",
@@ -27397,17 +27397,17 @@
  },
  "FUN_000d3a0c": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000d3e26": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000d3eb0": {
   "agent": "opencode-m12c",
@@ -27418,17 +27418,17 @@
  },
  "FUN_000d3fb6": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000d4232": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000d44ae": {
   "agent": "opencode-m4e",
@@ -27446,10 +27446,10 @@
  },
  "FUN_000d4ce4": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000d4eea": {
   "agent": "opencode-m14e",
@@ -27460,17 +27460,17 @@
  },
  "FUN_000d4f14": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000d4f72": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000d500c": {
   "agent": "opencode-m12c",
@@ -27607,10 +27607,10 @@
  },
  "FUN_000d57b2": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000d597e": {
   "agent": "opencode-m14e",
@@ -27663,10 +27663,10 @@
  },
  "FUN_000d608e": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000d6152": {
   "agent": "opencode-m14e",
@@ -27882,10 +27882,10 @@
  },
  "FUN_000d714c": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000d7184": {
   "agent": "opencode-m12c",
@@ -27896,10 +27896,10 @@
  },
  "FUN_000d71ce": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000d7436": {
   "agent": "opencode-m14e",
@@ -28029,24 +28029,24 @@
  },
  "FUN_000d8fd6": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000d9088": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000d924c": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000d9300": {
   "agent": "opencode-m14d",
@@ -28127,10 +28127,10 @@
  },
  "FUN_000da35a": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000da466": {
   "agent": "opencode-m14d",
@@ -28253,10 +28253,10 @@
  },
  "FUN_000da8e0": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000da96a": {
   "agent": "opencode-m14d",
@@ -28295,10 +28295,10 @@
  },
  "FUN_000dade8": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000daec4": {
   "agent": "opencode-m8a",
@@ -28540,10 +28540,10 @@
  },
  "FUN_000ddc48": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000de964": {
   "agent": "opencode-m14d",
@@ -28561,10 +28561,10 @@
  },
  "FUN_000de9fc": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000dec7c": {
   "agent": "opencode-m12c",
@@ -28596,10 +28596,10 @@
  },
  "FUN_000deeae": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000e09b4": {
   "agent": "opencode-m14d",
@@ -28722,10 +28722,10 @@
  },
  "FUN_000e11a6": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000e12b6": {
   "agent": "opencode-m14d",
@@ -28736,10 +28736,10 @@
  },
  "FUN_000e12c8": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000e13a4": {
   "agent": "opencode-m7a",
@@ -28822,10 +28822,10 @@
  },
  "FUN_000e1cf4": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000e1d70": {
   "agent": "opencode-m14d",
@@ -28976,10 +28976,10 @@
  },
  "FUN_000e2e6c": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000e3102": {
   "agent": "opencode-m13e",
@@ -29020,10 +29020,10 @@
  },
  "FUN_000e3da2": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000e3fbe": {
   "agent": "opencode-m12c",
@@ -29069,10 +29069,10 @@
  },
  "FUN_000e491a": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000e4b8c": {
   "agent": "opencode-m12c",
@@ -29083,17 +29083,17 @@
  },
  "FUN_000e4bb0": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000e4c0a": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000e4dd4": {
   "agent": "opencode-m14e",
@@ -29160,10 +29160,10 @@
  },
  "FUN_000e50e8": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000e529e": {
   "agent": "opencode-m14d",
@@ -29190,10 +29190,10 @@
  },
  "FUN_000e59e2": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000e5a3e": {
   "agent": "opencode-m13e",
@@ -29218,10 +29218,10 @@
  },
  "FUN_000e5ccc": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000e5d38": {
   "agent": "opencode-m14d",
@@ -29253,10 +29253,10 @@
  },
  "FUN_000e6004": {
   "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:28:44",
-  "phase": "m14b real-C wave done: 40 fns converted (33 naked-C hybrid in mcu_nat_040.c, 7 plain C in mcu_nat_r32.c), iso build 40/40 MATCHED",
+  "heartbeat": "2026-12-29T23:54:13",
+  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
   "session": "mcu1",
-  "ts": 1798604924.3759184
+  "ts": 1798606453.4970345
  },
  "FUN_000e6304": {
   "agent": "opencode-m14d",
