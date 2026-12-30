@@ -7852,8 +7852,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00077820": {
   "agent": "opencode-m10b",
@@ -8026,8 +8026,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0001cbd8": {
   "agent": "opencode-m10a",
@@ -8226,8 +8226,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0000fb8e": {
   "agent": "opencode-m10a",
@@ -8282,8 +8282,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000022ae": {
   "agent": "opencode-m1d",
@@ -9128,8 +9128,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00070384": {
   "agent": "opencode-m8c",
@@ -9411,8 +9411,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00017652": {
   "agent": "opencode-m10a",
@@ -9487,8 +9487,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0004d2fc": {
   "agent": "opencode-m7c",
@@ -9508,8 +9508,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000f9928": {
   "agent": "opencode-m9d",
@@ -9840,8 +9840,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000e5d38": {
   "agent": "opencode-m8e",
@@ -10015,8 +10015,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0001ffc4": {
   "agent": "opencode-m10a",
@@ -10029,8 +10029,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000ad2dc": {
   "agent": "opencode-m8e",
@@ -10156,8 +10156,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00053e4e": {
   "agent": "opencode-m10b",
@@ -10342,8 +10342,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00035f34": {
   "agent": "opencode-m10a",
@@ -10781,8 +10781,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00083ac8": {
   "agent": "opencode-m9c",
@@ -11248,8 +11248,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00110dca": {
   "agent": "opencode-m9d",
@@ -11409,8 +11409,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000ea212": {
   "agent": "opencode-m8d",
@@ -11610,8 +11610,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0001dffc": {
   "agent": "opencode-m10a",
@@ -11906,8 +11906,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0010e3d8": {
   "agent": "opencode-m8d",
@@ -12481,8 +12481,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000fa004": {
   "agent": "opencode-m8d",
@@ -12890,8 +12890,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000e808a": {
   "agent": "opencode-m9d",
@@ -12954,8 +12954,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000eba96": {
   "agent": "opencode-m9d",
@@ -13072,8 +13072,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000bd1c0": {
   "agent": "opencode-m7e",
@@ -13163,11 +13163,11 @@
   "phase": "m8c natural C (naked+asm, mcu_nat_025.c)"
  },
  "FUN_000d5144": {
-  "agent": "opencode-m11c",
+  "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798592195.2438436,
-  "heartbeat": "2026-12-30T00:56:35+00:00",
-  "phase": "nat wave m11c: converted (verified standalone, integrated)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0001bbde": {
   "agent": "opencode-m7b",
@@ -13298,8 +13298,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00041118": {
   "agent": "opencode-m7b",
@@ -14037,15 +14037,15 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000e5384": {
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_001121f6": {
   "agent": "opencode-m9d",
@@ -14208,8 +14208,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00056c2c": {
   "agent": "opencode-m10b",
@@ -14665,8 +14665,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0001a28a": {
   "agent": "opencode-m7b",
@@ -14887,8 +14887,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0005b7bc": {
   "agent": "opencode-m10b",
@@ -14974,8 +14974,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0010e218": {
   "agent": "opencode-m9d",
@@ -15017,8 +15017,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0008ec16": {
   "agent": "opencode-m9c",
@@ -15073,8 +15073,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0009dcc4": {
   "agent": "opencode-m7e",
@@ -15170,8 +15170,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0014f5e0": {
   "agent": "opencode-m8d",
@@ -15198,8 +15198,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000faf26": {
   "agent": "opencode-m8d",
@@ -15547,8 +15547,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00059a72": {
   "agent": "opencode-m10b",
@@ -15964,8 +15964,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_001caafe": {
   "agent": "opencode-m9d",
@@ -16699,8 +16699,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000f52a4": {
   "agent": "opencode-m9d",
@@ -16926,8 +16926,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000e1bd4": {
   "agent": "opencode-m12e",
@@ -17108,8 +17108,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00063a06": {
   "agent": "opencode-m9c",
@@ -17157,8 +17157,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000a670a": {
   "agent": "opencode-m9e",
@@ -17549,8 +17549,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000297c4": {
   "agent": "opencode-m7b",
@@ -17794,8 +17794,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0007545a": {
   "agent": "opencode-m10b",
@@ -17854,8 +17854,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0009adb0": {
   "agent": "opencode-m12e",
@@ -17939,8 +17939,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000393ba": {
   "agent": "opencode-m1d",
@@ -18092,8 +18092,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0001b814": {
   "agent": "opencode-m10a",
@@ -18208,8 +18208,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000ed3ec": {
   "agent": "opencode-m9d",
@@ -18278,8 +18278,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0006360c": {
   "agent": "opencode-m10b",
@@ -18360,8 +18360,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0012418e": {
   "agent": "opencode-m9d",
@@ -18622,8 +18622,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0010532c": {
   "agent": "opencode-m6d",
@@ -18636,8 +18636,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000fa77a": {
   "agent": "opencode-m8d",
@@ -19183,8 +19183,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_001212dc": {
   "agent": "opencode-m10d",
@@ -19273,8 +19273,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000217d8": {
   "agent": "opencode-m10a",
@@ -19287,8 +19287,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0002ccd0": {
   "agent": "opencode-m9b",
@@ -19308,15 +19308,15 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000d2fe6": {
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0006944e": {
   "agent": "opencode-m7c",
@@ -19393,8 +19393,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00087b86": {
   "agent": "opencode-m10b",
@@ -19486,8 +19486,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000f07fc": {
   "agent": "opencode-m8d",
@@ -19865,8 +19865,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000ea26a": {
   "agent": "opencode-m9d",
@@ -19950,8 +19950,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0007124e": {
   "agent": "opencode-m10b",
@@ -20142,11 +20142,11 @@
   "phase": "m8c natural C (naked+asm, mcu_nat_025.c)"
  },
  "FUN_000d1750": {
-  "agent": "opencode-m11c",
+  "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798592195.243826,
-  "heartbeat": "2026-12-30T00:56:35+00:00",
-  "phase": "nat wave m11c: converted (verified standalone, integrated)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000a6004": {
   "agent": "opencode-m11a",
@@ -20413,8 +20413,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000c8d38": {
   "agent": "opencode-m8e",
@@ -20546,11 +20546,11 @@
   "phase": "m8c natural C (naked+asm, mcu_nat_025.c)"
  },
  "FUN_000e15ae": {
-  "agent": "opencode-m11c",
+  "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798592195.2438765,
-  "heartbeat": "2026-12-30T00:56:35+00:00",
-  "phase": "nat wave m11c: converted (verified standalone, integrated)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000eb44e": {
   "agent": "opencode-m6d",
@@ -20755,8 +20755,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000dd7e4": {
   "agent": "opencode-m9e",
@@ -20945,8 +20945,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0010c05c": {
   "agent": "opencode-m8d",
@@ -20974,8 +20974,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000c665c": {
   "agent": "opencode-m8e",
@@ -21401,8 +21401,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000cb44e": {
   "agent": "opencode-m12e",
@@ -22218,8 +22218,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000eac58": {
   "agent": "opencode-m6d",
@@ -22951,8 +22951,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000487fa": {
   "agent": "opencode-m7c",
@@ -23056,15 +23056,15 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000d1d4a": {
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000ab15e": {
   "agent": "opencode-m9e",
@@ -23084,8 +23084,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00000784": {
   "agent": "opencode-m9b",
@@ -23274,8 +23274,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000f0f4a": {
   "agent": "opencode-m1d",
@@ -23969,8 +23969,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000a5f20": {
   "agent": "opencode-m11a",
@@ -24370,15 +24370,15 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000d3a0c": {
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000edde4": {
   "agent": "opencode-m9d",
@@ -24391,8 +24391,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000462e4": {
   "agent": "opencode-m6c",
@@ -24633,8 +24633,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0002eaa0": {
   "agent": "opencode-m10a",
@@ -24756,8 +24756,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00045cc6": {
   "agent": "opencode-m10a",
@@ -24996,8 +24996,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000f960a": {
   "agent": "opencode-m9d",
@@ -25115,8 +25115,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0003f250": {
   "agent": "opencode-m10a",
@@ -25158,8 +25158,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00078a42": {
   "agent": "opencode-m10b",
@@ -25242,8 +25242,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000bfe8c": {
   "agent": "opencode-m8e",
@@ -26547,8 +26547,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000261a8": {
   "agent": "opencode-m10a",
@@ -26568,8 +26568,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00015bc6": {
   "agent": "opencode-m7b",
@@ -27298,8 +27298,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000b6d74": {
   "agent": "opencode-m11a",
@@ -27334,8 +27334,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00107914": {
   "agent": "opencode-m9d",
@@ -27761,8 +27761,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0003d8cc": {
   "agent": "opencode-m10a",
@@ -27974,8 +27974,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00050f30": {
   "agent": "opencode-m10b",
@@ -28069,8 +28069,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0004854a": {
   "agent": "opencode-m10b",
@@ -28295,8 +28295,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00082e52": {
   "agent": "opencode-m9c",
@@ -28522,8 +28522,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00018688": {
   "agent": "opencode-m7b",
@@ -28603,8 +28603,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000daa14": {
   "agent": "opencode-m8e",
@@ -28888,8 +28888,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0005699e": {
   "agent": "opencode-m9c",
@@ -29306,15 +29306,15 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000e0f14": {
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00035dce": {
   "agent": "opencode-m7b",
@@ -29437,8 +29437,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0000d00c": {
   "agent": "opencode-m7b",
@@ -29526,8 +29526,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000f5e28": {
   "agent": "opencode-m9d",
@@ -29640,8 +29640,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00025588": {
   "agent": "opencode-m9b",
@@ -29803,8 +29803,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0001027c": {
   "agent": "opencode-m10a",
@@ -29891,8 +29891,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0004005e": {
   "agent": "opencode-m10a",
@@ -29916,11 +29916,11 @@
   "phase": "nat wave m9c: naked+asm 154, pool hybrid C 4, reservation C 2 (mcu_nat_030.c, mcu_nat_r22.c)"
  },
  "FUN_000d21b2": {
-  "agent": "opencode-m11c",
+  "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798592195.2438307,
-  "heartbeat": "2026-12-30T00:56:35+00:00",
-  "phase": "nat wave m11c: converted (verified standalone, integrated)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00019ac6": {
   "agent": "opencode-m7b",
@@ -30073,8 +30073,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0010575a": {
   "agent": "opencode-m6d",
@@ -30330,8 +30330,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00002c90": {
   "agent": "opencode-m10a",
@@ -30512,8 +30512,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0008e792": {
   "agent": "opencode-m9c",
@@ -30674,8 +30674,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000888ec": {
   "agent": "opencode-m10b",
@@ -30957,8 +30957,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0010b950": {
   "agent": "opencode-m9d",
@@ -31070,8 +31070,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00082758": {
   "agent": "opencode-m10b",
@@ -31219,8 +31219,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0005112a": {
   "agent": "opencode-m10b",
@@ -31535,8 +31535,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0004f506": {
   "agent": "opencode-m9c",
@@ -31913,15 +31913,15 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000decfc": {
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00062654": {
   "agent": "opencode-m10b",
@@ -32063,8 +32063,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00029706": {
   "agent": "opencode-m9b",
@@ -32258,8 +32258,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0003feb0": {
   "agent": "opencode-m10a",
@@ -32292,8 +32292,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000db0dc": {
   "agent": "opencode-m8e",
@@ -32511,15 +32511,15 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000e5a3e": {
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0011a434": {
   "agent": "opencode-m9d",
@@ -33045,8 +33045,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00045e44": {
   "agent": "opencode-m7b",
@@ -33174,8 +33174,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_00025d08": {
   "agent": "opencode-m6c",
@@ -33986,11 +33986,11 @@
   "phase": "natural C wave m6d (mcu_nat_r09.c / mcu_nat_017.c)"
  },
  "FUN_000d1fb4": {
-  "agent": "opencode-m11c",
+  "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798592195.2438295,
-  "heartbeat": "2026-12-30T00:56:35+00:00",
-  "phase": "nat wave m11c: converted (verified standalone, integrated)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000f9a0c": {
   "agent": "opencode-m8d",
@@ -34266,8 +34266,8 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000628e8": {
   "agent": "opencode-m7c",
@@ -34437,15 +34437,15 @@
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_000d263a": {
   "agent": "opencode-m12c",
   "session": "mcu1",
   "ts": 1798596995.560115,
-  "heartbeat": "2026-12-30T02:16:35.560096+00:00",
-  "phase": "m12c real-C wave (PIN/POOL pinned C bodies)"
+  "heartbeat": "2026-12-29T21:35:06",
+  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)"
  },
  "FUN_0006fbda": {
   "agent": "opencode-m7c",
