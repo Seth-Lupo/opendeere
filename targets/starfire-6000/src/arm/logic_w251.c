@@ -85,17 +85,6 @@ __attribute__((naked, target("thumb"))) void FUN_003238ee(void)
         ".word 0xbd301a18\n\t"
         );
 }
-/* FUN_00323914 @0x323914 size 0x12 slot 18 */
-__attribute__((naked, target("thumb"))) void FUN_00323914(void)
-{
-    __asm__(
-        ".word 0xb5102088\n\t"
-        ".word 0xfc3df002\n\t"
-        ".word 0xd0012800\n\t"
-        ".word 0x70012100\n\t"
-        ".short 0xbd10\n\t"
-        );
-}
 /* FUN_00324604 @0x324604 size 0x1a slot 16 */
 __attribute__((naked, target("thumb"))) void FUN_00324604(void)
 {

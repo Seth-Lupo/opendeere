@@ -536,18 +536,6 @@ __attribute__((naked, target("thumb"))) void FUN_00327110(void)
 ".word 0x4010e8bd\n\t"
 ".word 0xe7c52201\n\t");
 }
-/* FUN_00327124 @0x327124 size 0x1a slot 26 */
-__attribute__((naked, target("thumb"))) void FUN_00327124(void)
-{
-    __asm__(
-        ".word 0x4604b510\n\t"
-".word 0xf998f7ff\n\t"
-".word 0x5d006800\n\t"
-".word 0xd50206c0\n\t"
-".word 0x0020f104\n\t"
-".word 0x4620bd10\n\t"
-".hword 0xbd10\n\t");
-}
 /* FUN_00327140 @0x327140 size 0x2f6 slot 758 */
 __attribute__((naked, target("thumb"))) void FUN_00327140(void)
 {
@@ -1557,16 +1545,6 @@ __attribute__((naked, target("thumb"))) void FUN_0032828e(void)
 ".word 0x4630d1f5\n\t"
 ".word 0xed44f15e\n\t"
 ".word 0xe7df4628\n\t");
-}
-/* FUN_003282d4 @0x3282d4 size 0x14 slot 20 */
-__attribute__((naked, target("thumb"))) void FUN_003282d4(void)
-{
-    __asm__(
-        ".word 0xf42168c1\n\t"
-".word 0xf0411100\n\t"
-".word 0x60c10180\n\t"
-".word 0x60812100\n\t"
-".word 0x47706001\n\t");
 }
 /* FUN_003282e8 @0x3282e8 size 0x54 slot 84 */
 __attribute__((naked, target("thumb"))) void FUN_003282e8(void)
@@ -4315,17 +4293,6 @@ __attribute__((naked, target("thumb"))) void FUN_0032b544(void)
 }
 /* FUN_0032b590 @0x32b590 size 0xc slot 12 */
 /* now plain C in src/thumb1/logic_t1_natural.c (needs the Thumb-1 build flags) */
-/* FUN_0032b59c @0x32b59c size 0x18 slot 24 */
-__attribute__((naked, target("thumb"))) void FUN_0032b59c(void)
-{
-    __asm__(
-        ".word 0x0004b570\n\t"
-".word 0xf0004904\n\t"
-".word 0x0005f809\n\t"
-".word 0x30080020\n\t"
-".word 0xfaacf000\n\t"
-".word 0xbd700028\n\t");
-}
 /* FUN_0032b5b8 @0x32b5b8 size 0x1a slot 26 */
 __attribute__((naked, target("thumb"))) void FUN_0032b5b8(void)
 {
@@ -4365,17 +4332,6 @@ __attribute__((naked, target("thumb"))) void FUN_0032b5fc(void)
 }
 /* FUN_0032b690 @0x32b690 size 0xc slot 12 */
 /* now plain C in src/thumb1/logic_t1_natural.c (needs the Thumb-1 build flags) */
-/* FUN_0032b69c @0x32b69c size 0x18 slot 24 */
-__attribute__((naked, target("thumb"))) void FUN_0032b69c(void)
-{
-    __asm__(
-        ".word 0x0004b570\n\t"
-".word 0xf0004904\n\t"
-".word 0x0005f809\n\t"
-".word 0x30080020\n\t"
-".word 0xfa36f000\n\t"
-".word 0xbd700028\n\t");
-}
 /* FUN_0032b6b8 @0x32b6b8 size 0x1a slot 26 */
 __attribute__((naked, target("thumb"))) void FUN_0032b6b8(void)
 {

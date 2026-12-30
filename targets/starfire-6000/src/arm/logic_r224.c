@@ -3700,24 +3700,6 @@ __attribute__((naked)) void FUN_0050a10c_dup(void)
 ".word 0xe0800001\n\t"
 ".word 0xe280095e\n\t");
 }
-/* FUN_00468a08 @0x468a08 size 0x34 */
-__attribute__((naked)) void FUN_00468a08(void)
-{
-    __asm__(
-        ".word 0xed900b00\n\t"
-".word 0xed911b00\n\t"
-".word 0xee200b01\n\t"
-".word 0xed800b00\n\t"
-".word 0xed900b02\n\t"
-".word 0xed911b00\n\t"
-".word 0xee200b01\n\t"
-".word 0xed800b02\n\t"
-".word 0xed900b04\n\t"
-".word 0xed911b00\n\t"
-".word 0xee200b01\n\t"
-".word 0xed800b04\n\t"
-".word 0xe12fff1e\n\t");
-}
 /* FUN_004aed24 @0x4aed24 size 0x30 */
 __attribute__((naked)) void FUN_004aed24(void)
 {

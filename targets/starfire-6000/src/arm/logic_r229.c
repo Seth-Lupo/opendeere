@@ -1958,20 +1958,6 @@ __asm__(
 }
 
 /* FUN_0050a394 @0x50a394 size 0xd4 */
-/* FUN_0050a468 @0x50a468 size 0x1c */
-__attribute__((naked)) void FUN_0050a468(void)
-{
-__asm__(
-".word 0xe59f1014\n\t"
-".word 0xe5801000\n\t"
-".word 0xe3a010c8\n\t"
-".word 0xe5801008\n\t"
-".word 0xe59f1008\n\t"
-".word 0xe5801004\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
 /* FUN_0050a48c @0x50a48c size 0x8 */
 /* Signed 16-bit field at +0x34. */
 short FUN_0050a48c(const short *p)
@@ -2027,63 +2013,9 @@ unsigned char FUN_0050a4ec(const unsigned char *self) { return self[0x48]; }
 /* Returns the byte field at +0x10a. */
 unsigned char FUN_0050a4f4(const unsigned char *self) { return self[0x10a]; }
 
-/* FUN_0050a4fc @0x50a4fc size 0xc */
-__attribute__((naked)) void FUN_0050a4fc(void)
-{
-__asm__(
-".word 0xe30011de\n\t"
-".word 0xe0800001\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
 /* FUN_0050a508 @0x50a508 size 0x8 */
 /* Returns the byte field at +0x10b. */
 unsigned char FUN_0050a508(const unsigned char *self) { return self[0x10b]; }
-
-/* FUN_0050a510 @0x50a510 size 0x1c */
-__attribute__((naked)) void FUN_0050a510(void)
-{
-__asm__(
-".word 0xe2400001\n\t"
-".word 0xe3500002\n\t"
-".word 0x8a000001\n\t"
-".word 0xe3a00001\n\t"
-".word 0xe12fff1e\n\t"
-".word 0xe3a00000\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
-/* FUN_0050a52c @0x50a52c size 0xc */
-__attribute__((naked)) void FUN_0050a52c(void)
-{
-__asm__(
-".word 0xe300111e\n\t"
-".word 0xe0800001\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
-/* FUN_0050a538 @0x50a538 size 0xc */
-__attribute__((naked)) void FUN_0050a538(void)
-{
-__asm__(
-".word 0xe300119e\n\t"
-".word 0xe0800001\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
-/* FUN_0050a560 @0x50a560 size 0xc */
-__attribute__((naked)) void FUN_0050a560(void)
-{
-__asm__(
-".word 0xe30c2428\n\t"
-".word 0xe0800002\n\t"
-".word 0xeafdc3e5\n\t"
-);
-}
 
 /* FUN_0050a56c @0x50a56c size 0x8 */
 /* Stores value in the word field at +4. */
@@ -2150,23 +2082,6 @@ __attribute__((naked)) void thunk_FUN_00467b94(void)
 {
 __asm__(
 ".word 0xeafd7562\n\t"
-);
-}
-
-/* FUN_0050a608 @0x50a608 size 0x28 */
-__attribute__((naked)) void FUN_0050a608(void)
-{
-__asm__(
-".word 0xe59f1020\n\t"
-".word 0xe5911000\n\t"
-".word 0xe1510000\n\t"
-".word 0xca000003\n\t"
-".word 0xe3500020\n\t"
-".word 0xca000001\n\t"
-".word 0xe3a00001\n\t"
-".word 0xe12fff1e\n\t"
-".word 0xe3a00000\n\t"
-".word 0xe12fff1e\n\t"
 );
 }
 
@@ -2285,156 +2200,9 @@ __asm__(
 }
 
 /* FUN_0050a78c @0x50a78c size 0x60 */
-/* FUN_0050a7ec @0x50a7ec size 0x24 */
-__attribute__((naked)) void FUN_0050a7ec(void)
-{
-__asm__(
-".word 0xe1c020d4\n\t"
-".word 0xe0833001\n\t"
-".word 0xe1520003\n\t"
-".word 0xaa000000\n\t"
-".word 0xe5802008\n\t"
-".word 0xe5902008\n\t"
-".word 0xe0811002\n\t"
-".word 0xe5801008\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
-/* FUN_0050a810 @0x50a810 size 0x10 */
-__attribute__((naked)) void FUN_0050a810(void)
-{
-__asm__(
-".word 0xe3510000\n\t"
-".word 0xda000000\n\t"
-".word 0xe5801008\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
-/* FUN_0050a820 @0x50a820 size 0x18 */
-__attribute__((naked)) void FUN_0050a820(void)
-{
-__asm__(
-".word 0xe5801000\n\t"
-".word 0xe1a01182\n\t"
-".word 0xe5801004\n\t"
-".word 0xe3a01000\n\t"
-".word 0xe5801008\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
 /* FUN_0050a838 @0x50a838 size 0x8 */
 /* Returns the word field at +8. */
 int FUN_0050a838(const unsigned char *self) { return *(const int *)(self + 8); }
-
-/* FUN_0050a840 @0x50a840 size 0x24 */
-__attribute__((naked)) void FUN_0050a840(void)
-{
-__asm__(
-".word 0xe1c020d4\n\t"
-".word 0xe0833001\n\t"
-".word 0xe1520003\n\t"
-".word 0xaa000000\n\t"
-".word 0xe5802008\n\t"
-".word 0xe5902008\n\t"
-".word 0xe0811002\n\t"
-".word 0xe5801008\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
-/* FUN_0050a864 @0x50a864 size 0x18 */
-__attribute__((naked)) void FUN_0050a864(void)
-{
-__asm__(
-".word 0xe5801000\n\t"
-".word 0xe1a01182\n\t"
-".word 0xe5801004\n\t"
-".word 0xe3a01000\n\t"
-".word 0xe5801008\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
-/* FUN_0050a87c @0x50a87c size 0xc */
-__attribute__((naked)) void FUN_0050a87c(void)
-{
-__asm__(
-".word 0xe59f0004\n\t"
-".word 0xe5d00000\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
-/* FUN_0050a88c @0x50a88c size 0x10 */
-__attribute__((naked)) void FUN_0050a88c(void)
-{
-__asm__(
-".word 0xe59f1008\n\t"
-".word 0xe200000f\n\t"
-".word 0xe5c10000\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
-/* FUN_0050a8a0 @0x50a8a0 size 0x20 */
-__attribute__((naked)) void FUN_0050a8a0(void)
-{
-__asm__(
-".word 0xe59f1018\n\t"
-".word 0xe5911000\n\t"
-".word 0xe1500001\n\t"
-".word 0x1a000001\n\t"
-".word 0xe3a00001\n\t"
-".word 0xe12fff1e\n\t"
-".word 0xe3a00000\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
-/* FUN_0050a8c4 @0x50a8c4 size 0xc */
-__attribute__((naked)) void FUN_0050a8c4(void)
-{
-__asm__(
-".word 0xe59f1004\n\t"
-".word 0xe5810000\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
-/* FUN_0050a8e4 @0x50a8e4 size 0xc */
-__attribute__((naked)) void FUN_0050a8e4(void)
-{
-__asm__(
-".word 0xe59f1004\n\t"
-".word 0xe5c10000\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
-/* FUN_0050a8f4 @0x50a8f4 size 0xc */
-__attribute__((naked)) void FUN_0050a8f4(void)
-{
-__asm__(
-".word 0xe59f1004\n\t"
-".word 0xe5810000\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
-/* FUN_0050a904 @0x50a904 size 0x14 */
-__attribute__((naked)) void FUN_0050a904(void)
-{
-__asm__(
-".word 0xe59f000c\n\t"
-".word 0xe5901000\n\t"
-".word 0xe2811001\n\t"
-".word 0xe5801000\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
 
 /* FUN_0050a91c @0x50a91c size 0x8 */
 /* Forwards to FUN_004c9168 on the sub-object at +0x700. */
@@ -2476,26 +2244,6 @@ __attribute__((pcs("aapcs-vfp"))) double FUN_0050a9a4(const unsigned char *self)
 /* FUN_0050a9b0 @0x50a9b0 size 0x8 */
 /* Returns the address of the sub-object at +0x28. */
 unsigned char *FUN_0050a9b0(unsigned char *self) { return self + 0x28; }
-
-/* FUN_0050a9b8 @0x50a9b8 size 0xc */
-__attribute__((naked)) void FUN_0050a9b8(void)
-{
-__asm__(
-".word 0xe30014a8\n\t"
-".word 0xe0800001\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
-/* FUN_0050a9c4 @0x50a9c4 size 0xc */
-__attribute__((naked)) void FUN_0050a9c4(void)
-{
-__asm__(
-".word 0xe3001928\n\t"
-".word 0xe0800001\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
 
 /* FUN_0050a9d0 @0x50a9d0 size 0x8 */
 /* Returns the byte field at +0xde0. */
@@ -2656,22 +2404,6 @@ __asm__(
 );
 }
 
-/* FUN_0050ab44 @0x50ab44 size 0x24 */
-__attribute__((naked)) void FUN_0050ab44(void)
-{
-__asm__(
-".word 0xe92d4010\n\t"
-".word 0xe2800010\n\t"
-".word 0xebfe91a5\n\t"
-".word 0xe3500000\n\t"
-".word 0x0a000001\n\t"
-".word 0xe3a00001\n\t"
-".word 0xe8bd8010\n\t"
-".word 0xe3a00000\n\t"
-".word 0xe8bd8010\n\t"
-);
-}
-
 /* FUN_0050ab68 @0x50ab68 size 0x8 */
 /* Returns the address of the sub-object at +0x10. */
 unsigned char *FUN_0050ab68(unsigned char *self) { return self + 0x10; }
@@ -2685,58 +2417,11 @@ unsigned char FUN_0050ab70(const unsigned char *self) { return self[0x48]; }
 extern int FUN_004c9168(unsigned char *obj);
 int FUN_0050ab78(unsigned char *self) { return FUN_004c9168(self + 0x28); }
 
-/* FUN_0050ab80 @0x50ab80 size 0xc */
-__attribute__((naked)) void FUN_0050ab80(void)
-{
-__asm__(
-".word 0xe2800b03\n\t"
-".word 0xed900ba8\n\t"
-".word 0xeafd7382\n\t"
-);
-}
-
 /* FUN_0050ab8c @0x50ab8c size 0x8 */
 /* address of the member at +0x480 */
 void *FUN_0050ab8c(char *obj)
 {
     return obj + 0x480;
-}
-
-/* FUN_0050aba8 @0x50aba8 size 0x28 */
-__attribute__((naked)) void FUN_0050aba8(void)
-{
-__asm__(
-".word 0xe5901148\n\t"
-".word 0xe3510000\n\t"
-".word 0x1a000002\n\t"
-".word 0xe5900010\n\t"
-".word 0xe3500007\n\t"
-".word 0x0a000001\n\t"
-".word 0xe3a00000\n\t"
-".word 0xe12fff1e\n\t"
-".word 0xe3a00001\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
-/* FUN_0050abd0 @0x50abd0 size 0xc */
-__attribute__((naked)) void FUN_0050abd0(void)
-{
-__asm__(
-".word 0xe3021728\n\t"
-".word 0xe0800001\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
-/* FUN_0050abdc @0x50abdc size 0xc */
-__attribute__((naked)) void FUN_0050abdc(void)
-{
-__asm__(
-".word 0xe30219f8\n\t"
-".word 0xe0800001\n\t"
-".word 0xe12fff1e\n\t"
-);
 }
 
 /* FUN_0050abe8 @0x50abe8 size 0x8 */
@@ -2754,16 +2439,6 @@ void *FUN_0050abf0(char *base, int idx)
     return base + idx * 0x480;
 }
 
-/* FUN_0050abfc @0x50abfc size 0xc */
-__attribute__((naked)) void FUN_0050abfc(void)
-{
-__asm__(
-".word 0xe0800181\n\t"
-".word 0xed900b00\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
 /* FUN_0050ac08 @0x50ac08 size 0x88 */
 /* FUN_0050ac90 @0x50ac90 size 0x8 */
 /* read the double at +8 */
@@ -2773,37 +2448,6 @@ __attribute__((pcs("aapcs-vfp"))) double FUN_0050ac90(const double *obj)
 }
 
 /* FUN_0050ac98 @0x50ac98 size 0x88 */
-/* FUN_0050ad40 @0x50ad40 size 0x10 */
-__attribute__((naked)) void FUN_0050ad40(void)
-{
-__asm__(
-".word 0xe2800601\n\t"
-".word 0xe2800a3f\n\t"
-".word 0xe5900f78\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
-/* FUN_0050ad50 @0x50ad50 size 0xc */
-__attribute__((naked)) void FUN_0050ad50(void)
-{
-__asm__(
-".word 0xe59f1004\n\t"
-".word 0xe0800001\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
-/* FUN_0050ad60 @0x50ad60 size 0xc */
-__attribute__((naked)) void FUN_0050ad60(void)
-{
-__asm__(
-".word 0xe59f1004\n\t"
-".word 0xe0800001\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
 /* FUN_0050ad80 @0x50ad80 size 0xc */
 __attribute__((naked)) void FUN_0050ad80(void)
 {
@@ -2814,37 +2458,7 @@ __asm__(
 );
 }
 
-/* FUN_0050ad8c @0x50ad8c size 0xc */
-__attribute__((naked)) void FUN_0050ad8c(void)
-{
-__asm__(
-".word 0xe2800963\n\t"
-".word 0xe2800db2\n\t"
-".word 0xea00275e\n\t"
-);
-}
-
-/* FUN_0050ad98 @0x50ad98 size 0xc */
-__attribute__((naked)) void FUN_0050ad98(void)
-{
-__asm__(
-".word 0xe59f1004\n\t"
-".word 0xe0800001\n\t"
-".word 0xea002759\n\t"
-);
-}
-
 /* FUN_0050ada8 @0x50ada8 size 0x18 */
-/* FUN_0050adc4 @0x50adc4 size 0xc */
-__attribute__((naked)) void FUN_0050adc4(void)
-{
-__asm__(
-".word 0xe59f1004\n\t"
-".word 0xe0800001\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
 /* FUN_0050add4 @0x50add4 size 0x14 */
 __attribute__((naked)) void FUN_0050add4(void)
 {
@@ -2892,21 +2506,6 @@ __asm__(
 ".word 0xe8bd8010\n\t"
 ".word 0xe3a00000\n\t"
 ".word 0xe8bd8010\n\t"
-);
-}
-
-/* FUN_0050ae48 @0x50ae48 size 0x20 */
-__attribute__((naked)) void FUN_0050ae48(void)
-{
-__asm__(
-".word 0xe0800101\n\t"
-".word 0xe5900840\n\t"
-".word 0xe3500c01\n\t"
-".word 0x0a000001\n\t"
-".word 0xe3a00001\n\t"
-".word 0xe12fff1e\n\t"
-".word 0xe3a00000\n\t"
-".word 0xe12fff1e\n\t"
 );
 }
 
@@ -2960,22 +2559,6 @@ __asm__(
 );
 }
 
-/* FUN_0050aef8 @0x50aef8 size 0x24 */
-__attribute__((naked)) void FUN_0050aef8(void)
-{
-__asm__(
-".word 0xe0800101\n\t"
-".word 0xe2800a03\n\t"
-".word 0xe5900d40\n\t"
-".word 0xe3500001\n\t"
-".word 0x0a000001\n\t"
-".word 0xe3a00000\n\t"
-".word 0xe12fff1e\n\t"
-".word 0xe3a00001\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
 /* FUN_0050af1c @0x50af1c size 0xc */
 __attribute__((naked)) void FUN_0050af1c(void)
 {
@@ -2986,91 +2569,7 @@ __asm__(
 );
 }
 
-/* FUN_0050af28 @0x50af28 size 0x20 */
-__attribute__((naked)) void FUN_0050af28(void)
-{
-__asm__(
-".word 0xe0800101\n\t"
-".word 0xe5900880\n\t"
-".word 0xe3500001\n\t"
-".word 0x0a000001\n\t"
-".word 0xe3a00000\n\t"
-".word 0xe12fff1e\n\t"
-".word 0xe3a00001\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
-/* FUN_0050af48 @0x50af48 size 0x28 */
-__attribute__((naked)) void FUN_0050af48(void)
-{
-__asm__(
-".word 0xe5d01310\n\t"
-".word 0xe3510000\n\t"
-".word 0x1a000002\n\t"
-".word 0xe5d00422\n\t"
-".word 0xe3500000\n\t"
-".word 0x0a000001\n\t"
-".word 0xe3a00001\n\t"
-".word 0xe12fff1e\n\t"
-".word 0xe3a00000\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
 /* FUN_0050af70 @0x50af70 size 0x38 */
-/* FUN_0050afac @0x50afac size 0xc */
-__attribute__((naked)) void FUN_0050afac(void)
-{
-__asm__(
-".word 0xe3092a10\n\t"
-".word 0xe0811002\n\t"
-".word 0xeafe5075\n\t"
-);
-}
-
-/* FUN_0050afb8 @0x50afb8 size 0xc */
-__attribute__((naked)) void FUN_0050afb8(void)
-{
-__asm__(
-".word 0xe0800101\n\t"
-".word 0xe5900008\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
-/* FUN_0050afc4 @0x50afc4 size 0x2c */
-__attribute__((naked)) void FUN_0050afc4(void)
-{
-__asm__(
-".word 0xe3510031\n\t"
-".word 0x3a000001\n\t"
-".word 0xe3a00000\n\t"
-".word 0xe12fff1e\n\t"
-".word 0xe3510030\n\t"
-".word 0x0a000001\n\t"
-".word 0xe2800028\n\t"
-".word 0xeaffff98\n\t"
-".word 0xe2800a05\n\t"
-".word 0xe5d00978\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
-/* FUN_0050aff0 @0x50aff0 size 0x1c */
-__attribute__((naked)) void FUN_0050aff0(void)
-{
-__asm__(
-".word 0xe5900000\n\t"
-".word 0xe3500003\n\t"
-".word 0x0a000001\n\t"
-".word 0xe3a00000\n\t"
-".word 0xe12fff1e\n\t"
-".word 0xe3a00001\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
 /* FUN_0050b00c @0x50b00c size 0x8 */
 /* forward to FUN_004af158 on the member at +4 */
 extern int FUN_004af158(void *);
