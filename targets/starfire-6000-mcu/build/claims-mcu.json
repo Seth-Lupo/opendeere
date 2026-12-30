@@ -31061,13 +31061,7 @@
   "status": "CONVERTED",
   "ts": "2026-12-30"
  },
- "FUN_000f2810": {
-  "agent": "opencode-m9d",
-  "heartbeat": "2026-12-29T23:46:59+00:00",
-  "phase": "nat wave m9d: converted (verified standalone)",
-  "session": "mcu1",
-  "ts": 1798588019.4267879
- },
+ "FUN_000f2810": "opencode-m19f",
  "FUN_000f2d50": {
   "agent": "opencode-m17b",
   "heartbeat": "2026-12-29T23:46:59+00:00",
@@ -33983,13 +33977,7 @@
   "session": "mcu1",
   "ts": 1798588019.4269063
  },
- "FUN_0010ac28": {
-  "agent": "opencode-m15a",
-  "heartbeat": "2026-12-30T05:49:18.016355+00:00",
-  "phase": "m15a natural C (kH) applied, 19791/19791 MATCHED",
-  "session": "mcu1",
-  "ts": 1798609758.0164325
- },
+ "FUN_0010ac28": "opencode-m19f",
  "FUN_0010adb6": {
   "agent": "opencode-m14d",
   "heartbeat": "2026-12-30T04:42:30+00:00",
@@ -34247,13 +34235,7 @@
   "session": "mcu1",
   "ts": 1798604512.47024
  },
- "FUN_0010cd34": {
-  "agent": "opencode-m15a",
-  "heartbeat": "2026-12-30T05:49:18.016355+00:00",
-  "phase": "m15a natural C (kH) applied, 19791/19791 MATCHED",
-  "session": "mcu1",
-  "ts": 1798609758.0164344
- },
+ "FUN_0010cd34": "opencode-m19f",
  "FUN_0010cd64": {
   "agent": "opencode-m17b",
   "heartbeat": "2026-12-29T23:46:59+00:00",
@@ -34522,13 +34504,7 @@
   "session": "mcu1",
   "ts": 1798588019.4269283
  },
- "FUN_0010f6b0": {
-  "agent": "opencode-m9d",
-  "heartbeat": "2026-12-29T23:46:59+00:00",
-  "phase": "nat wave m9d: converted (verified standalone)",
-  "session": "mcu1",
-  "ts": 1798588019.4269288
- },
+ "FUN_0010f6b0": "opencode-m19f",
  "FUN_0010f6d6": {
   "agent": "opencode-m14d",
   "heartbeat": "2026-12-30T04:42:30+00:00",
@@ -39201,20 +39177,8 @@
   "session": "mcu1",
   "ts": 1798588019.427016
  },
- "FUN_00140a52": {
-  "agent": "opencode-m15a",
-  "heartbeat": "2026-12-30T05:49:18.016355+00:00",
-  "phase": "m15a natural C (kH) applied, 19791/19791 MATCHED",
-  "session": "mcu1",
-  "ts": 1798609758.0164442
- },
- "FUN_00140c1e": {
-  "agent": "opencode-m15a",
-  "heartbeat": "2026-12-30T05:49:18.016355+00:00",
-  "phase": "m15a natural C (kH) applied, 19791/19791 MATCHED",
-  "session": "mcu1",
-  "ts": 1798609758.0164447
- },
+ "FUN_00140a52": "opencode-m19f",
+ "FUN_00140c1e": "opencode-m19f",
  "FUN_0014d0e8": {
   "agent": "opencode-m17b",
   "heartbeat": "2026-12-29T23:46:59+00:00",
