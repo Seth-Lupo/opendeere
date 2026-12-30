@@ -32410,11 +32410,12 @@
   "ts": 1798586563.617455
  },
  "FUN_000fbb54": {
-  "agent": "opencode-m9d",
+  "agent": "opencode-m19g",
   "heartbeat": "2026-12-29T23:46:59+00:00",
   "phase": "nat wave m9d: converted (verified standalone)",
   "session": "mcu1",
-  "ts": 1798588019.426843
+  "ts": 1798588019.426843,
+  "status": "converted-real-C"
  },
  "FUN_000fbb92": {
   "agent": "opencode-m8a",
