@@ -67,3 +67,11 @@ ca6be cbace ccee4 cfabe cdf92. File: 76 naked + 43 noinline.
 - `RETM(x)` where the reference has no return copy -> drop it; keep only the raw cbz.
 - `cbz/cbnz .+N`: N is target minus insn start (gas subtracts the 4-byte PC bias itself).
 - volatile store + volatile reload of the same slot forces `str` + `ldr` (ccee4).
+
+
+## Batch 4 (commit f8ec08d, 2026-12-30) - 4 fns, full build 19791/19791 MATCHED
+Converted in mcu_nat_039.c: be33c bfc94 c06c2 c1ac6 (bee28/befb6/bfc10/bfc50 were already integrated by m15c).
+- be33c layout recipe: plain `if/else if/else` on od_r5, each arm ending in an explicit `EPILOGUE("b .+N")` + `__builtin_unreachable()`, plus DISTINCT `"r"(x)` inputs for the two SPSTORE strb asms per arm (arm1: pool ptr, arm2: byte value, arm3: pool ptr) - this defeats gcc crossjump and reproduces the reference arm order 1,2,3 with no push.
+- bfc94: tail is `b .-0x56` (target 0xbfc7e).
+- c1ac6: top-level `uint32_t d = PINR("r1");` suppresses push (rule confirmed again).
+- Remaining batch-4 fns (10, still naked in file, also claimed by m15c): bd80e be0d4 beab2 bf14c bfdce c011a c0202 c0312 c05ac c19b2.
