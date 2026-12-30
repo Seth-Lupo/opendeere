@@ -14,6 +14,7 @@ typedef unsigned char uint8_t; typedef unsigned int uint32_t; typedef unsigned s
 
 /* FUN_00038150 has no catalog entry: bind its call target absolutely (weak, so a later real definition wins). */
 __asm__(".weak FUN_00038150\n.set FUN_00038150, 0x08038150\n");
+__asm__(".weak FUN_00018058\n.set FUN_00018058, 0x08018058\n");
 
 __attribute__((naked)) uint32_t FUN_00000784(void) { ICF(0x784); __asm volatile("ldr r0, .+(612); pop {r4, pc}"); }
 

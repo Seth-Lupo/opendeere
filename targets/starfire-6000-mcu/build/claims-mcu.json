@@ -10096,11 +10096,11 @@
   "phase": "nat wave m9d: converted (verified standalone)"
  },
  "FUN_00028ff0": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.3071172,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_000c6dbe": {
   "agent": "opencode-m11b",
@@ -10613,11 +10613,11 @@
   "phase": "m7c natural C (r2..r11 reserved / plain thunks)"
  },
  "FUN_00042d9c": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.3072338,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_000f79a6": {
   "agent": "opencode-m9d",
@@ -10651,11 +10651,11 @@
   "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
  },
  "FUN_0002e94a": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.3071363,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_0007c318": {
   "agent": "opencode-m7c",
@@ -12019,11 +12019,11 @@
   "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
  },
  "FUN_0002e6c6": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.3071342,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_000e151a": {
   "agent": "opencode-m10c",
@@ -12670,11 +12670,11 @@
   "phase": "nat wave m9d: converted (verified standalone)"
  },
  "FUN_00019498": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.3070412,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_0004e7aa": {
   "agent": "opencode-m7c",
@@ -13278,11 +13278,11 @@
   "phase": "natural C batch 6 (mcu_cat_c1.c -> mcu_nat_006.c)"
  },
  "FUN_000348e6": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.3071713,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_00084d24": {
   "agent": "opencode-m10b",
@@ -14271,11 +14271,11 @@
   "phase": "natural-C wave m10c"
  },
  "FUN_00013a72": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.3070173,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_00019340": {
   "agent": "opencode-m1d",
@@ -15053,11 +15053,11 @@
   "status": "MATCHED"
  },
  "FUN_0002d576": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.3071306,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_0005a8b2": {
   "agent": "opencode-m10b",
@@ -15223,11 +15223,11 @@
   "phase": "nat wave m8d: converted (verified standalone)"
  },
  "FUN_00022f1e": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.3070967,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_000422d0": {
   "agent": "opencode-m10a",
@@ -16349,11 +16349,11 @@
   "phase": "nat wave m9d: converted (verified standalone)"
  },
  "FUN_0001aa56": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.3070529,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_000eca5c": {
   "agent": "opencode-m9d",
@@ -16756,11 +16756,11 @@
   "phase": "m7c natural C (r2..r11 reserved / plain thunks)"
  },
  "FUN_0000efb2": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.3070023,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_000787b8": {
   "agent": "opencode-m10b",
@@ -18329,11 +18329,11 @@
   "phase": "natural C conversion"
  },
  "FUN_0002d2e0": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.3071294,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_0000e9ec": {
   "agent": "opencode-m7b",
@@ -18738,11 +18738,11 @@
   "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
  },
  "FUN_00025756": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.3071043,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_000be0d4": {
   "agent": "opencode-m11b",
@@ -19291,11 +19291,11 @@
   "phase": "nat wave m11c: converted (verified standalone, integrated)"
  },
  "FUN_0002ccd0": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.307128,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_000b1cc6": {
   "agent": "opencode-m10c",
@@ -20876,11 +20876,11 @@
   "phase": "natural-C wave m10c"
  },
  "FUN_00019104": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.3070405,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_000f5c0c": {
   "agent": "opencode-m9d",
@@ -21127,11 +21127,11 @@
   "phase": "nat wave m9d: converted (verified standalone)"
  },
  "FUN_000036b4": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.3069756,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_00055734": {
   "agent": "opencode-m10b",
@@ -22587,11 +22587,11 @@
   "phase": "m8c natural C (naked+asm, mcu_nat_025.c)"
  },
  "FUN_0000ce44": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.306994,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_0014f1a2": {
   "agent": "opencode-m9d",
@@ -23639,11 +23639,11 @@
   "phase": "nat wave m9d: converted (verified standalone)"
  },
  "FUN_000167c6": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.30703,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_000f14f6": {
   "agent": "opencode-m9d",
@@ -24329,11 +24329,11 @@
   "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
  },
  "FUN_00039708": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.307188,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_00070760": {
   "agent": "opencode-m10b",
@@ -24360,11 +24360,11 @@
   "phase": "nat wave m9d: converted (verified standalone)"
  },
  "FUN_000300d8": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.3071482,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_000d4f14": {
   "agent": "opencode-m11c",
@@ -24459,11 +24459,11 @@
   "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
  },
  "FUN_00036cca": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.3071811,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_000b0b1e": {
   "agent": "opencode-m11a",
@@ -25517,11 +25517,11 @@
   "phase": "m8e-nat"
  },
  "FUN_000290ae": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.307118,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_00004c14": {
   "agent": "opencode-m10a",
@@ -28255,11 +28255,11 @@
   "phase": "nat wave m9c: naked+asm 154, pool hybrid C 4, reservation C 2 (mcu_nat_030.c, mcu_nat_r22.c)"
  },
  "FUN_000353e8": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.3071747,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_000c3c4e": {
   "agent": "opencode-m11b",
@@ -28711,11 +28711,11 @@
   "phase": "nat wave m8d: converted (verified standalone)"
  },
  "FUN_0002ceb2": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.307129,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_000be33c": {
   "agent": "opencode-m11b",
@@ -29765,11 +29765,11 @@
   "phase": "m10d natural C (bl pc-relative) -> mcu_nat_036.c / mcu_nat_r28.c"
  },
  "FUN_00018076": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.307036,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_000531d0": {
   "agent": "opencode-m7c",
@@ -30147,11 +30147,11 @@
   "phase": "m7c natural C (r2..r11 reserved / plain thunks)"
  },
  "FUN_00020300": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.3070836,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_00072d06": {
   "agent": "opencode-m10b",
@@ -30847,11 +30847,11 @@
   "phase": "nat wave m9d: converted (verified standalone)"
  },
  "FUN_0001a9f6": {
-  "agent": "opencode-m10a",
+  "agent": "opencode-m9b",
   "session": "mcu1",
-  "ts": 1798591154.3070524,
-  "heartbeat": "2026-12-30T00:40:15+00:00",
-  "phase": "nat wave m10a: MATCHED (19791/19791, head identical)"
+  "ts": 1798592780.7647913,
+  "heartbeat": 1798592780.7647913,
+  "phase": "nat batch3 (converted from m10a raw mcu_nat_033.c; 19791 MATCHED head identical)"
  },
  "FUN_0007cbc0": {
   "agent": "opencode-m8c",
