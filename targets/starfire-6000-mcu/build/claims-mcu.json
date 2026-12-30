@@ -32579,7 +32579,7 @@
   "ts": 1798588019.426855
  },
  "FUN_000ff01e": {
-  "agent": "opencode-m17b",
+  "agent": "opencode-m20a",
   "heartbeat": "2026-12-29T23:46:59+00:00",
   "phase": "nat wave m9d: converted (verified standalone)",
   "session": "mcu1",
@@ -32855,7 +32855,7 @@
   "ts": 1798588019.4268665
  },
  "FUN_0010227e": {
-  "agent": "opencode-m17b",
+  "agent": "opencode-m20a",
   "heartbeat": "2026-12-29T23:46:59+00:00",
   "phase": "nat wave m9d: converted (verified standalone)",
   "session": "mcu1",
@@ -32898,7 +32898,7 @@
   "ts": 1798600552.3756392
  },
  "FUN_00102914": {
-  "agent": "opencode-m17b",
+  "agent": "opencode-m20a",
   "heartbeat": "2026-12-29T23:46:59+00:00",
   "phase": "nat wave m9d: converted (verified standalone)",
   "session": "mcu1",
@@ -33406,7 +33406,7 @@
   "ts": 1798584363.713873
  },
  "FUN_001071ca": {
-  "agent": "opencode-m17b",
+  "agent": "opencode-m20a",
   "heartbeat": "2026-12-29T23:46:59+00:00",
   "phase": "nat wave m9d: converted (verified standalone)",
   "session": "mcu1",
@@ -34012,7 +34012,7 @@
   "ts": 1798588019.4269102
  },
  "FUN_0010ba6e": {
-  "agent": "opencode-m17b",
+  "agent": "opencode-m20a",
   "heartbeat": "2026-12-29T23:46:59+00:00",
   "phase": "nat wave m9d: converted (verified standalone)",
   "session": "mcu1",
@@ -34278,7 +34278,7 @@
   "ts": 1798586385.2278945
  },
  "FUN_0010e218": {
-  "agent": "opencode-m17b",
+  "agent": "opencode-m20a",
   "heartbeat": "2026-12-29T23:46:59+00:00",
   "phase": "nat wave m9d: converted (verified standalone)",
   "session": "mcu1",
@@ -39553,7 +39553,7 @@
   "ts": 1798588019.4270377
  },
  "FUN_001d6eee": {
-  "agent": "opencode-m17b",
+  "agent": "opencode-m20a",
   "heartbeat": "2026-12-29T23:46:59+00:00",
   "phase": "nat wave m9d: converted (verified standalone)",
   "session": "mcu1",
@@ -39648,7 +39648,7 @@
   "ts": 1798605750.9601536
  },
  "FUN_00211d06": {
-  "agent": "opencode-m17b",
+  "agent": "opencode-m20a",
   "heartbeat": "2026-12-29T23:46:59+00:00",
   "phase": "nat wave m9d: converted (verified standalone)",
   "session": "mcu1",
@@ -39669,7 +39669,7 @@
   "ts": 1798588019.427045
  },
  "FUN_002413ce": {
-  "agent": "opencode-m17b",
+  "agent": "opencode-m20a",
   "heartbeat": "2026-12-29T23:46:59+00:00",
   "phase": "nat wave m9d: converted (verified standalone)",
   "session": "mcu1",
