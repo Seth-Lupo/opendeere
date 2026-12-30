@@ -24806,11 +24806,13 @@
   "ts": 1798605750.9602518
  },
  "FUN_000bd2fe": {
-  "agent": "opencode-m14c",
+  "agent": "opencode-m15c",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
-  "phase": "m14c real-C batch1 (naked->noinline)",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "status": "MATCHED"
+  "status": "MATCHED",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "ts": 1798608382.4471388
  },
  "FUN_000bd3c4": {
   "agent": "opencode-m14e",
@@ -24848,11 +24850,11 @@
   "ts": 1798604512.47024
  },
  "FUN_000bd5a4": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6612847,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652665,
+  "ts": 1798608382.4470084,
   "wave": "m11b"
  },
  "FUN_000bd658": {
@@ -24870,11 +24872,11 @@
   "ts": 1798579671.8837016
  },
  "FUN_000bd68e": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6612854,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652674,
+  "ts": 1798608382.4470565,
   "wave": "m11b"
  },
  "FUN_000bd6ac": {
@@ -24908,11 +24910,11 @@
   "ts": 1798604391.222086
  },
  "FUN_000bd80e": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6612892,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652696,
+  "ts": 1798608382.446973,
   "wave": "m11b"
  },
  "FUN_000bda84": {
@@ -24931,26 +24933,28 @@
   "wave": "m11b"
  },
  "FUN_000bdd86": {
-  "agent": "opencode-m14c",
+  "agent": "opencode-m15c",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
-  "phase": "m14c real-C batch1 (naked->noinline)",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "status": "MATCHED"
+  "status": "MATCHED",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "ts": 1798608382.446966
  },
  "FUN_000be0d4": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6612916,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652717,
+  "ts": 1798608382.4470675,
   "wave": "m11b"
  },
  "FUN_000be33c": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.661292,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652727,
+  "ts": 1798608382.4470243,
   "wave": "m11b"
  },
  "FUN_000be76a": {
@@ -24996,11 +25000,11 @@
   "ts": 1798604391.222086
  },
  "FUN_000beab2": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6612926,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652734,
+  "ts": 1798608382.4470398,
   "wave": "m11b"
  },
  "FUN_000beb78": {
@@ -25053,11 +25057,11 @@
   "ts": 1798604512.47024
  },
  "FUN_000bee28": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6612933,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.965274,
+  "ts": 1798608382.4469883,
   "wave": "m11b"
  },
  "FUN_000bee44": {
@@ -25075,27 +25079,27 @@
   "ts": 1798584363.7138553
  },
  "FUN_000befb6": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.661294,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: converted to genuine C, full build MATCHED",
   "session": "mcu1",
-  "ts": 1798591951.965275,
+  "ts": 1798608382.4470494,
   "wave": "m11b"
  },
  "FUN_000bf14c": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6612947,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652758,
+  "ts": 1798608382.446976,
   "wave": "m11b"
  },
  "FUN_000bf620": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6612954,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652765,
+  "ts": 1798608382.447084,
   "wave": "m11b"
  },
  "FUN_000bf7f6": {
@@ -25127,27 +25131,27 @@
   "ts": 1798604391.222086
  },
  "FUN_000bfc10": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.661296,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.965277,
+  "ts": 1798608382.4471428,
   "wave": "m11b"
  },
  "FUN_000bfc50": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6612966,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652777,
+  "ts": 1798608382.4471264,
   "wave": "m11b"
  },
  "FUN_000bfc94": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.661297,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652781,
+  "ts": 1798608382.4471421,
   "wave": "m11b"
  },
  "FUN_000bfdb8": {
@@ -25158,11 +25162,11 @@
   "ts": 1798604512.47024
  },
  "FUN_000bfdce": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6612976,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652789,
+  "ts": 1798608382.4470558,
   "wave": "m11b"
  },
  "FUN_000bfe22": {
@@ -25180,11 +25184,11 @@
   "ts": 1798604391.222086
  },
  "FUN_000bfe9c": {
-  "agent": "opencode-m14c",
-  "heartbeat": "2026-12-29T23:32:05",
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652796,
+  "ts": 1798608382.4470549,
   "wave": "m14c",
   "status": "MATCHED",
   "file": "src/arm/mcu_nat_039.c"
@@ -25197,11 +25201,11 @@
   "ts": 1798604512.47024
  },
  "FUN_000c011a": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6612992,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652803,
+  "ts": 1798608382.4471002,
   "wave": "m11b"
  },
  "FUN_000c01d6": {
@@ -25212,19 +25216,19 @@
   "ts": 1798604512.47024
  },
  "FUN_000c0202": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6612997,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.965281,
+  "ts": 1798608382.4470866,
   "wave": "m11b"
  },
  "FUN_000c0312": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613007,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652817,
+  "ts": 1798608382.4470851,
   "wave": "m11b"
  },
  "FUN_000c039e": {
@@ -25249,19 +25253,19 @@
   "ts": 1798604391.222086
  },
  "FUN_000c05ac": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613016,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652822,
+  "ts": 1798608382.447105,
   "wave": "m11b"
  },
  "FUN_000c06c2": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613023,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652832,
+  "ts": 1798608382.447077,
   "wave": "m11b"
  },
  "FUN_000c0770": {
@@ -25293,19 +25297,19 @@
   "ts": 1798604512.47024
  },
  "FUN_000c15b0": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613033,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.965284,
+  "ts": 1798608382.4470575,
   "wave": "m11b"
  },
  "FUN_000c191c": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613035,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652846,
+  "ts": 1798608382.447093,
   "wave": "m11b"
  },
  "FUN_000c195a": {
@@ -25319,29 +25323,29 @@
   "file": "src/arm/mcu_nat_039.c"
  },
  "FUN_000c19b2": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.661305,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652858,
+  "ts": 1798608382.4470787,
   "wave": "m11b"
  },
  "FUN_000c1ac6": {
-  "agent": "opencode-m14c",
-  "heartbeat": "2026-12-29T23:32:05",
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652867,
+  "ts": 1798608382.4470227,
   "wave": "m14c",
   "status": "MATCHED",
   "file": "src/arm/mcu_nat_039.c"
  },
  "FUN_000c1b6c": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613064,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652877,
+  "ts": 1798608382.4470904,
   "wave": "m11b"
  },
  "FUN_000c1bf4": {
@@ -25471,11 +25475,11 @@
   "ts": 1798604512.47024
  },
  "FUN_000c289a": {
-  "agent": "opencode-m14c",
-  "heartbeat": "2026-12-29T23:32:05",
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652884,
+  "ts": 1798608382.4470806,
   "wave": "m14c",
   "status": "MATCHED",
   "file": "src/arm/mcu_nat_039.c"
@@ -25495,11 +25499,11 @@
   "ts": 1798584363.7138562
  },
  "FUN_000c2a42": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613078,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652886,
+  "ts": 1798608382.4471307,
   "wave": "m11b"
  },
  "FUN_000c2ae4": {
@@ -25552,11 +25556,11 @@
   "ts": 1798604391.222086
  },
  "FUN_000c2e20": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613085,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652894,
+  "ts": 1798608382.4470541,
   "wave": "m11b"
  },
  "FUN_000c2e6c": {
@@ -25567,19 +25571,19 @@
   "ts": 1798604512.47024
  },
  "FUN_000c2e96": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613092,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652903,
+  "ts": 1798608382.4470978,
   "wave": "m11b"
  },
  "FUN_000c2f08": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613097,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652917,
+  "ts": 1798608382.446997,
   "wave": "m11b"
  },
  "FUN_000c2fd8": {
@@ -25604,26 +25608,28 @@
   "ts": 1798604512.47024
  },
  "FUN_000c305a": {
-  "agent": "opencode-m14c",
+  "agent": "opencode-m15c",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
-  "phase": "m14c real-C batch1 (naked->noinline)",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "status": "MATCHED"
+  "status": "MATCHED",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "ts": 1798608382.446972
  },
  "FUN_000c309a": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613111,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652934,
+  "ts": 1798608382.4470708,
   "wave": "m11b"
  },
  "FUN_000c315a": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.661312,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: converted to genuine C, full build MATCHED",
   "session": "mcu1",
-  "ts": 1798591951.9652941,
+  "ts": 1798608382.4470115,
   "wave": "m11b"
  },
  "FUN_000c3164": {
@@ -25648,11 +25654,11 @@
   "ts": 1798600552.3756008
  },
  "FUN_000c32a2": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613128,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652946,
+  "ts": 1798608382.4470382,
   "wave": "m11b"
  },
  "FUN_000c3330": {
@@ -25670,19 +25676,19 @@
   "ts": 1798604391.222086
  },
  "FUN_000c35e4": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613138,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.965295,
+  "ts": 1798608382.447097,
   "wave": "m11b"
  },
  "FUN_000c3628": {
-  "agent": "opencode-m14c",
-  "heartbeat": "2026-12-29T23:32:05",
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652956,
+  "ts": 1798608382.4470587,
   "wave": "m14c",
   "status": "MATCHED",
   "file": "src/arm/mcu_nat_039.c"
@@ -25709,11 +25715,11 @@
   "ts": 1798604391.222086
  },
  "FUN_000c3942": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.661315,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652963,
+  "ts": 1798608382.4469922,
   "wave": "m11b"
  },
  "FUN_000c397e": {
@@ -25731,11 +25737,11 @@
   "ts": 1798604512.47024
  },
  "FUN_000c3a24": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.661316,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.965297,
+  "ts": 1798608382.4469857,
   "wave": "m11b"
  },
  "FUN_000c3c00": {
@@ -25753,29 +25759,31 @@
   "ts": 1798586563.617455
  },
  "FUN_000c3c4e": {
-  "agent": "opencode-m14c",
-  "heartbeat": "2026-12-29T23:32:05",
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652975,
+  "ts": 1798608382.4471126,
   "wave": "m14c",
   "status": "MATCHED",
   "file": "src/arm/mcu_nat_039.c"
  },
  "FUN_000c3c7e": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613169,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9652982,
+  "ts": 1798608382.4469867,
   "wave": "m11b"
  },
  "FUN_000c3d92": {
-  "agent": "opencode-m14c",
+  "agent": "opencode-m15c",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
-  "phase": "m14c real-C batch1 (naked->noinline)",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "status": "MATCHED"
+  "status": "MATCHED",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "ts": 1798608382.4470024
  },
  "FUN_000c3dfa": {
   "agent": "opencode-m9e",
@@ -25793,19 +25801,19 @@
   "wave": "m11b"
  },
  "FUN_000c3f54": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613185,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653003,
+  "ts": 1798608382.4469743,
   "wave": "m11b"
  },
  "FUN_000c3fba": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613195,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653008,
+  "ts": 1798608382.4470994,
   "wave": "m11b"
  },
  "FUN_000c4160": {
@@ -25825,11 +25833,11 @@
   "wave": "m10e"
  },
  "FUN_000c48f4": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.66132,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653013,
+  "ts": 1798608382.4471233,
   "wave": "m11b"
  },
  "FUN_000c4d14": {
@@ -25868,61 +25876,61 @@
   "ts": 1798605750.9602542
  },
  "FUN_000c5288": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613207,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653018,
+  "ts": 1798608382.447075,
   "wave": "m11b"
  },
  "FUN_000c532e": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613216,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653025,
+  "ts": 1798608382.4470365,
   "wave": "m11b"
  },
  "FUN_000c56c8": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613226,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: converted to genuine C, full build MATCHED",
   "session": "mcu1",
-  "ts": 1798591951.9653032,
+  "ts": 1798608382.4470236,
   "wave": "m11b"
  },
  "FUN_000c576c": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.661323,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653041,
+  "ts": 1798608382.4471529,
   "wave": "m11b"
  },
  "FUN_000c5a0a": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613243,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653049,
+  "ts": 1798608382.4470098,
   "wave": "m11b"
  },
  "FUN_000c5b66": {
-  "agent": "opencode-m14c",
-  "heartbeat": "2026-12-29T23:32:05",
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.965305,
+  "ts": 1798608382.4470253,
   "wave": "m14c",
   "status": "MATCHED",
   "file": "src/arm/mcu_nat_039.c"
  },
  "FUN_000c5c08": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613255,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: converted to genuine C, full build MATCHED",
   "session": "mcu1",
-  "ts": 1798591951.965306,
+  "ts": 1798608382.4470816,
   "wave": "m11b"
  },
  "FUN_000c5c9c": {
@@ -25961,29 +25969,29 @@
   "ts": 1798604391.222086
  },
  "FUN_000c623a": {
-  "agent": "opencode-m14c",
-  "heartbeat": "2026-12-29T23:32:05",
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653063,
+  "ts": 1798608382.4471116,
   "wave": "m14c",
   "status": "MATCHED",
   "file": "src/arm/mcu_nat_039.c"
  },
  "FUN_000c62dc": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613271,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653072,
+  "ts": 1798608382.4469702,
   "wave": "m11b"
  },
  "FUN_000c6362": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613278,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.965308,
+  "ts": 1798608382.447039,
   "wave": "m11b"
  },
  "FUN_000c665c": {
@@ -25994,27 +26002,27 @@
   "ts": 1798604391.222086
  },
  "FUN_000c6680": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613286,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: converted to genuine C, full build MATCHED",
   "session": "mcu1",
-  "ts": 1798591951.9653087,
+  "ts": 1798608382.4471314,
   "wave": "m11b"
  },
  "FUN_000c66bc": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613295,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653091,
+  "ts": 1798608382.4471302,
   "wave": "m11b"
  },
  "FUN_000c6770": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613297,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653096,
+  "ts": 1798608382.447006,
   "wave": "m11b"
  },
  "FUN_000c6872": {
@@ -26032,11 +26040,11 @@
   "ts": 1798604391.222086
  },
  "FUN_000c6932": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613307,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653106,
+  "ts": 1798608382.4471493,
   "wave": "m11b"
  },
  "FUN_000c6b3e": {
@@ -26047,35 +26055,35 @@
   "ts": 1798604391.222086
  },
  "FUN_000c6b64": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613314,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653113,
+  "ts": 1798608382.4471364,
   "wave": "m11b"
  },
  "FUN_000c6c02": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.661332,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653118,
+  "ts": 1798608382.4470136,
   "wave": "m11b"
  },
  "FUN_000c6d18": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613324,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653127,
+  "ts": 1798608382.4470963,
   "wave": "m11b"
  },
  "FUN_000c6dbe": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.661333,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653132,
+  "ts": 1798608382.4470685,
   "wave": "m11b"
  },
  "FUN_000c6f32": {
@@ -26093,11 +26101,11 @@
   "ts": 1798605750.9602683
  },
  "FUN_000c73f8": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613343,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653137,
+  "ts": 1798608382.4471061,
   "wave": "m11b"
  },
  "FUN_000c74aa": {
@@ -26108,11 +26116,11 @@
   "ts": 1798604512.47024
  },
  "FUN_000c7512": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.661335,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: converted to genuine C, full build MATCHED",
   "session": "mcu1",
-  "ts": 1798591951.9653146,
+  "ts": 1798608382.4471185,
   "wave": "m11b"
  },
  "FUN_000c7882": {
@@ -26144,89 +26152,103 @@
   "ts": 1798604512.47024
  },
  "FUN_000c7aa8": {
-  "agent": "opencode-m14c",
+  "agent": "opencode-m15c",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
-  "phase": "m14c real-C batch1 (naked->noinline)",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "status": "MATCHED"
+  "status": "MATCHED",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "ts": 1798608382.447128
  },
  "FUN_000c7b1a": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613364,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.965316,
+  "ts": 1798608382.4470873,
   "wave": "m11b"
  },
  "FUN_000c7bde": {
-  "agent": "opencode-m14c",
+  "agent": "opencode-m15c",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
-  "phase": "m14c real-C batch1 (naked->noinline)",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "status": "MATCHED"
+  "status": "MATCHED",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "ts": 1798608382.447014
  },
  "FUN_000c7e2c": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613376,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653175,
+  "ts": 1798608382.4469995,
   "wave": "m11b"
  },
  "FUN_000c7f66": {
-  "agent": "opencode-m14c",
+  "agent": "opencode-m15c",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
-  "phase": "m14c real-C batch1 (naked->noinline)",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "status": "MATCHED"
+  "status": "MATCHED",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "ts": 1798608382.4470477
  },
  "FUN_000c7fc0": {
-  "agent": "opencode-m14c",
-  "heartbeat": "2026-12-29T23:32:05",
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.965319,
+  "ts": 1798608382.4471478,
   "wave": "m14c",
   "status": "MATCHED",
   "file": "src/arm/mcu_nat_039.c"
  },
  "FUN_000c8060": {
-  "agent": "opencode-m14c",
-  "heartbeat": "2026-12-29T23:32:05",
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653196,
+  "ts": 1798608382.4470415,
   "wave": "m14c",
   "status": "MATCHED",
   "file": "src/arm/mcu_nat_039.c"
  },
  "FUN_000c8100": {
-  "agent": "opencode-m14c",
+  "agent": "opencode-m15c",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
-  "phase": "m14c real-C batch1 (naked->noinline)",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "status": "MATCHED"
+  "status": "MATCHED",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "ts": 1798608382.4469845
  },
  "FUN_000c816e": {
-  "agent": "opencode-m14c",
+  "agent": "opencode-m15c",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
-  "phase": "m14c real-C batch1 (naked->noinline)",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "status": "MATCHED"
+  "status": "MATCHED",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "ts": 1798608382.4470756
  },
  "FUN_000c824c": {
-  "agent": "opencode-m14c",
+  "agent": "opencode-m15c",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
-  "phase": "m14c real-C batch1 (naked->noinline)",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "status": "MATCHED"
+  "status": "MATCHED",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "ts": 1798608382.4471107
  },
  "FUN_000c82fa": {
-  "agent": "opencode-m14c",
+  "agent": "opencode-m15c",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
-  "phase": "m14c real-C batch1 (naked->noinline)",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "status": "MATCHED"
+  "status": "MATCHED",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "ts": 1798608382.4471207
  },
  "FUN_000c8320": {
   "agent": "opencode-m14d",
@@ -26250,11 +26272,13 @@
   "ts": 1798584363.7138598
  },
  "FUN_000c8ae0": {
-  "agent": "opencode-m14c",
+  "agent": "opencode-m15c",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
-  "phase": "m14c real-C batch1 (naked->noinline)",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "status": "MATCHED"
+  "status": "MATCHED",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "ts": 1798608382.4471438
  },
  "FUN_000c8c54": {
   "agent": "opencode-m14d",
@@ -26320,11 +26344,11 @@
   "ts": 1798604391.222086
  },
  "FUN_000c8e74": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613438,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653237,
+  "ts": 1798608382.4471016,
   "wave": "m11b"
  },
  "FUN_000c8ece": {
@@ -26363,11 +26387,11 @@
   "ts": 1798604391.222086
  },
  "FUN_000c9006": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613443,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653246,
+  "ts": 1798608382.4469774,
   "wave": "m11b"
  },
  "FUN_000c9050": {
@@ -26385,11 +26409,11 @@
   "ts": 1798604512.47024
  },
  "FUN_000c9448": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.661345,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.965325,
+  "ts": 1798608382.4469783,
   "wave": "m11b"
  },
  "FUN_000c9668": {
@@ -26463,19 +26487,19 @@
   "ts": 1798604512.47024
  },
  "FUN_000c99f0": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613455,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653258,
+  "ts": 1798608382.4471347,
   "wave": "m11b"
  },
  "FUN_000c9b4a": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.661346,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653263,
+  "ts": 1798608382.4470437,
   "wave": "m11b"
  },
  "FUN_000ca69a": {
@@ -26486,11 +26510,11 @@
   "ts": 1798604391.222086
  },
  "FUN_000ca6be": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.661347,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.965327,
+  "ts": 1798608382.4471543,
   "wave": "m11b"
  },
  "FUN_000ca784": {
@@ -26501,11 +26525,11 @@
   "ts": 1798604391.222086
  },
  "FUN_000ca7da": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613476,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.965328,
+  "ts": 1798608382.4470153,
   "wave": "m11b"
  },
  "FUN_000ca8ec": {
@@ -26539,11 +26563,11 @@
   "wave": "m12b"
  },
  "FUN_000cab6c": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613483,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653294,
+  "ts": 1798608382.4470408,
   "wave": "m11b"
  },
  "FUN_000caba8": {
@@ -26589,19 +26613,19 @@
   "ts": 1798605750.9602687
  },
  "FUN_000caeca": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613488,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653301,
+  "ts": 1798608382.4470794,
   "wave": "m11b"
  },
  "FUN_000cb2d8": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613495,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653306,
+  "ts": 1798608382.446995,
   "wave": "m11b"
  },
  "FUN_000cb422": {
@@ -26619,35 +26643,35 @@
   "ts": 1798604512.47024
  },
  "FUN_000cb812": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613503,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653316,
+  "ts": 1798608382.4470887,
   "wave": "m11b"
  },
  "FUN_000cb8ce": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613505,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.965332,
+  "ts": 1798608382.4470763,
   "wave": "m11b"
  },
  "FUN_000cb95e": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613512,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653325,
+  "ts": 1798608382.4470487,
   "wave": "m11b"
  },
  "FUN_000cbace": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613517,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653332,
+  "ts": 1798608382.4470937,
   "wave": "m11b"
  },
  "FUN_000cbbc0": {
@@ -26658,11 +26682,11 @@
   "ts": 1798604391.222086
  },
  "FUN_000cbbde": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613524,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653337,
+  "ts": 1798608382.4471173,
   "wave": "m11b"
  },
  "FUN_000cbeca": {
@@ -26694,11 +26718,13 @@
   "ts": 1798604391.222086
  },
  "FUN_000cc3ee": {
-  "agent": "opencode-m14c",
+  "agent": "opencode-m15c",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
-  "phase": "m14c real-C batch1 (naked->noinline)",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "status": "MATCHED"
+  "status": "MATCHED",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "ts": 1798608382.44702
  },
  "FUN_000cc4c6": {
   "agent": "opencode-m14d",
@@ -26736,35 +26762,35 @@
   "ts": 1798604391.222086
  },
  "FUN_000ccee4": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613538,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653344,
+  "ts": 1798608382.4469876,
   "wave": "m11b"
  },
  "FUN_000ccf6a": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613545,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: converted to genuine C, full build MATCHED",
   "session": "mcu1",
-  "ts": 1798591951.9653354,
+  "ts": 1798608382.4470825,
   "wave": "m11b"
  },
  "FUN_000cd092": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.661355,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653358,
+  "ts": 1798608382.4470882,
   "wave": "m11b"
  },
  "FUN_000cd13a": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613557,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653368,
+  "ts": 1798608382.4470034,
   "wave": "m11b"
  },
  "FUN_000cd266": {
@@ -26775,21 +26801,21 @@
   "ts": 1798605750.9602535
  },
  "FUN_000cd37e": {
-  "agent": "opencode-m14c",
-  "heartbeat": "2026-12-29T23:32:05",
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653373,
+  "ts": 1798608382.447064,
   "wave": "m14c",
   "status": "MATCHED",
   "file": "src/arm/mcu_nat_039.c"
  },
  "FUN_000cd54c": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613574,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: converted to genuine C, full build MATCHED",
   "session": "mcu1",
-  "ts": 1798591951.9653385,
+  "ts": 1798608382.44715,
   "wave": "m11b"
  },
  "FUN_000cd5a8": {
@@ -26814,11 +26840,11 @@
   "ts": 1798579671.8837016
  },
  "FUN_000cdadc": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.661358,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.965339,
+  "ts": 1798608382.4471035,
   "wave": "m11b"
  },
  "FUN_000cdbc0": {
@@ -26829,45 +26855,45 @@
   "ts": 1798604512.47024
  },
  "FUN_000cdcc0": {
-  "agent": "opencode-m14c",
-  "heartbeat": "2026-12-29T23:32:05",
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653394,
+  "ts": 1798608382.4470627,
   "wave": "m14c",
   "status": "MATCHED",
   "file": "src/arm/mcu_nat_039.c"
  },
  "FUN_000cde8a": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.661359,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.96534,
+  "ts": 1798608382.44703,
   "wave": "m11b"
  },
  "FUN_000cdf92": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613595,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653406,
+  "ts": 1798608382.4470444,
   "wave": "m11b"
  },
  "FUN_000ce32a": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.66136,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653413,
+  "ts": 1798608382.4470987,
   "wave": "m11b"
  },
  "FUN_000ce8d4": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613612,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653423,
+  "ts": 1798608382.447017,
   "wave": "m11b"
  },
  "FUN_000cf040": {
@@ -26892,11 +26918,11 @@
   "ts": 1798605750.960255
  },
  "FUN_000cf184": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.661362,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: converted to genuine C, full build MATCHED",
   "session": "mcu1",
-  "ts": 1798591951.9653428,
+  "ts": 1798608382.4470317,
   "wave": "m11b"
  },
  "FUN_000cf1a0": {
@@ -26907,11 +26933,11 @@
   "ts": 1798597546.4554784
  },
  "FUN_000cf2e8": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613626,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: converted to genuine C, full build MATCHED",
   "session": "mcu1",
-  "ts": 1798591951.9653432,
+  "ts": 1798608382.447107,
   "wave": "m11b"
  },
  "FUN_000cf394": {
@@ -26929,12 +26955,12 @@
   "ts": 1798604512.47024
  },
  "FUN_000cf4e2": {
-  "agent": "opencode-m12b",
+  "agent": "opencode-m15c",
   "file": "mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:55:26+00:00",
-  "phase": "released (commit 3f46236, 19791 MATCHED)",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798599019.9852586,
+  "ts": 1798608382.4470897,
   "wave": "m12b"
  },
  "FUN_000cf4ee": {
@@ -26952,11 +26978,11 @@
   "ts": 1798604391.222086
  },
  "FUN_000cf5ec": {
-  "agent": "opencode-m14c",
-  "heartbeat": "2026-12-29T23:32:05",
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653447,
+  "ts": 1798608382.4470267,
   "wave": "m14c",
   "status": "MATCHED",
   "file": "src/arm/mcu_nat_039.c"
@@ -26969,27 +26995,27 @@
   "ts": 1798604391.222086
  },
  "FUN_000cf82e": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613648,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653459,
+  "ts": 1798608382.447119,
   "wave": "m11b"
  },
  "FUN_000cfabe": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613653,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653463,
+  "ts": 1798608382.4471414,
   "wave": "m11b"
  },
  "FUN_000cfb8a": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.661366,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653468,
+  "ts": 1798608382.4471147,
   "wave": "m11b"
  },
  "FUN_000cfc7e": {
@@ -27000,11 +27026,11 @@
   "ts": 1798604512.47024
  },
  "FUN_000cfd94": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.6613665,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653475,
+  "ts": 1798608382.4471009,
   "wave": "m11b"
  },
  "FUN_000d0188": {
@@ -27015,19 +27041,19 @@
   "ts": 1798584363.7138608
  },
  "FUN_000d01f0": {
-  "agent": "opencode-m11b",
-  "heartbeat": 1798592016.661367,
-  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798591951.9653482,
+  "ts": 1798608382.4470725,
   "wave": "m11b"
  },
  "FUN_000d02ba": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4471328
  },
  "FUN_000d0496": {
   "agent": "opencode-m14e",
@@ -27051,11 +27077,11 @@
   "ts": 1798604512.47024
  },
  "FUN_000d0d4c": {
-  "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:48:31+00:00",
-  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798602085.2204342
+  "ts": 1798608382.4470193
  },
  "FUN_000d111c": {
   "agent": "opencode-m14d",
@@ -27081,25 +27107,25 @@
   "wave": "m10e"
  },
  "FUN_000d1648": {
-  "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:48:31+00:00",
-  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798602085.2204373
+  "ts": 1798608382.4471133
  },
  "FUN_000d16d0": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4471025
  },
  "FUN_000d1750": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.4469893
  },
  "FUN_000d1830": {
   "agent": "opencode-m9e",
@@ -27123,11 +27149,11 @@
   "ts": 1798605750.9602354
  },
  "FUN_000d1b30": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.447129
  },
  "FUN_000d1b48": {
   "agent": "opencode-m6e",
@@ -27158,11 +27184,11 @@
   "ts": 1798605750.960241
  },
  "FUN_000d1d4a": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4470649
  },
  "FUN_000d1e64": {
   "agent": "opencode-m14e",
@@ -27172,25 +27198,25 @@
   "ts": 1798604512.47024
  },
  "FUN_000d1ea2": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4469795
  },
  "FUN_000d1f2a": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.4471092
  },
  "FUN_000d1fb4": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798592195.2438295
+  "ts": 1798608382.447004
  },
  "FUN_000d2002": {
   "agent": "opencode-m12c",
@@ -27200,11 +27226,11 @@
   "ts": 1798596995.560115
  },
  "FUN_000d21b2": {
-  "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:48:31+00:00",
-  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798602085.22044
+  "ts": 1798608382.4470503
  },
  "FUN_000d2274": {
   "agent": "opencode-m14d",
@@ -27256,11 +27282,11 @@
   "ts": 1798604391.222086
  },
  "FUN_000d256c": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4471216
  },
  "FUN_000d257c": {
   "agent": "opencode-m8a",
@@ -27284,18 +27310,18 @@
   "ts": 1798586563.617455
  },
  "FUN_000d263a": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4471223
  },
  "FUN_000d29cc": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4471252
  },
  "FUN_000d2c28": {
   "agent": "opencode-m7a",
@@ -27312,11 +27338,11 @@
   "ts": 1798584363.7138612
  },
  "FUN_000d2c86": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.447138
  },
  "FUN_000d2d34": {
   "agent": "opencode-m14e",
@@ -27326,39 +27352,39 @@
   "ts": 1798604512.47024
  },
  "FUN_000d2dba": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.4471154
  },
  "FUN_000d2eaa": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.4470732
  },
  "FUN_000d2fe6": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.4470327
  },
  "FUN_000d30e6": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.447151
  },
  "FUN_000d32d4": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.447061
  },
  "FUN_000d33f4": {
   "agent": "opencode-m14e",
@@ -27375,11 +27401,11 @@
   "ts": 1798604512.47024
  },
  "FUN_000d3484": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.44711
  },
  "FUN_000d360e": {
   "agent": "opencode-m14e",
@@ -27396,18 +27422,18 @@
   "ts": 1798598653.0684729
  },
  "FUN_000d3a0c": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.4470458
  },
  "FUN_000d3e26": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.4470358
  },
  "FUN_000d3eb0": {
   "agent": "opencode-m12c",
@@ -27417,18 +27443,18 @@
   "ts": 1798598653.0684729
  },
  "FUN_000d3fb6": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.4470162
  },
  "FUN_000d4232": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.447069
  },
  "FUN_000d44ae": {
   "agent": "opencode-m4e",
@@ -27445,11 +27471,11 @@
   "ts": 1798604512.47024
  },
  "FUN_000d4ce4": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.447074
  },
  "FUN_000d4eea": {
   "agent": "opencode-m14e",
@@ -27459,25 +27485,25 @@
   "ts": 1798604512.47024
  },
  "FUN_000d4f14": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.447066
  },
  "FUN_000d4f72": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.446981
  },
  "FUN_000d500c": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4471407
  },
  "FUN_000d5080": {
   "agent": "opencode-m7a",
@@ -27522,11 +27548,11 @@
   "ts": 1798600552.3756022
  },
  "FUN_000d522e": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4470513
  },
  "FUN_000d5276": {
   "agent": "opencode-m4e",
@@ -27550,46 +27576,46 @@
   "ts": 1798584363.713862
  },
  "FUN_000d53ee": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4470208
  },
  "FUN_000d5412": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.446993
  },
  "FUN_000d5436": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4470668
  },
  "FUN_000d5460": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4470778
  },
  "FUN_000d5482": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4471521
  },
  "FUN_000d54a4": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.447145
  },
  "FUN_000d5530": {
   "agent": "opencode-m7a",
@@ -27641,11 +27667,11 @@
   "ts": 1798604391.222086
  },
  "FUN_000d5e2c": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4469817
  },
  "FUN_000d5ebe": {
   "agent": "opencode-m14d",
@@ -27655,18 +27681,18 @@
   "ts": 1798604391.222086
  },
  "FUN_000d5f06": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4469988
  },
  "FUN_000d608e": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.4470944
  },
  "FUN_000d6152": {
   "agent": "opencode-m14e",
@@ -27692,11 +27718,11 @@
   "ts": 1798578622.2677894
  },
  "FUN_000d63ee": {
-  "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:48:31+00:00",
-  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798602085.2204404
+  "ts": 1798608382.4469938
  },
  "FUN_000d6488": {
   "agent": "opencode-m4e",
@@ -27706,11 +27732,11 @@
   "ts": 1798578622.2677922
  },
  "FUN_000d6522": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4470334
  },
  "FUN_000d655e": {
   "agent": "opencode-m4e",
@@ -27727,18 +27753,18 @@
   "ts": 1798586563.617455
  },
  "FUN_000d65b4": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.447053
  },
  "FUN_000d6680": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4469826
  },
  "FUN_000d6794": {
   "agent": "opencode-m13e",
@@ -27881,25 +27907,25 @@
   "ts": 1798586563.617455
  },
  "FUN_000d714c": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.447005
  },
  "FUN_000d7184": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4470067
  },
  "FUN_000d71ce": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.4471245
  },
  "FUN_000d7436": {
   "agent": "opencode-m14e",
@@ -27972,18 +27998,18 @@
   "ts": 1798604391.222086
  },
  "FUN_000d7e00": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4470181
  },
  "FUN_000d7ec6": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4470716
  },
  "FUN_000d8320": {
   "agent": "opencode-m14d",
@@ -28014,11 +28040,11 @@
   "ts": 1798604391.222086
  },
  "FUN_000d8b4e": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4469914
  },
  "FUN_000d8f98": {
   "agent": "opencode-m14e",
@@ -28028,25 +28054,25 @@
   "ts": 1798604512.47024
  },
  "FUN_000d8fd6": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.4470108
  },
  "FUN_000d9088": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.447147
  },
  "FUN_000d924c": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.4471202
  },
  "FUN_000d9300": {
   "agent": "opencode-m14d",
@@ -28063,18 +28089,18 @@
   "ts": 1798604391.222086
  },
  "FUN_000d933a": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4471083
  },
  "FUN_000d9358": {
-  "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:48:31+00:00",
-  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798602085.220441
+  "ts": 1798608382.4469981
  },
  "FUN_000d9966": {
   "agent": "opencode-m14d",
@@ -28091,11 +28117,11 @@
   "ts": 1798604391.222086
  },
  "FUN_000d9b20": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4471397
  },
  "FUN_000d9fb0": {
   "agent": "opencode-m14e",
@@ -28119,18 +28145,18 @@
   "ts": 1798604391.222086
  },
  "FUN_000da338": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-30T02:44:13",
-  "phase": "m12c real-C wave 2 done: 16 fns converted, 19791 MATCHED, head identical",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798598653.0684729
+  "ts": 1798608382.447047
  },
  "FUN_000da35a": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.4471455
  },
  "FUN_000da466": {
   "agent": "opencode-m14d",
@@ -28252,11 +28278,11 @@
   "ts": 1798584363.7138636
  },
  "FUN_000da8e0": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.4471514
  },
  "FUN_000da96a": {
   "agent": "opencode-m14d",
@@ -28294,11 +28320,11 @@
   "ts": 1798604391.222086
  },
  "FUN_000dade8": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.4470308
  },
  "FUN_000daec4": {
   "agent": "opencode-m8a",
@@ -28336,11 +28362,11 @@
   "ts": 1798604391.222086
  },
  "FUN_000db21c": {
-  "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:48:31+00:00",
-  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798602085.2204359
+  "ts": 1798608382.447083
  },
  "FUN_000db276": {
   "agent": "opencode-m14e",
@@ -28357,11 +28383,11 @@
   "ts": 1798586563.617455
  },
  "FUN_000db540": {
-  "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:48:31+00:00",
-  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798602085.2204437
+  "ts": 1798608382.4471166
  },
  "FUN_000db57e": {
   "agent": "opencode-m14d",
@@ -28385,11 +28411,11 @@
   "ts": 1798604391.222086
  },
  "FUN_000db73a": {
-  "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:48:31+00:00",
-  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798602085.2204418
+  "ts": 1798608382.4470077
  },
  "FUN_000db7b4": {
   "agent": "opencode-m14d",
@@ -28434,11 +28460,11 @@
   "ts": 1798604512.47024
  },
  "FUN_000dbdc8": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4470913
  },
  "FUN_000dbec2": {
   "agent": "opencode-m12c",
@@ -28462,11 +28488,11 @@
   "ts": 1798604512.47024
  },
  "FUN_000dc012": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4471357
  },
  "FUN_000dc22c": {
   "agent": "opencode-m7a",
@@ -28490,25 +28516,25 @@
   "ts": 1798604391.222086
  },
  "FUN_000dc344": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4470954
  },
  "FUN_000dc640": {
-  "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:48:31+00:00",
-  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798602085.2204385
+  "ts": 1798608382.44707
  },
  "FUN_000dc756": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4469903
  },
  "FUN_000dcf96": {
   "agent": "opencode-m14e",
@@ -28539,11 +28565,11 @@
   "ts": 1798604391.222086
  },
  "FUN_000ddc48": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.4471374
  },
  "FUN_000de964": {
   "agent": "opencode-m14d",
@@ -28560,18 +28586,18 @@
   "ts": 1798602085.2204428
  },
  "FUN_000de9fc": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.4470005
  },
  "FUN_000dec7c": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4470127
  },
  "FUN_000deca6": {
   "agent": "opencode-m14d",
@@ -28588,18 +28614,18 @@
   "ts": 1798604391.222086
  },
  "FUN_000decfc": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.447009
  },
  "FUN_000deeae": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.4470856
  },
  "FUN_000e09b4": {
   "agent": "opencode-m14d",
@@ -28686,11 +28712,11 @@
   "ts": 1798604391.222086
  },
  "FUN_000e0f14": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4470344
  },
  "FUN_000e0f44": {
   "agent": "opencode-m5d",
@@ -28721,11 +28747,11 @@
   "ts": 1798604512.47024
  },
  "FUN_000e11a6": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.4471042
  },
  "FUN_000e12b6": {
   "agent": "opencode-m14d",
@@ -28735,11 +28761,11 @@
   "ts": 1798604391.222086
  },
  "FUN_000e12c8": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.447028
  },
  "FUN_000e13a4": {
   "agent": "opencode-m7a",
@@ -28749,11 +28775,11 @@
   "ts": 1798584363.7138665
  },
  "FUN_000e14f8": {
-  "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:48:31+00:00",
-  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798602085.2204394
+  "ts": 1798608382.4470594
  },
  "FUN_000e151a": {
   "agent": "opencode-m14e",
@@ -28763,18 +28789,18 @@
   "ts": 1798604512.47024
  },
  "FUN_000e155c": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.447114
  },
  "FUN_000e15ae": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798592195.2438765
+  "ts": 1798608382.4470425
  },
  "FUN_000e16c0": {
   "agent": "opencode-m7a",
@@ -28805,11 +28831,11 @@
   "ts": 1798604512.47024
  },
  "FUN_000e1c4e": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4470375
  },
  "FUN_000e1c5e": {
   "agent": "opencode-m14d",
@@ -28821,11 +28847,11 @@
   "wave": "m10e"
  },
  "FUN_000e1cf4": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.447062
  },
  "FUN_000e1d70": {
   "agent": "opencode-m14d",
@@ -28835,25 +28861,25 @@
   "ts": 1798604391.222086
  },
  "FUN_000e1e02": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4471078
  },
  "FUN_000e202e": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.446996
  },
  "FUN_000e2138": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4470654
  },
  "FUN_000e228e": {
   "agent": "opencode-m14d",
@@ -28870,18 +28896,18 @@
   "ts": 1798604391.222086
  },
  "FUN_000e2454": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.447035
  },
  "FUN_000e2522": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4470015
  },
  "FUN_000e2918": {
   "agent": "opencode-m14d",
@@ -28933,32 +28959,32 @@
   "ts": 1798604512.47024
  },
  "FUN_000e2c40": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.447132
  },
  "FUN_000e2d42": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4470522
  },
  "FUN_000e2db4": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4471178
  },
  "FUN_000e2df2": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4470289
  },
  "FUN_000e2e1c": {
   "agent": "opencode-m7a",
@@ -28982,11 +29008,11 @@
   "ts": 1798606453.4970345
  },
  "FUN_000e3102": {
-  "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:48:31+00:00",
-  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798602085.220438
+  "ts": 1798608382.447134
  },
  "FUN_000e310c": {
   "agent": "opencode-m14d",
@@ -29019,18 +29045,18 @@
   "ts": 1798604512.47024
  },
  "FUN_000e3da2": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.4471462
  },
  "FUN_000e3fbe": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4470215
  },
  "FUN_000e433c": {
   "agent": "opencode-m14e",
@@ -29075,11 +29101,11 @@
   "ts": 1798606453.4970345
  },
  "FUN_000e4b8c": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.447127
  },
  "FUN_000e4bb0": {
   "agent": "opencode-m14b",
@@ -29110,18 +29136,18 @@
   "ts": 1798604512.47024
  },
  "FUN_000e4e7e": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.447045
  },
  "FUN_000e4ebe": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.4471486
  },
  "FUN_000e4ed0": {
   "agent": "opencode-m8a",
@@ -29152,18 +29178,18 @@
   "ts": 1798604512.47024
  },
  "FUN_000e4faa": {
-  "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:48:31+00:00",
-  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798602085.2204423
+  "ts": 1798608382.447124
  },
  "FUN_000e50e8": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.4470923
  },
  "FUN_000e529e": {
   "agent": "opencode-m14d",
@@ -29189,11 +29215,11 @@
   "ts": 1798604391.222086
  },
  "FUN_000e59e2": {
-  "agent": "opencode-m14b",
-  "heartbeat": "2026-12-29T23:54:13",
-  "phase": "m14b real-C wave done: 54 fns converted (batch-5: +6 naked-C hybrids in mcu_nat_040.c), full build+check 040.c/r32.c all MATCHED",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798606453.4970345
+  "ts": 1798608382.4469836
  },
  "FUN_000e5a3e": {
   "agent": "opencode-m13e",
@@ -29203,11 +29229,11 @@
   "ts": 1798602085.2204442
  },
  "FUN_000e5a8c": {
-  "agent": "opencode-m12c",
-  "heartbeat": "2026-12-29T21:35:06",
-  "phase": "m12c real-C wave done: 19791 MATCHED (PIN/POOL pinned C bodies + 4 hole-fills)",
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798596995.560115
+  "ts": 1798608382.446975
  },
  "FUN_000e5bb8": {
   "agent": "opencode-m14e",
@@ -39621,5 +39647,12 @@
   "file": "r09",
   "status": "real-C m14e converted (iso-verified 353/353)",
   "ts": "2026-12-29T23:21:45"
+ },
+ "FUN_000d96a4": {
+  "agent": "opencode-m15c",
+  "session": "mcu1",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "ts": 1798608382.4470599,
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)"
  }
 }
