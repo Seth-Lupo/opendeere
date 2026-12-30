@@ -24807,14 +24807,10 @@
  },
  "FUN_000bd2fe": {
   "agent": "opencode-m14c",
-  "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:55:26+00:00",
-  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
-  "ts": 1798599019.9852586,
-  "wave": "m12b",
-  "status": "MATCHED",
-  "note": "m14c real-C (naked->noinline+C, __builtin_unreachable tail)"
+  "phase": "m14c real-C batch1 (naked->noinline)",
+  "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
+  "status": "MATCHED"
  },
  "FUN_000bd3c4": {
   "agent": "opencode-m12e",
@@ -24936,14 +24932,10 @@
  },
  "FUN_000bdd86": {
   "agent": "opencode-m14c",
-  "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:55:26+00:00",
-  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
-  "ts": 1798599019.9852586,
-  "wave": "m12b",
-  "status": "MATCHED",
-  "note": "m14c real-C (naked->noinline+C, __builtin_unreachable tail)"
+  "phase": "m14c real-C batch1 (naked->noinline)",
+  "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
+  "status": "MATCHED"
  },
  "FUN_000be0d4": {
   "agent": "opencode-m11b",
@@ -25605,14 +25597,10 @@
  },
  "FUN_000c305a": {
   "agent": "opencode-m14c",
-  "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:55:26+00:00",
-  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
-  "ts": 1798599019.9852586,
-  "wave": "m12b",
-  "status": "MATCHED",
-  "note": "m14c real-C (naked->noinline+C, __builtin_unreachable tail)"
+  "phase": "m14c real-C batch1 (naked->noinline)",
+  "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
+  "status": "MATCHED"
  },
  "FUN_000c309a": {
   "agent": "opencode-m11b",
@@ -25772,14 +25760,10 @@
  },
  "FUN_000c3d92": {
   "agent": "opencode-m14c",
-  "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:55:26+00:00",
-  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
-  "ts": 1798599019.9852586,
-  "wave": "m12b",
-  "status": "MATCHED",
-  "note": "m14c real-C (naked->noinline+C, __builtin_unreachable tail)"
+  "phase": "m14c real-C batch1 (naked->noinline)",
+  "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
+  "status": "MATCHED"
  },
  "FUN_000c3dfa": {
   "agent": "opencode-m9e",
@@ -26145,14 +26129,10 @@
  },
  "FUN_000c7aa8": {
   "agent": "opencode-m14c",
-  "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:55:26+00:00",
-  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
-  "ts": 1798599019.9852586,
-  "wave": "m12b",
-  "status": "MATCHED",
-  "note": "m14c real-C (naked->noinline+C, __builtin_unreachable tail)"
+  "phase": "m14c real-C batch1 (naked->noinline)",
+  "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
+  "status": "MATCHED"
  },
  "FUN_000c7b1a": {
   "agent": "opencode-m11b",
@@ -26164,14 +26144,10 @@
  },
  "FUN_000c7bde": {
   "agent": "opencode-m14c",
-  "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:55:26+00:00",
-  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
-  "ts": 1798599019.9852586,
-  "wave": "m12b",
-  "status": "MATCHED",
-  "note": "m14c real-C (naked->noinline+C, __builtin_unreachable tail)"
+  "phase": "m14c real-C batch1 (naked->noinline)",
+  "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
+  "status": "MATCHED"
  },
  "FUN_000c7e2c": {
   "agent": "opencode-m11b",
@@ -26183,14 +26159,10 @@
  },
  "FUN_000c7f66": {
   "agent": "opencode-m14c",
-  "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:55:26+00:00",
-  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
-  "ts": 1798599019.9852586,
-  "wave": "m12b",
-  "status": "MATCHED",
-  "note": "m14c real-C (naked->noinline+C, __builtin_unreachable tail)"
+  "phase": "m14c real-C batch1 (naked->noinline)",
+  "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
+  "status": "MATCHED"
  },
  "FUN_000c7fc0": {
   "agent": "opencode-m11b",
@@ -26210,47 +26182,31 @@
  },
  "FUN_000c8100": {
   "agent": "opencode-m14c",
-  "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:55:26+00:00",
-  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
-  "ts": 1798599019.9852586,
-  "wave": "m12b",
-  "status": "MATCHED",
-  "note": "m14c real-C (naked->noinline+C, __builtin_unreachable tail)"
+  "phase": "m14c real-C batch1 (naked->noinline)",
+  "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
+  "status": "MATCHED"
  },
  "FUN_000c816e": {
   "agent": "opencode-m14c",
-  "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:55:26+00:00",
-  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
-  "ts": 1798599019.9852586,
-  "wave": "m12b",
-  "status": "MATCHED",
-  "note": "m14c real-C (naked->noinline+C, __builtin_unreachable tail)"
+  "phase": "m14c real-C batch1 (naked->noinline)",
+  "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
+  "status": "MATCHED"
  },
  "FUN_000c824c": {
   "agent": "opencode-m14c",
-  "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:55:26+00:00",
-  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
-  "ts": 1798599019.9852586,
-  "wave": "m12b",
-  "status": "MATCHED",
-  "note": "m14c real-C (naked->noinline+C, __builtin_unreachable tail)"
+  "phase": "m14c real-C batch1 (naked->noinline)",
+  "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
+  "status": "MATCHED"
  },
  "FUN_000c82fa": {
   "agent": "opencode-m14c",
-  "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:55:26+00:00",
-  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
-  "ts": 1798599019.9852586,
-  "wave": "m12b",
-  "status": "MATCHED",
-  "note": "m14c real-C (naked->noinline+C, __builtin_unreachable tail)"
+  "phase": "m14c real-C batch1 (naked->noinline)",
+  "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
+  "status": "MATCHED"
  },
  "FUN_000c8320": {
   "agent": "opencode-m8e",
@@ -26275,14 +26231,10 @@
  },
  "FUN_000c8ae0": {
   "agent": "opencode-m14c",
-  "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:55:26+00:00",
-  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
-  "ts": 1798599019.9852586,
-  "wave": "m12b",
-  "status": "MATCHED",
-  "note": "m14c real-C (naked->noinline+C, __builtin_unreachable tail)"
+  "phase": "m14c real-C batch1 (naked->noinline)",
+  "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
+  "status": "MATCHED"
  },
  "FUN_000c8c54": {
   "agent": "opencode-m8e",
@@ -26723,14 +26675,10 @@
  },
  "FUN_000cc3ee": {
   "agent": "opencode-m14c",
-  "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:55:26+00:00",
-  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
-  "ts": 1798599019.9852586,
-  "wave": "m12b",
-  "status": "MATCHED",
-  "note": "m14c real-C (naked->noinline+C, __builtin_unreachable tail)"
+  "phase": "m14c real-C batch1 (naked->noinline)",
+  "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
+  "status": "MATCHED"
  },
  "FUN_000cc4c6": {
   "agent": "opencode-m8e",
@@ -39425,5 +39373,5 @@
   "phase": "nat wave m9d: converted (verified standalone)",
   "session": "mcu1",
   "ts": 1798588019.4270465
- },
- "functions": 
+ }
+}
