@@ -29888,7 +29888,7 @@
   "ts": 1798609172.910004
  },
  "FUN_000e9ea6": {
-  "agent": "opencode-m15a",
+  "agent": "opencode-m17b",
   "heartbeat": "2026-12-30T05:49:18.016355+00:00",
   "phase": "m15a natural C (kNR) applied, 19791/19791 MATCHED",
   "session": "mcu1",

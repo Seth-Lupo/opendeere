@@ -227,16 +227,16 @@ __attribute__((noinline)) void FUN_000e70da(void) {
     __builtin_unreachable();
 }
 
-__attribute__((naked)) void FUN_000e9ea6(void) {
+/* FUN_000e9ea6 (wave m17b): pop {r4, pc}; movs r3..r0; bl FUN_000a5fdc; movs r0, #0; b */
+__attribute__((noinline)) void FUN_000e9ea6(void) {
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
-    extern uint32_t od_c_a5fdc() __asm__("FUN_000a5fdc"); EPILOGUE("pop {r4, pc}");
+    EPILOGUE("pop {r4, pc}");
     register uint32_t v1 = PIN("r3", 0x1u);
     register uint32_t v2 = PIN("r2", 0x2u);
     register uint32_t v3 = PIN("r1", 0x0u);
     register uint32_t v4 = PIN("r0", 0x1au);
-    uint32_t v5 = od_c_a5fdc();
-    register uint32_t v6 = PIN("r0", v5);
-    register uint32_t v7 = PIN("r0", 0x0u); EPILOGUE("b .+-0x10");
+    uint32_t v5 = CALL0(FUN_000a5fdc); (void)v5;
+    EPILOGUE("movs r0, #0; b .+-0x10"); __builtin_unreachable();
 
 }
 __attribute__((noinline)) void FUN_000eb478(void) {
