@@ -101,7 +101,11 @@ fi
 
 # gap-fill layout: regenerate link.ld from the objects just compiled (the pre-compile run
 # in build.sh only sees the previous build's objects, which are often stale in a shared tree)
-_gp="${B:-.}/../../../tools/gapfill/gap_place.py"; [ -f "$_gp" ] && ISO="${ISO:-$(cd "${B:-.}/../../.." && pwd)}" PYTHONPATH=/tmp/opencode/py python3 "$_gp" >/dev/null 2>&1
+_gp="${B:-.}/../../../tools/gapfill/gap_place.py"
+if [ -f "$_gp" ]; then
+  ISO="${ISO:-$(cd "${B:-.}/../../.." && pwd)}" PYTHONPATH=/tmp/opencode/py python3 "$_gp" > "$B/gap_place_prelink.log" 2>&1 \
+    || { echo "gap_place (pre-link) failed, see $B/gap_place_prelink.log" >&2; exit 1; }
+fi
 "$CC" $LDFLAGS -o "$OUT/out.elf" "${OBJS[@]}"
 arm-none-eabi-objcopy -O binary --gap-fill=0xff "$OUT/out.elf" "$B/out.raw.bin"
 # objcopy -O binary starts at the lowest section LMA, not at the first PT_LOAD
