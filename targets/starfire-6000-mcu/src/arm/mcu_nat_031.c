@@ -3066,9 +3066,9 @@ __attribute__((noinline)) void FUN_000f273c(void)
     register uint32_t a = POOL("r1", "ldrb.w r1, [sp, #5]");
     (void)a;
     POOL("r0", "mov.w r0, #0x188");
-    uint32_t FUN_00098ad4(); uint32_t FUN_00099d9a();
+    uint32_t FUN_00098ad4();
     CALL0(FUN_00098ad4);
-    register uint32_t c = CALL0(FUN_00099d9a);
+    register uint32_t c = CALL0R("0xf7a7fb27");
     (void)c;
     EPILOGUE("cbz r0, .+0x1c");
     UNR;
