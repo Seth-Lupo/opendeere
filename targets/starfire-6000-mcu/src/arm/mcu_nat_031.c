@@ -3060,15 +3060,18 @@ __attribute__((noinline)) void FUN_000f2620(void)
 
 /* 0x080f273c (18 bytes): ldrb.w r1, [sp, #5]; mov.w r0, #0x188; bl #0x98ad4; bl #0x99d9a; cbz r0, #0xf2768 */
 
-__attribute__((naked)) void FUN_000f273c(void)
+__attribute__((noinline)) void FUN_000f273c(void)
 {
-    __asm volatile(
-        "ldrb.w r1, [sp, #5]\n"
-        "mov.w r0, #0x188\n"
-        "bl FUN_00098ad4\n"
-        ".inst.w 0xf7a7fb27\n"
-        "cbz r0, .+0x1c\n"
-    );
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
+    register uint32_t a = POOL("r1", "ldrb.w r1, [sp, #5]");
+    (void)a;
+    POOL("r0", "mov.w r0, #0x188");
+    uint32_t FUN_00098ad4(); uint32_t FUN_00099d9a();
+    CALL0(FUN_00098ad4);
+    register uint32_t c = CALL0(FUN_00099d9a);
+    (void)c;
+    EPILOGUE("cbz r0, .+0x1c");
+    UNR;
 }
 
 /* 0x080f2810 (6 bytes): ldrb.w r0, [sp, #0x20]; cbnz r0, #0xf2862 */
@@ -10982,15 +10985,16 @@ __attribute__((noinline)) void FUN_001149da(void)
 
 /* 0x0811509a (14 bytes): mov.w r0, #-0x80000000; ldr r1, [pc, #0x110]; str r0, [r1]; bl #0x1704a; cbnz r0, #0x1150b4 */
 
-__attribute__((naked)) void FUN_0011509a(void)
+__attribute__((noinline)) void FUN_0011509a(void)
 {
-    __asm volatile(
-        "mov.w r0, #-0x80000000\n"
-        "ldr r1, [pc, #0x110]\n"
-        "str r0, [r1]\n"
-        "bl FUN_0001704a\n"
-        "cbnz r0, .+0xe\n"
-    );
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
+    register uint32_t z = PIN("r0", 0x80000000u);
+    *(volatile uint32_t *)POOL("r1", "ldr r1, [pc, #0x110]") = z;
+    uint32_t FUN_0001704a();
+    register uint32_t c = CALL0(FUN_0001704a);
+    (void)c;
+    EPILOGUE("cbnz r0, .+0xe");
+    UNR;
 }
 
 /* 0x081151da (536 bytes): mov.w r0, #-0x80000000; ldr r1, [pc, #0x23c]; str r0, [r1]; ldr r0, [pc, #0x23c]; vldr s0, [r0, #0xc]; vmov.f32 s1, #1.000000e+01; vmul.f32 s0, s0, s1; vcvt.u32.f32 s0, s0; vmov r0, s0; uxth r7, r0; mov r4, r7; ldr r0, [pc, #0x224]; vldr s0, [r0, #4]; vmov.f32 s1, #5.000000e-01; vadd.f32 s0, s0, s1; vcvt.u32.f32 s0, s0; vmov r0, s0; ubfx r7, r0, #0, #0xf; orr.w r4, r4, r7, lsl #16; ldr r0, [pc, #0x200]; ldr r0, [r0]; orrs r4, r0; mov r1, r4; movs r0, #0x3b; bl #0x98ad4; ldr r0, [pc, #0x1f4]; vldr s0, [r0, #0x10]; vmov.f32 s1, #1.000000e+01; vmul.f32 s0, s0, s1; vcvt.u32.f32 s0, s0; vmov r0, s0; uxth r7, r0; mov r4, r7; ldr r0, [pc, #0x1dc]; vldr s0, [r0, #0x14]; vmov.f32 s1, #1.000000e+01; vmul.f32 s0, s0, s1; vcvt.u32.f32 s0, s0; vmov r0, s0; ubfx r7, r0, #0, #0xf; orr.w r4, r4, r7, lsl #16; ldr r0, [pc, #0x1b8]; ldr r0, [r0]; orrs r4, r0; mov r1, r4; movs r0, #0x3c; bl #0x98ad4; ldr r0, [pc, #0x1b0]; ldrb.w r4, [r0, #0x40]; ldrb.w r0, [r0, #0x42]; mov.w r1, #0xff00; and.w r0, r1, r0, lsl #8; orrs r4, r0; ldr r0, [pc, #0x19c]; ldrb.w r0, [r0, #0x41]; lsls r1, r1, #8; and.w r0, r1, r0, lsl #16; orrs r4, r0; ldr r0, [pc, #0x188]; ldr r0, [r0]; orrs r4, r0; mov r1, r4; movs r0, #0x3a; bl #0x98ad4; ldr r0, [pc, #0x188]; ldrb r0, [r0]; cmp r0, #9; bhs #0x1152e4; tbb [pc, r0]; lsls r3, r1, #0x14; lsrs r0, r1, #0x18; asrs r1, r2, #0x10; subs r7, r2, r0; movs r6, r3; movs r6, #0xa; ldr r5, [pc, #0x174]; b #0x1152ec; movs r6, #0xc; ldr r5, [pc, #0x170]; b #0x1152ec; movs r6, #0xa; ldr r5, [pc, #0x170]; b #0x1152ec; movs r6, #0xa; ldr r5, [pc, #0x16c]; b #0x1152ec; movs r6, #0xa; ldr r5, [pc, #0x16c]; b #0x1152ec; movs r6, #0xa; ldr r5, [pc, #0x168]; b #0x1152ec; movs r6, #0xa; ldr r5, [pc, #0x168]; b #0x1152ec; movs r6, #0xa; ldr r5, [pc, #0x164]; b #0x1152ec; nop ; movs r6, #0xa; ldr r5, [pc, #0x148]; nop ; nop ; mov.w sb, #0; ldr r0, [pc, #0x158]; ldrb r0, [r0]; lsl.w r8, r0, #0x18; ldr r0, [pc, #0x12c]; ldrb r0, [r0]; cmp r0, #1; bne #0x115308; orr r8, r8, #0x80000000; b #0x11530c; bic r8, r8, #0x80000000; mov.w sl, #0; b #0x1153e8; ldr r0, [r5]; str r0, [sp]; ldr r0, [r5, #4]; str r0, [sp, #4]; ldrh r0, [r5, #8]; strh.w r0, [sp, #8]; ldrb.w r0, [sp]; cbnz r0, #0x115328; b #0x1153de; mov r4, r8; ldrb.w r0, [sp]; mov.w r1, #0xff0000; and.w r0, r1, r0, lsl #16; add r4, r0; ldrh.w r0, [sp, #4]; mov.w r1, #0xfe00; and.w r0, r1, r0, lsl #9; add r4, r0; ldrh.w r0, [sp, #2]; ubfx r0, r0, #0, #9; add r4, r0; lsl.w r1, sb, #1; ldr r2, [pc, #0xf8]; ldrh.w r1, [r2, r1, lsl #2]; uxth r0, r1; mov r1, r4; bl #0x98ad4; and r4, r4, #0xff000000; ldrh.w r0, [sp, #6]; movs r1, #0xa; sdiv r0, r0, r1; mov.w r1, #0xff0000; and.w r0, r1, r0, lsl #16; add r4, r0; ldrb.w r0, [sp]; cmp r0, #0x78; blt #0x115390; ldrb.w r0, [sp]; cmp r0, #0x8a; bgt #0x115390; add.w r4, r4, #0xff00; b #0x1153a4; ldrh.w r0, [sp, #8]; movs r1, #0xa; sdiv r0, r0, r1; mov.w r1, #0xff00; and.w r0, r1, r0, lsl #8; add r4, r0; ldrb.w r0, [sp, #1]; add r4, r0; lsl.w r1, sb, #1; adds r1, r1, #1; ldr r2, [pc, #0x9c]; ldrh.w r1, [r2, r1, lsl #2]; uxth r0, r1; mov r1, r4; bl #0x98ad4; add.w r0, sb, #1; and sb, r0, #0xff; ldr r0, [pc, #0x84]; ldrb r0, [r0]; adds r0, r0, #1; ldr r1, [pc, #0x7c]; strb r0, [r1]; mov r0, r1; ldrb r0, [r0]; cmp r0, #0x80; blt #0x1153dc; movs r0, #0; strb r0, [r1]; nop ; add.w r0, sl, #1; and sl, r0, #0xff; add r5, r6; cmp.w sl, #0xc; blt #0x115312; pop.w {r1, r2, r3, r4, r5, r6, r7, r8, sb, sl, fp, pc} */
@@ -14408,57 +14412,52 @@ __attribute__((naked)) void FUN_0014eefc(void)
 
 /* 0x0814f062 (10 bytes): movw ip, #0x781; movt ip, #0x807; bx ip */
 
-__attribute__((naked)) void FUN_0014f062(void)
+__attribute__((noinline)) void FUN_0014f062(void)
 {
-    __asm volatile(
-        "movw ip, #0x781\n"
-        "movt ip, #0x807\n"
-        "bx ip\n"
-    );
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
+    POOL("ip", "movw ip, #0x781\n\tmovt ip, #0x807");
+    EPILOGUE("bx ip");
+    UNR;
 }
 
 /* 0x0814f0f8 (10 bytes): movw ip, #0x2a21; movt ip, #0x80c; bx ip */
 
-__attribute__((naked)) void FUN_0014f0f8(void)
+__attribute__((noinline)) void FUN_0014f0f8(void)
 {
-    __asm volatile(
-        "movw ip, #0x2a21\n"
-        "movt ip, #0x80c\n"
-        "bx ip\n"
-    );
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
+    POOL("ip", "movw ip, #0x2a21\n\tmovt ip, #0x80c");
+    EPILOGUE("bx ip");
+    UNR;
 }
 
 /* 0x0814f116 (10 bytes): movw ip, #0xb0a9; movt ip, #0x811; bx ip */
 
-__attribute__((naked)) void FUN_0014f116(void)
+__attribute__((noinline)) void FUN_0014f116(void)
 {
-    __asm volatile(
-        "movw ip, #0xb0a9\n"
-        "movt ip, #0x811\n"
-        "bx ip\n"
-    );
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
+    POOL("ip", "movw ip, #0xb0a9\n\tmovt ip, #0x811");
+    EPILOGUE("bx ip");
+    UNR;
 }
 
 /* 0x0814f15c (10 bytes): movw ip, #0xc181; movt ip, #0x80a; bx ip */
 
-__attribute__((naked)) void FUN_0014f15c(void)
+__attribute__((noinline)) void FUN_0014f15c(void)
 {
-    __asm volatile(
-        "movw ip, #0xc181\n"
-        "movt ip, #0x80a\n"
-        "bx ip\n"
-    );
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
+    POOL("ip", "movw ip, #0xc181\n\tmovt ip, #0x80a");
+    EPILOGUE("bx ip");
+    UNR;
 }
 
 /* 0x0814f1a2 (10 bytes): movw ip, #0x4f05; movt ip, #0x80d; bx ip */
 
-__attribute__((naked)) void FUN_0014f1a2(void)
+__attribute__((noinline)) void FUN_0014f1a2(void)
 {
-    __asm volatile(
-        "movw ip, #0x4f05\n"
-        "movt ip, #0x80d\n"
-        "bx ip\n"
-    );
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
+    POOL("ip", "movw ip, #0x4f05\n\tmovt ip, #0x80d");
+    EPILOGUE("bx ip");
+    UNR;
 }
 
 /* 0x0814f1d6 (20 bytes): ldr.w ip, [r1, #0x40]; ldr r7, [r4]; subs.w r2, ip, r7; movw r7, #0x3fff; add r2, r7; bfc r2, #0, #0xe */
