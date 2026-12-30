@@ -202,7 +202,8 @@ __attribute__((noinline)) void FUN_0020110c(uint32_t a0, uint32_t a1, uint32_t a
 /* movs r0, #0xe4; ldrb r5, [r5, r0]; adds r0, r3, #4; pop {r0, r6, pc} */
 __attribute__((noinline)) void FUN_0020bc28(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3) { volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p; register uint32_t v0_1 = PIN("r0", (228u)); od_r5 = *(volatile uint8_t *)(od_r5 + (v0_1)); register uint32_t v0_3 = PIN("r0", (a3 + (4u))); EPILOGUE("pop {r0, r6, pc}"); __builtin_unreachable(); }
 
-__attribute__((naked)) void FUN_000e6364(void) {
+__attribute__((noinline)) void FUN_000e6364(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
     register uint32_t v1 = PIN("r1", 0x0u); *(uint8_t *)(od_r4 + 0x6) = v1;
     register uint32_t v2 = POOL("r0", "ldr r0, [pc, #0x114]");
@@ -210,15 +211,22 @@ __attribute__((naked)) void FUN_000e6364(void) {
     register uint32_t v4 = POOL("r0", "ldr r0, [pc, #0x13c]");
     register uint32_t v5 = PIN("r0", *(uint8_t *)(v4 + 0x1)); EPILOGUE("cbz r0, .+0x80");
 
+
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000e70da(void) {
+
+__attribute__((noinline)) void FUN_000e70da(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
     register uint32_t v1 = PIN("r0", 0xau);
     od_r4 = (uint8_t)v1;
     register uint32_t v2 = PIN("r0", 0x0u);
     register uint32_t v3 = POOL("r1", "ldr r1, [pc, #0x130]"); *(uint32_t *)(v3 + 0x0) = v2; EPILOGUE("cbz r7, .+0xc");
 
+
+    __builtin_unreachable();
 }
+
 __attribute__((naked)) void FUN_000e9ea6(void) {
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
     extern uint32_t od_c_a5fdc() __asm__("FUN_000a5fdc"); EPILOGUE("pop {r4, pc}");
@@ -231,77 +239,88 @@ __attribute__((naked)) void FUN_000e9ea6(void) {
     register uint32_t v7 = PIN("r0", 0x0u); EPILOGUE("b .+-0x10");
 
 }
-__attribute__((naked)) void FUN_000eb478(void) {
+__attribute__((noinline)) void FUN_000eb478(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
-    extern uint32_t od_c_ac180() __asm__("FUN_000ac180");
-    extern uint32_t od_c_ac1ac() __asm__("FUN_000ac1ac");
     register uint32_t v1 = POOL("r1", "adr r1, .+0x3a0");
     register uint32_t v2 = PIN("r0", (od_r4 + 0x2u));
-    uint32_t v3 = od_c_ac180();
+    uint32_t v3 = CALL0(FUN_000ac180);
     register uint32_t v4 = PIN("r0", v3);
     register uint32_t v5 = PIN("r0", (od_r4 + 0x2u));
-    uint32_t v6 = od_c_ac1ac();
+    uint32_t v6 = CALL0(FUN_000ac1ac);
     register uint32_t v7 = PIN("r0", v6); *(uint16_t *)(od_r4 + 0x0) = v7;
     register uint32_t v8 = PIN("r0", 0xffffffffu); EPILOGUE("pop {r4, r5, r6, pc}");
 
+
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000eb4dc(void) {
+
+__attribute__((noinline)) void FUN_000eb4dc(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
-    extern uint32_t od_c_ac180() __asm__("FUN_000ac180");
-    extern uint32_t od_c_ac1ac() __asm__("FUN_000ac1ac");
     register uint32_t v1 = POOL("r1", "adr r1, .+0x33c");
     register uint32_t v2 = PIN("r0", (od_r4 + 0x2u));
-    uint32_t v3 = od_c_ac180();
+    uint32_t v3 = CALL0(FUN_000ac180);
     register uint32_t v4 = PIN("r0", v3);
     register uint32_t v5 = PIN("r0", (od_r4 + 0x2u));
-    uint32_t v6 = od_c_ac1ac();
+    uint32_t v6 = CALL0(FUN_000ac1ac);
     register uint32_t v7 = PIN("r0", v6); *(uint16_t *)(od_r4 + 0x0) = v7;
     register uint32_t v8 = PIN("r0", 0xffffffffu); EPILOGUE("pop {r4, r5, r6, pc}");
 
+
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000eb540(void) {
+
+__attribute__((noinline)) void FUN_000eb540(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
-    extern uint32_t od_c_ac180() __asm__("FUN_000ac180");
-    extern uint32_t od_c_ac1ac() __asm__("FUN_000ac1ac");
     register uint32_t v1 = POOL("r1", "adr r1, .+0x2d8");
     register uint32_t v2 = PIN("r0", (od_r4 + 0x2u));
-    uint32_t v3 = od_c_ac180();
+    uint32_t v3 = CALL0(FUN_000ac180);
     register uint32_t v4 = PIN("r0", v3);
     register uint32_t v5 = PIN("r0", (od_r4 + 0x2u));
-    uint32_t v6 = od_c_ac1ac();
+    uint32_t v6 = CALL0(FUN_000ac1ac);
     register uint32_t v7 = PIN("r0", v6); *(uint16_t *)(od_r4 + 0x0) = v7;
     register uint32_t v8 = PIN("r0", 0xffffffffu); EPILOGUE("pop {r4, r5, r6, pc}");
 
+
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000eb5a4(void) {
+
+__attribute__((noinline)) void FUN_000eb5a4(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
-    extern uint32_t od_c_ac180() __asm__("FUN_000ac180");
-    extern uint32_t od_c_ac1ac() __asm__("FUN_000ac1ac");
     register uint32_t v1 = POOL("r1", "adr r1, .+0x274");
     register uint32_t v2 = PIN("r0", (od_r4 + 0x2u));
-    uint32_t v3 = od_c_ac180();
+    uint32_t v3 = CALL0(FUN_000ac180);
     register uint32_t v4 = PIN("r0", v3);
     register uint32_t v5 = PIN("r0", (od_r4 + 0x2u));
-    uint32_t v6 = od_c_ac1ac();
+    uint32_t v6 = CALL0(FUN_000ac1ac);
     register uint32_t v7 = PIN("r0", v6); *(uint16_t *)(od_r4 + 0x0) = v7;
     register uint32_t v8 = PIN("r0", 0xffffffffu); EPILOGUE("pop {r4, r5, r6, pc}");
 
+
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000eb608(void) {
+
+__attribute__((noinline)) void FUN_000eb608(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
-    extern uint32_t od_c_ac180() __asm__("FUN_000ac180");
-    extern uint32_t od_c_ac1ac() __asm__("FUN_000ac1ac");
     register uint32_t v1 = POOL("r1", "adr r1, .+0x210");
     register uint32_t v2 = PIN("r0", (od_r4 + 0x2u));
-    uint32_t v3 = od_c_ac180();
+    uint32_t v3 = CALL0(FUN_000ac180);
     register uint32_t v4 = PIN("r0", v3);
     register uint32_t v5 = PIN("r0", (od_r4 + 0x2u));
-    uint32_t v6 = od_c_ac1ac();
+    uint32_t v6 = CALL0(FUN_000ac1ac);
     register uint32_t v7 = PIN("r0", v6); *(uint16_t *)(od_r4 + 0x0) = v7;
     register uint32_t v8 = PIN("r0", 0xffffffffu); EPILOGUE("pop {r4, r5, r6, pc}");
 
+
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000eed36(void) {
+
+__attribute__((noinline)) void FUN_000eed36(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
     register uint32_t v1 = PIN("r0", (od_r4 + (od_r4 << 1)));
     register uint32_t v2 = PIN("r1", (v1 + (od_r4 << 3)));
@@ -309,83 +328,112 @@ __attribute__((naked)) void FUN_000eed36(void) {
     register uint32_t v4 = PIN("r0", (v3 + (v2 << 2)));
     register uint32_t v5 = PIN("r0", *(uint8_t *)(v4 + 0x4)); EPILOGUE("cbz r0, .+0x32");
 
+
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000ef052(void) {
+
+__attribute__((noinline)) void FUN_000ef052(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
     register uint32_t v1 = PIN("r0", (od_r4 + (od_r4 << 1)));
     register uint32_t v2 = POOL("r1", "ldr r1, [pc, #0x330]");
     od_r5 = *(uint32_t *)(v2 + (v1 << 2)); EPILOGUE("cbz r5, .+0x12");
 
+
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000f2114(void) {
+
+__attribute__((noinline)) void FUN_000f2114(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
-    extern uint32_t od_c_96966() __asm__("FUN_00096966");
     register uint32_t v1 = POOL("r0", "ldr r0, [pc, #0x374]");
     register uint32_t v2 = PIN("r1", *(uint16_t *)(v1 + (od_r4 << 1)));
     register uint32_t v3 = PIN("r0", od_r5);
-    uint32_t v4 = od_c_96966(v3, v2);
+    uint32_t v4 = CALL2(FUN_00096966, v3, v2);
     register uint32_t v5 = PIN("r0", v4); EPILOGUE("cbz r4, .+0x6");
 
+
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000f612c(void) {
+
+__attribute__((noinline)) void FUN_000f612c(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p; EPILOGUE("pop.w {r3, r4, r5, r6, r7, r8, sb, sl, fp, pc}");
     register uint32_t v1 = PIN("r0", *(uint8_t *)(od_r4 + 0x0)); EPILOGUE("b .+-0x6");
     register uint32_t v2 = PIN("r0", *(uint8_t *)(od_r4 + 0x0)); EPILOGUE("b .+-0xa");
 
+
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000f6292(void) {
+
+__attribute__((noinline)) void FUN_000f6292(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
-    extern uint32_t od_c_d5154() __asm__("FUN_000d5154");
     register uint32_t v1 = PIN("r1", 0x1u);
     register uint32_t v2 = POOL("r0", "ldr r0, [pc, #0x3b4]");
-    uint32_t v3 = od_c_d5154(v2, v1);
+    uint32_t v3 = CALL2(FUN_000d5154, v2, v1);
     register uint32_t v4 = PIN("r0", v3);
     od_r4 = v4;
     register uint32_t v5 = PIN("r0", od_r4); EPILOGUE("pop {r4, r5, r6, pc}");
 
+
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000f79a6(void) {
+
+__attribute__((noinline)) void FUN_000f79a6(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
-    extern uint32_t od_c_abd12() __asm__("FUN_000abd12");
     register uint32_t v1 = PIN("r3", 0x0u);
     register uint32_t v2 = PIN("r2", 0xffu);
     register uint32_t v3 = PIN("r1", v1);
     register uint32_t v4 = PIN("r0", od_r5);
-    uint32_t v5 = od_c_abd12();
+    uint32_t v5 = CALL0(FUN_000abd12);
     register uint32_t v6 = PIN("r0", v5); EPILOGUE("cbz r0, .+0x30");
 
+
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000f7b46(void) {
+
+__attribute__((noinline)) void FUN_000f7b46(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
-    extern uint32_t od_c_107fe8() __asm__("FUN_00107fe8");
     register uint32_t v1 = POOL("r1", "adr r1, .+0x1cc");
     register uint32_t v2 = PIN("r0", od_r7);
-    uint32_t v3 = od_c_107fe8(v2, v1);
+    uint32_t v3 = CALL2(FUN_00107fe8, v2, v1);
     register uint32_t v4 = PIN("r0", v3);
     register uint32_t v5 = PIN("r0", od_r5); EPILOGUE("add sp, #0x4c"); EPILOGUE("pop {r4, r5, r6, r7, pc}");
 
+
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000f8716(void) {
+
+__attribute__((noinline)) void FUN_000f8716(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
-    extern uint32_t od_c_96966() __asm__("FUN_00096966");
     register uint32_t v1 = POOL("r0", "ldr r0, [pc, #0xa0]");
     register uint32_t v2 = PIN("r1", *(uint16_t *)(v1 + 0xa));
     register uint32_t v3 = PIN("r0", 0x54u);
-    uint32_t v4 = od_c_96966(v3, v2);
+    uint32_t v4 = CALL2(FUN_00096966, v3, v2);
     register uint32_t v5 = PIN("r0", v4);
     register uint32_t v6 = PIN("r0", *(uint8_t *)(od_r4 + 0x6)); EPILOGUE("cbz r0, .+0x3e");
 
+
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000f8f5c(void) {
+
+__attribute__((noinline)) void FUN_000f8f5c(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
-    extern uint32_t od_c_f8f10() __asm__("FUN_000f8f10");
-    uint32_t v1 = od_c_f8f10();
+    uint32_t v1 = CALL0(FUN_000f8f10);
     register uint32_t v2 = PIN("r0", v1);
     register uint32_t v3 = PIN("r0", 0x1u);
     register uint32_t v4 = POOL("r1", "ldr r1, [pc, #0x1c8]"); *(uint8_t *)(v4 + 0x0) = v3;
     register uint32_t v5 = PIN("r0", od_r5); EPILOGUE("pop.w {r4, r5, r6, r7, r8, pc}");
 
+
+    __builtin_unreachable();
 }
+
 __attribute__((noinline)) void FUN_000fa83e(void) {
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
     register uint32_t v1 = PIN("r0", 0x0u);
@@ -410,61 +458,74 @@ __attribute__((noinline)) void FUN_000fc234(void) {
     __builtin_unreachable();
 
 }
-__attribute__((naked)) void FUN_0010119c(void) {
+__attribute__((noinline)) void FUN_0010119c(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
-    extern uint32_t od_c_99f1a() __asm__("FUN_00099f1a");
-    extern uint32_t od_c_99fc4() __asm__("FUN_00099fc4");
-    extern uint32_t od_c_a4f7e() __asm__("FUN_000a4f7e");
     register uint32_t v1 = PIN("r0", od_r5);
-    uint32_t v2 = od_c_99f1a(v1);
+    uint32_t v2 = CALL1(FUN_00099f1a, v1);
     register uint32_t v3 = PIN("r0", v2);
     od_r6 = v3;
     register uint32_t v4 = PIN("r0", od_r6);
-    uint32_t v5 = od_c_a4f7e(v4);
+    uint32_t v5 = CALL1(FUN_000a4f7e, v4);
     register uint32_t v6 = PIN("r0", v5);
-    uint32_t v7 = od_c_99fc4(v6);
+    uint32_t v7 = CALL1(FUN_00099fc4, v6);
     register uint32_t v8 = PIN("r0", v7); EPILOGUE("cbz r0, .+0x6e");
 
+
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00102364(void) {
+
+__attribute__((noinline)) void FUN_00102364(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
     register uint32_t v1 = PIN("r0", *(uint8_t *)(od_r4 + 0x39)); EPILOGUE("cbnz r0, .+0x38");
 
+
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00102aba(void) {
+
+__attribute__((noinline)) void FUN_00102aba(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
-    extern uint32_t od_c_96966() __asm__("FUN_00096966");
     register uint32_t v1 = POOL("r1", "ldr r1, [pc, #0x94]");
     register uint32_t v2 = PIN("r0", *(uint8_t *)(v1 + (od_r4 << 1)));
     register uint32_t v3 = PIN("r1", 0x158du);
-    uint32_t v4 = od_c_96966(v2, v3);
+    uint32_t v4 = CALL2(FUN_00096966, v2, v3);
     register uint32_t v5 = PIN("r0", v4); EPILOGUE("pop {r4, r5, r6, pc}");
 
+
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00104678(void) {
+
+__attribute__((noinline)) void FUN_00104678(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
-    extern uint32_t od_c_10012c() __asm__("FUN_0010012c");
-    extern uint32_t od_c_1044f2() __asm__("FUN_001044f2");
     register uint32_t v1 = PIN("r3", 0x1u);
     register uint32_t v2 = PIN("r2", od_r5);
     register uint32_t v3 = PIN("r1", 0x28u);
     register uint32_t v4 = PIN("r0", 0x1f68u);
-    uint32_t v5 = od_c_10012c();
+    uint32_t v5 = CALL0(FUN_0010012c);
     register uint32_t v6 = PIN("r0", v5);
-    uint32_t v7 = od_c_1044f2();
+    uint32_t v7 = CALL0(FUN_001044f2);
     register uint32_t v8 = PIN("r0", v7);
     register uint32_t v9 = POOL("r1", "ldr r1, [pc, #0x3ec]"); *(uint8_t *)(v9 + 0x0) = v8; EPILOGUE("pop {r3, r4, r5, pc}");
 
+
+    __builtin_unreachable();
 }
+
 /* FUN_00104e08: bl FUN_000f6268; mov r4, r0; cbz r4, .+0x30 */
-__attribute__((naked)) void FUN_00104e08(void) {
+__attribute__((noinline)) void FUN_00104e08(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
-    extern uint32_t od_c_f6268() __asm__("FUN_000f6268");
-    uint32_t v1 = od_c_f6268();
+    uint32_t v1 = CALL0(FUN_000f6268);
     register uint32_t v2 = PIN("r0", v1);
     od_r4 = v2; EPILOGUE("cbz r4, .+0x30");
 
+
+    __builtin_unreachable();
 }
+
 __attribute__((noinline)) void FUN_00109e6c(void) {
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
     od_r7 = 0x1u;
@@ -474,65 +535,90 @@ __attribute__((noinline)) void FUN_00109e6c(void) {
     __builtin_unreachable();
 
 }
-__attribute__((naked)) void FUN_0010e674(void) {
+__attribute__((noinline)) void FUN_0010e674(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
     register uint32_t v1 = PIN("r0", *(uint8_t *)(od_r4 + 0x9)); EPILOGUE("cbz r0, .+0xc");
 
+
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00114392(void) {
+
+__attribute__((noinline)) void FUN_00114392(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
-    extern uint32_t od_c_a775a() __asm__("FUN_000a775a");
     register uint32_t v1 = PIN("r1", 0xffu);
     register uint32_t v2 = POOL("r0", "ldr r0, [pc, #0xdc]"); *(uint8_t *)(v2 + 0x10a) = v1;
     register uint32_t v3 = PIN("r0", od_r5);
-    uint32_t v4 = od_c_a775a(v3, v1);
+    uint32_t v4 = CALL2(FUN_000a775a, v3, v1);
     register uint32_t v5 = PIN("r0", v4); EPILOGUE("pop {r4, r5, r6, pc}");
 
+
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_001143d2(void) {
+
+__attribute__((noinline)) void FUN_001143d2(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
-    extern uint32_t od_c_a775a() __asm__("FUN_000a775a");
     register uint32_t v1 = PIN("r1", 0xffu);
     register uint32_t v2 = POOL("r0", "ldr r0, [pc, #0x9c]"); *(uint8_t *)(v2 + 0x112) = v1;
     register uint32_t v3 = PIN("r0", od_r5);
-    uint32_t v4 = od_c_a775a(v3, v1);
+    uint32_t v4 = CALL2(FUN_000a775a, v3, v1);
     register uint32_t v5 = PIN("r0", v4); EPILOGUE("pop {r4, r5, r6, pc}");
 
+
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_0011441a(void) {
+
+__attribute__((noinline)) void FUN_0011441a(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
-    extern uint32_t od_c_a775a() __asm__("FUN_000a775a");
     register uint32_t v1 = PIN("r1", 0xffu);
     register uint32_t v2 = POOL("r0", "ldr r0, [pc, #0x54]"); *(uint8_t *)(v2 + 0x11a) = v1;
     register uint32_t v3 = PIN("r0", od_r5);
-    uint32_t v4 = od_c_a775a(v3, v1);
+    uint32_t v4 = CALL2(FUN_000a775a, v3, v1);
     register uint32_t v5 = PIN("r0", v4); EPILOGUE("pop {r4, r5, r6, pc}");
 
+
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00115d6c(void) {
+
+__attribute__((noinline)) void FUN_00115d6c(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
     register uint32_t v1 = POOL("r0", "ldr r0, [pc, #0x340]");
     register uint32_t v2 = PIN("r0", *(uint32_t *)(v1 + (od_r4 << 2))); EPILOGUE("cbz r0, .+0x12");
 
+
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_001190d0(void) {
+
+__attribute__((noinline)) void FUN_001190d0(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
     register uint32_t v1 = PIN("r0", *(uint32_t *)(od_r4 + 0x24));
     register uint32_t v2 = PIN("r0", (v1 + (od_r5 >> 29))); *(uint32_t *)(od_r4 + 0x24) = v2; EPILOGUE("cbz r6, .+0x40");
 
+
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00119ad4(void) {
+
+__attribute__((noinline)) void FUN_00119ad4(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
-    extern uint32_t od_c_5b344() __asm__("FUN_0005b344");
     od_r6 = *(uint32_t *)(od_r4 + 0x20);
     register uint32_t v1 = PIN("r0", *(uint32_t *)(od_r4 + 0x8));
     register uint32_t v2 = PIN("r2", od_r4);
     register uint32_t v3 = POOL("r1", "ldr r1, [pc, #0x2a0]");
-    uint32_t v4 = od_c_5b344();
+    uint32_t v4 = CALL0(FUN_0005b344);
     register uint32_t v5 = PIN("r0", v4); EPILOGUE("cbnz r0, .+0x16");
 
+
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_0011a014(void) {
+
+__attribute__((noinline)) void FUN_0011a014(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
     register uint32_t v1 = PIN("r0", 0x43u); *(uint8_t *)(od_r5 + 0x3) = v1;
     register uint32_t v2 = PIN("r0", 0x42u); *(uint8_t *)(od_r5 + 0x2) = v2;
@@ -540,8 +626,12 @@ __attribute__((naked)) void FUN_0011a014(void) {
     register uint32_t v4 = PIN("r0", 0x55u); *(uint8_t *)(od_r5 + 0x0) = v4;
     register uint32_t v5 = PIN("r0", *(uint32_t *)(od_r6 + 0x34)); EPILOGUE("cbnz r0, .+0x6");
 
+
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_0014d722(void) {
+
+__attribute__((noinline)) void FUN_0014d722(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
     register uint32_t v1 = POOL("r1", "ldr r1, [pc, #0x3f8]");
     register uint32_t v2 = PIN("r0", *(uint32_t *)(od_r4 + 0x0));
@@ -651,10 +741,13 @@ __attribute__((naked)) void FUN_0014d722(void) {
     register uint32_t v106 = PIN("r1", *(uint32_t *)(v105 + 0x0)); *(uint32_t *)(v106 + 0x7c) = v104;
     register uint32_t v107 = POOL("r0", "ldr r0, [pc, #0x300]"); EPILOGUE("ldr.w r0, [r0, #0x20c]");
 
+
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_0014ff7a(void) {
+
+__attribute__((noinline)) void FUN_0014ff7a(void) {
+
     volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
-    extern uint32_t od_c_14eefc() __asm__("FUN_0014eefc");
     register uint32_t v1 = PIN("r0", 0x1f4u);
     register uint32_t v2 = PIN("r0", ((int32_t)od_r4 / (int32_t)v1));
     od_r5 = (v2 + 0x1u);
@@ -666,7 +759,10 @@ __attribute__((naked)) void FUN_0014ff7a(void) {
     register uint32_t v7 = PIN("r1", v6);
     register uint32_t v8 = POOL("r0", "ldr r0, [pc, #0x64]");
     register uint32_t v9 = PIN("r0", *(uint32_t *)(v8 + 0x0));
-    uint32_t v10 = od_c_14eefc();
+    uint32_t v10 = CALL0(FUN_0014eefc);
     register uint32_t v11 = PIN("r0", v10); EPILOGUE("pop.w {r4, r5, r6, r7, r8, pc}");
 
+
+    __builtin_unreachable();
 }
+
