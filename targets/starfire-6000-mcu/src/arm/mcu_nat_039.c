@@ -30,10 +30,15 @@ register uint32_t od_r11 __asm__("r11");
 #define EPILOGUE(s) __asm volatile(s ::: "memory")
 #define NOP(s) __asm volatile(s ::: "memory")
 #define SPLOAD(reg, s) ({ register uint32_t __sp_v __asm__(reg); __asm volatile(s : "=r"(__sp_v)); __sp_v; })
+#define SPSTORE(s, x) __asm volatile(s : : "r"(x) : "memory")
 /* .inst.n pins ARMCC imm3 encodings (subs/adds r0,r0,#1) that gas re-encodes as imm8. */
 #define DEC1(r, x) ({ register uint32_t __d_v __asm__(r); __asm volatile(".inst.n 0x1e40" : "=r"(__d_v) : "0"(x) : "cc"); __d_v; })
 #define INC1(r, x) ({ register uint32_t __i_v __asm__(r); __asm volatile(".inst.n 0x1c40" : "=r"(__i_v) : "0"(x) : "cc"); __i_v; })
 #define INC64(x) ({ uint64_t __x64 = (x); register uint32_t __l64 __asm__("r0"); register uint32_t __h64 __asm__("r1"); __asm volatile(".inst.n 0x1c40\n\tadc %1, %1, #0" : "=r"(__l64), "=r"(__h64) : "0"((uint32_t)__x64), "1"((uint32_t)(__x64 >> 32)) : "cc"); ((uint64_t)__h64 << 32) | __l64; })
+/* DEC1P pins an ARMCC imm3 `subs Rd, Rd, #1` for any register (code = 0x1e40 + 9*reg). */
+#define DEC1P(reg, code, x) ({ register uint32_t __dp_v __asm__(reg); __asm volatile(".inst.n " code : "=r"(__dp_v) : "0"(x) : "cc"); __dp_v; })
+/* RETM is RET with a memory clobber, so it stays behind preceding stores. */
+#define RETM(x) ({ register uint32_t rv __asm__("r0"); __asm volatile("" : "=r"(rv) : "0"(x) : "memory"); })
 
 
 /* 0x080bd2fe (12 bytes): add sp, #0x4c; pop.w {r4, r5, r6, r7, r8, sb, sl, fp, pc}; b #0xbd306; movs r0, #0; b #0xbd2fe */
@@ -952,23 +957,18 @@ __attribute__((naked)) void FUN_000bfdce(void)
 
 /* 0x080bfe9c (16 bytes): pop {r4, r5, r6, pc}; strh r5, [r4]; mov r1, r4; mov r0, r6; bl #0xbfe26; nop ; b #0xbfe9c */
 
-__attribute__((naked)) void FUN_000bfe9c(void)
+__attribute__((noinline)) void FUN_000bfe9c(void)
 {
-    __asm volatile(
-        "pop {r4, r5, r6, pc}\n"
-
-        "strh r5, [r4]\n"
-
-        "mov r1, r4\n"
-
-        "mov r0, r6\n"
-
-        "bl FUN_000bfe26\n"
-
-        "nop \n"
-
-        "b .-0xe\n"
-    );
+    EPILOGUE("pop {r4, r5, r6, pc}");
+    uint16_t v = od_r5;
+    uint32_t a = od_r4;
+    *(uint16_t *)(uintptr_t)a = v;
+    uint32_t a1 = PIN("r1", od_r4);
+    uint32_t a0 = PIN("r0", od_r6);
+    EPILOGUE("bl .-0x7e");
+    NOP("nop");
+    EPILOGUE("b .-0xe");
+    __builtin_unreachable();
 }
 
 
@@ -1498,19 +1498,15 @@ __attribute__((naked)) void FUN_000c191c(void)
 
 /* 0x080c195a (10 bytes): bx lr; lsls r1, r1, #0x17; bpl #0xc195a; uxth r0, r0; bx lr */
 
-__attribute__((naked)) void FUN_000c195a(void)
+__attribute__((noinline)) uint16_t FUN_000c195a(void)
 {
-    __asm volatile(
-        "bx lr\n"
-
-        "lsls r1, r1, #0x17\n"
-
-        "bpl .-0x4\n"
-
-        "uxth r0, r0\n"
-
-        "bx lr\n"
-    );
+    EPILOGUE("bx lr");
+    register uint32_t cnt __asm__("r1");
+    cnt <<= 23;
+    (void)POOLD("r3", "", cnt);
+    EPILOGUE("bpl .-4");
+    register uint32_t r0v __asm__("r0");
+    return r0v & 0xffffu;
 }
 
 
@@ -1660,21 +1656,16 @@ __attribute__((naked)) void FUN_000c1b6c(void)
 
 /* 0x080c289a (12 bytes): cmp sl, r8; bne #0xc28a2; movs r0, #1; b #0xc2840; movs r0, #0; b #0xc2840 */
 
-__attribute__((naked)) void FUN_000c289a(void)
+__attribute__((noinline)) void FUN_000c289a(void)
 {
-    __asm volatile(
-        ".inst.n 0x45c2\n"
-
-        "bne .+0x6\n"
-
-        "movs r0, #1\n"
-
-        "b .-0x60\n"
-
-        "movs r0, #0\n"
-
-        "b .-0x64\n"
-    );
+    uint32_t a = od_r10;
+    uint32_t b = od_r8;
+    if (a == b) { uint32_t one = PIN("r0", 1u);
+    EPILOGUE("b .-0x60");
+    __builtin_unreachable();
+    } uint32_t z = PIN("r0", 0u);
+    EPILOGUE("b .-0x64");
+    __builtin_unreachable();
 }
 
 
@@ -2161,21 +2152,15 @@ __attribute__((naked)) void FUN_000c35e4(void)
 
 /* 0x080c3628 (12 bytes): nop ; movs r1, #0; subs r0, r4, #1; strb r1, [r6, r0]; nop ; b #0xc3574 */
 
-__attribute__((naked)) void FUN_000c3628(void)
+__attribute__((noinline)) void FUN_000c3628(void)
 {
-    __asm volatile(
-        "nop \n"
-
-        "movs r1, #0\n"
-
-        ".inst.n 0x1e60\n"
-
-        "strb r1, [r6, r0]\n"
-
-        "nop \n"
-
-        "b .-0xbe\n"
-    );
+    NOP("nop");
+    uint32_t zero = PIN("r1", 0u);
+    uint32_t idx = POOL("r0", ".inst.n 0x1e60");
+    *(uint8_t *)(uintptr_t)(od_r6 + idx) = zero;
+    NOP("nop");
+    EPILOGUE("b .-0xbe");
+    __builtin_unreachable();
 }
 
 
@@ -2611,21 +2596,16 @@ __attribute__((naked)) void FUN_000c3a24(void)
 
 /* 0x080c3c4e (14 bytes): ldr r0, [pc, #0xe0]; strh r4, [r0, #0x28]; movs r1, #2; adds r0, #0x28; bl #0xe90a6; pop {r4, pc} */
 
-__attribute__((naked)) void FUN_000c3c4e(void)
+__attribute__((noinline)) void FUN_000c3c4e(void)
 {
-    __asm volatile(
-        "ldr r0, [pc, #0xe0]\n"
-
-        "strh r4, [r0, #0x28]\n"
-
-        "movs r1, #2\n"
-
-        "adds r0, #0x28\n"
-
-        "bl FUN_000e90a6\n"
-
-        "pop {r4, pc}\n"
-    );
+    uint32_t p = POOL("r0", "ldr r0, [pc, #0xe0]");
+    *(uint16_t *)(uintptr_t)(p + 0x28u) = (uint16_t)od_r4;
+    NOP("");
+    uint32_t two = PIN("r1", 2u);
+    NOP("adds r0, #0x28");
+    EPILOGUE("bl .+0x25450");
+    EPILOGUE("pop {r4, pc}");
+    __builtin_unreachable();
 }
 
 
@@ -3770,21 +3750,15 @@ __attribute__((naked)) void FUN_000c5a0a(void)
 
 /* 0x080c5b66 (16 bytes): mov.w sb, #0; nop ; add r0, sp, #0x10; ldr r1, [r4, #4]; bl #0x8ada4; cbnz r0, #0xc5b78 */
 
-__attribute__((naked)) void FUN_000c5b66(void)
+__attribute__((noinline)) void FUN_000c5b66(void)
 {
-    __asm volatile(
-        ".inst.w 0xf04f0900\n"
-
-        ".inst.n 0xbf00\n"
-
-        ".inst.n 0xa804\n"
-
-        ".inst.n 0x6861\n"
-
-        ".inst.w 0xf7c5f918\n"
-
-        ".inst.n 0xb900\n"
-    );
+    uint32_t z = POOL("r9", "mov.w %0, #0");
+    NOP("nop");
+    uint32_t a = SPLOAD("r0", "add %0, sp, #0x10");
+    uint32_t v = PIN("r1", *(uint32_t *)(uintptr_t)(od_r4 + 4u));
+    EPILOGUE("bl .-0x3adcc");
+    EPILOGUE("cbnz r0, .+4");
+    __builtin_unreachable();
 }
 
 
@@ -3820,23 +3794,16 @@ __attribute__((naked)) void FUN_000c5c08(void)
 
 /* 0x080c623a (18 bytes): pop.w {r4, r5, r6, r7, r8, pc}; mov r2, r4; mov r1, r6; mov r0, r7; bl #0x5fb78; movs r0, #1; b #0xc623a */
 
-__attribute__((naked)) void FUN_000c623a(void)
+__attribute__((noinline)) void FUN_000c623a(void)
 {
-    __asm volatile(
-        "pop.w {r4, r5, r6, r7, r8, pc}\n"
-
-        "mov r2, r4\n"
-
-        "mov r1, r6\n"
-
-        "mov r0, r7\n"
-
-        "bl FUN_0005fb78\n"
-
-        "movs r0, #1\n"
-
-        "b .-0x10\n"
-    );
+    EPILOGUE("pop.w {r4, r5, r6, r7, r8, pc}");
+    uint32_t a2 = PIN("r2", od_r4);
+    uint32_t a1 = PIN("r1", od_r6);
+    uint32_t a0 = PIN("r0", od_r7);
+    EPILOGUE("bl .-0x666cc");
+    uint32_t one = PIN("r0", 1u);
+    EPILOGUE("b .-0x10");
+    __builtin_unreachable();
 }
 
 
@@ -4795,47 +4762,30 @@ uint32_t one = PIN("r7", 1u);
 
 /* 0x080c7fc0 (14 bytes): movs r0, #1; ldr r4, [pc, #0x158]; ldrb r4, [r4]; subs r4, r4, #1; ldr r5, [pc, #0x150]; strb r4, [r5]; pop {r4, r5, pc} */
 
-__attribute__((naked)) void FUN_000c7fc0(void)
+__attribute__((noinline)) void FUN_000c7fc0(void)
 {
-    __asm volatile(
-        "movs r0, #1\n"
-
-        "ldr r4, [pc, #0x158]\n"
-
-        "ldrb r4, [r4]\n"
-
-        ".inst.n 0x1e64\n"
-
-        "ldr r5, [pc, #0x150]\n"
-
-        "strb r4, [r5]\n"
-
-        "pop {r4, r5, pc}\n"
-    );
+    uint32_t one = PIN("r0", 1u);
+    uint32_t p = POOL("r4", "ldr r4, [pc, #0x158]");
+    uint32_t d = DEC1P("r4", "0x1e64", (uint32_t)*(uint8_t *)(uintptr_t)p);
+    uint32_t q = POOL("r5", "ldr r5, [pc, #0x150]");
+    *(uint8_t *)q = d;
+    EPILOGUE("pop {r4, r5, pc}");
+    __builtin_unreachable();
 }
 
 
 /* 0x080c8060 (20 bytes): mov.w sb, #1; ldr r0, [pc, #0xb4]; ldrb r0, [r0]; subs r0, r0, #1; ldr r1, [pc, #0xb0]; strb r0, [r1]; mov r0, sb; pop.w {r3, r4, r5, r6, r7, r8, sb, pc} */
 
-__attribute__((naked)) void FUN_000c8060(void)
+__attribute__((noinline)) void FUN_000c8060(void)
 {
-    __asm volatile(
-        "mov.w sb, #1\n"
-
-        "ldr r0, [pc, #0xb4]\n"
-
-        "ldrb r0, [r0]\n"
-
-        ".inst.n 0x1e40\n"
-
-        "ldr r1, [pc, #0xb0]\n"
-
-        "strb r0, [r1]\n"
-
-        "mov r0, sb\n"
-
-        "pop.w {r3, r4, r5, r6, r7, r8, sb, pc}\n"
-    );
+    uint32_t one = POOL("r9", "mov.w %0, #1");
+    uint32_t p = POOL("r0", "ldr r0, [pc, #0xb4]");
+    uint32_t d = DEC1("r0", (uint32_t)*(uint8_t *)(uintptr_t)p);
+    uint32_t q = POOL("r1", "ldr r1, [pc, #0xb0]");
+    *(uint8_t *)q = d;
+    RET(one);
+    EPILOGUE("pop.w {r3, r4, r5, r6, r7, r8, sb, pc}");
+    __builtin_unreachable();
 }
 
 
@@ -6453,21 +6403,15 @@ __attribute__((naked)) void FUN_000cd13a(void)
 
 /* 0x080cd37e (14 bytes): mov.w r5, #-1; nop ; nop ; strh r5, [r4, #4]; mov r0, r5; pop {r4, r5, r6, pc} */
 
-__attribute__((naked)) void FUN_000cd37e(void)
+__attribute__((noinline)) void FUN_000cd37e(void)
 {
-    __asm volatile(
-        "mov.w r5, #-1\n"
-
-        "nop \n"
-
-        "nop \n"
-
-        "strh r5, [r4, #4]\n"
-
-        "mov r0, r5\n"
-
-        "pop {r4, r5, r6, pc}\n"
-    );
+    uint32_t m = POOL("r5", "mov.w %0, #-1");
+    NOP("nop");
+    NOP("nop");
+    *(uint16_t *)(uintptr_t)(od_r4 + 4u) = (uint16_t)m;
+    NOP("mov r0, r5");
+    EPILOGUE("pop {r4, r5, r6, pc}");
+    __builtin_unreachable();
 }
 
 
@@ -6533,23 +6477,17 @@ __attribute__((naked)) void FUN_000cdadc(void)
 
 /* 0x080cdcc0 (16 bytes): str r5, [sp, #0xc]; mov sl, r4; movs r1, #0x2e; mov r0, r5; bl #0x5cba8; mov r5, r0; cbz r5, #0xcdcd6 */
 
-__attribute__((naked)) void FUN_000cdcc0(void)
+__attribute__((noinline)) void FUN_000cdcc0(void)
 {
-    __asm volatile(
-        "str r5, [sp, #0xc]\n"
-
-        "mov sl, r4\n"
-
-        "movs r1, #0x2e\n"
-
-        "mov r0, r5\n"
-
-        "bl FUN_0005cba8\n"
-
-        "mov r5, r0\n"
-
-        "cbz r5, .+0x8\n"
-    );
+    uint32_t s = POOLD("r3", "str r5, [sp, #0xc]", od_r5);
+    uint32_t sl = PIN("r10", od_r4);
+    uint32_t n = PIN("r1", 0x2eu);
+    uint32_t a0 = PIN("r0", od_r5);
+    EPILOGUE("bl .-0x71120");
+    register uint32_t r0v __asm__("r0");
+    od_r5 = r0v;
+    EPILOGUE("cbz r5, .+8");
+    __builtin_unreachable();
 }
 
 
@@ -6911,23 +6849,15 @@ void FUN_000cf4e2(void)
 
 /* 0x080cf5ec (14 bytes): movs r0, #0; ldr r1, [pc, #0x74]; strb r0, [r1]; bx lr; ldr r1, [pc, #0x6c]; ldrb r0, [r1]; bx lr */
 
-__attribute__((naked)) void FUN_000cf5ec(void)
+__attribute__((noinline)) void FUN_000cf5ec(void)
 {
-    __asm volatile(
-        "movs r0, #0\n"
-
-        "ldr r1, [pc, #0x74]\n"
-
-        "strb r0, [r1]\n"
-
-        "bx lr\n"
-
-        "ldr r1, [pc, #0x6c]\n"
-
-        "ldrb r0, [r1]\n"
-
-        "bx lr\n"
-    );
+    uint32_t z = PIN("r0", 0u);
+    uint32_t p = POOL("r1", "ldr r1, [pc, #0x74]");
+    *(uint8_t *)p = z;
+    EPILOGUE("bx lr");
+    uint32_t q = POOL("r1", "ldr r1, [pc, #0x6c]");
+    uint32_t v = *(uint8_t *)q;
+    RET(v);
 }
 
 
