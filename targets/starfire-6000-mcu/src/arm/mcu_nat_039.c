@@ -38,13 +38,15 @@ register uint32_t od_r11 __asm__("r11");
 
 /* 0x080bd2fe (12 bytes): add sp, #0x4c; pop.w {r4, r5, r6, r7, r8, sb, sl, fp, pc}; b #0xbd306; movs r0, #0; b #0xbd2fe */
 
-__attribute__((naked)) void FUN_000bd2fe(void)
+__attribute__((noinline)) void FUN_000bd2fe(void)
 {
-    EPILOGUE("add sp, #0x4c");
+EPILOGUE("add sp, #0x4c");
     EPILOGUE("pop.w {r4, r5, r6, r7, r8, sb, sl, fp, pc}");
     EPILOGUE("b .+0x2");
-    RET(PIN("r0", 0u));
+    uint32_t z = PIN("r0", 0u);
+    RET(z);
     EPILOGUE("b .-0xa");
+    __builtin_unreachable();
 }
 
 
@@ -214,12 +216,13 @@ __attribute__((naked)) void FUN_000bdb2a(void)
 
 /* 0x080bdd86 (12 bytes): ldrb.w r0, [sp, #0x14]; ldr r1, [pc, #0x274]; str r0, [r1]; add sp, #0x3c; pop {pc} */
 
-__attribute__((naked)) void FUN_000bdd86(void)
+__attribute__((noinline)) void FUN_000bdd86(void)
 {
     uint32_t v = SPLOAD("r0", "ldrb.w r0, [sp, #0x14]");
     *(uint32_t *)POOL("r1", "ldr r1, [pc, #0x274]") = v;
     EPILOGUE("add sp, #0x3c");
     EPILOGUE("pop {pc}");
+    __builtin_unreachable();
 }
 
 
@@ -1947,11 +1950,14 @@ __attribute__((naked)) void FUN_000c2f08(void)
 
 /* 0x080c305a (10 bytes): movs r0, #0; strb r0, [r5, r4]; mov r0, r4; pop.w {r4, r5, r6, r7, r8, pc} */
 
-__attribute__((naked)) void FUN_000c305a(void)
+__attribute__((noinline)) void FUN_000c305a(void)
 {
-    *(uint8_t *)(uintptr_t)(od_r5 + od_r4) = PIN("r0", 0u);
+uint32_t z = PIN("r0", 0u);
+    uint32_t a = od_r5 + od_r4;
+    *(uint8_t *)(uintptr_t)a = z;
     RET(od_r4);
     EPILOGUE("pop.w {r4, r5, r6, r7, r8, pc}");
+    __builtin_unreachable();
 }
 
 
@@ -2807,13 +2813,14 @@ __attribute__((naked)) void FUN_000c3c7e(void)
 
 /* 0x080c3d92 (12 bytes): nop ; nop ; movs r0, #1; ldr r7, [pc, #0x134]; strb r0, [r7, #1]; pop {r4, r5, r6, r7, pc} */
 
-__attribute__((naked)) void FUN_000c3d92(void)
+__attribute__((noinline)) void FUN_000c3d92(void)
 {
     NOP("nop");
     NOP("nop");
     uint32_t z = PIN("r0", 1u);
     *(uint8_t *)(uintptr_t)(POOL("r7", "ldr r7, [pc, #0x134]") + 1u) = z;
     EPILOGUE("pop {r4, r5, r6, r7, pc}");
+    __builtin_unreachable();
 }
 
 
@@ -4573,12 +4580,17 @@ __attribute__((naked)) void FUN_000c7512(void)
 
 /* 0x080c7aa8 (18 bytes): ldr r0, [pc, #0x210]; ldr.w r0, [r0, r4, lsl #2]; adds r0, #8; ldr r1, [pc, #0x214]; str r0, [r1]; movs r5, #1; mov r0, r5; pop {r2, r3, r4, r5, r6, pc} */
 
-__attribute__((naked)) void FUN_000c7aa8(void)
+__attribute__((noinline)) void FUN_000c7aa8(void)
 {
-    *(uint32_t *)POOL("r1", "ldr r1, [pc, #0x214]") = PIN("r0", *(uint32_t *)(uintptr_t)(POOL("r0", "ldr r0, [pc, #0x210]") + 4u * od_r4) + 8u);
-    od_r5 = POOLD("r5", "movs %0, #1", od_r5);
-    RET(od_r5);
+uint32_t p = POOL("r0", "ldr r0, [pc, #0x210]");
+    uint32_t e = *(uint32_t *)(uintptr_t)(p + 4u * od_r4);
+    uint32_t v = PIN("r0", e + 8u);
+    uint32_t q = POOL("r1", "ldr r1, [pc, #0x214]");
+    *(uint32_t *)q = v;
+    uint32_t one = POOLD("r5", "movs %0, #1", od_r5);
+    RET(one);
     EPILOGUE("pop {r2, r3, r4, r5, r6, pc}");
+    __builtin_unreachable();
 }
 
 
@@ -4660,13 +4672,16 @@ __attribute__((naked)) void FUN_000c7b1a(void)
 
 /* 0x080c7bde (10 bytes): nop ; str r5, [r4]; mov r0, r6; add sp, #0x4c; pop {r4, r5, r6, r7, pc} */
 
-__attribute__((naked)) void FUN_000c7bde(void)
+__attribute__((noinline)) void FUN_000c7bde(void)
 {
-    NOP("nop");
-    *(uint32_t *)(uintptr_t)od_r4 = od_r5;
+NOP("nop");
+    uint32_t v = od_r5;
+    uint32_t a = od_r4;
+    *(uint32_t *)(uintptr_t)a = v;
     RET(od_r6);
     EPILOGUE("add sp, #0x4c");
     EPILOGUE("pop {r4, r5, r6, r7, pc}");
+    __builtin_unreachable();
 }
 
 
@@ -4764,12 +4779,17 @@ __attribute__((naked)) void FUN_000c7e2c(void)
 
 /* 0x080c7f66 (18 bytes): movs r7, #1; ldr r0, [pc, #0x1b0]; ldrb r0, [r0]; subs r0, r0, #1; ldr r1, [pc, #0x1ac]; strb r0, [r1]; mov r0, r7; add sp, #0x1c; pop {r4, r5, r6, r7, pc} */
 
-__attribute__((naked)) void FUN_000c7f66(void)
+__attribute__((noinline)) void FUN_000c7f66(void)
 {
-    od_r7 = 1u;
-    *(uint8_t *)POOL("r1", "ldr r1, [pc, #0x1ac]") = DEC1("r0", PIN("r0", (uint32_t)*(uint8_t *)(uintptr_t)POOL("r0", "ldr r0, [pc, #0x1b0]")));
-    RET(od_r7);
+uint32_t one = PIN("r7", 1u);
+    uint32_t p = POOL("r0", "ldr r0, [pc, #0x1b0]");
+    uint8_t c = *(uint8_t *)(uintptr_t)p;
+    uint32_t d = DEC1("r0", PIN("r0", (uint32_t)c));
+    uint32_t q = POOL("r1", "ldr r1, [pc, #0x1ac]");
+    *(uint8_t *)q = d;
+    RET(one);
     EPILOGUE("add sp, #0x1c\n\tpop {r4, r5, r6, r7, pc}");
+    __builtin_unreachable();
 }
 
 
@@ -4821,63 +4841,87 @@ __attribute__((naked)) void FUN_000c8060(void)
 
 /* 0x080c8100 (32 bytes): mov.w r8, #1; ldr r0, [pc, #0x14]; ldrb r0, [r0]; subs r0, r0, #1; ldr r1, [pc, #0x10]; strb r0, [r1]; mov r0, r8; pop.w {r3, r4, r5, r6, r7, r8, sb, pc}; subs r4, r7, #0; strb r6, [r6, #2]; subs r4, r2, #1; strb r6, [r6, #2]; subs r0, r0, #1; strb r6, [r6, #2] */
 
-__attribute__((naked)) void FUN_000c8100(void)
+__attribute__((noinline)) void FUN_000c8100(void)
 {
-    od_r8 = 1u;
-    *(uint8_t *)POOL("r1", "ldr r1, [pc, #0x10]") = DEC1("r0", PIN("r0", (uint32_t)*(uint8_t *)(uintptr_t)POOL("r0", "ldr r0, [pc, #0x14]")));
-    RET(od_r8);
+uint32_t one = PIN("r8", 1u);
+    uint32_t p = POOL("r0", "ldr r0, [pc, #0x14]");
+    uint8_t c = *(uint8_t *)(uintptr_t)p;
+    uint32_t d = DEC1("r0", PIN("r0", (uint32_t)c));
+    uint32_t q = POOL("r1", "ldr r1, [pc, #0x10]");
+    *(uint8_t *)q = d;
+    RET(one);
     EPILOGUE("pop.w {r3, r4, r5, r6, r7, r8, sb, pc}");
     EPILOGUE(".inst.n 0x1e3c\n\tstrb r6, [r6, #2]");
     EPILOGUE(".inst.n 0x1e54\n\tstrb r6, [r6, #2]");
     EPILOGUE(".inst.n 0x1e40\n\tstrb r6, [r6, #2]");
+    __builtin_unreachable();
 }
 
 
 /* 0x080c816e (16 bytes): movs r7, #1; ldr r0, [pc, #0x3b0]; ldrb r0, [r0]; subs r0, r0, #1; ldr r1, [pc, #0x3ac]; strb r0, [r1]; mov r0, r7; pop {r3, r4, r5, r6, r7, pc} */
 
-__attribute__((naked)) void FUN_000c816e(void)
+__attribute__((noinline)) void FUN_000c816e(void)
 {
-    od_r7 = 1u;
-    *(uint8_t *)POOL("r1", "ldr r1, [pc, #0x3ac]") = DEC1("r0", PIN("r0", (uint32_t)*(uint8_t *)(uintptr_t)POOL("r0", "ldr r0, [pc, #0x3b0]")));
-    RET(od_r7);
+uint32_t one = PIN("r7", 1u);
+    uint32_t p = POOL("r0", "ldr r0, [pc, #0x3b0]");
+    uint8_t c = *(uint8_t *)(uintptr_t)p;
+    uint32_t d = DEC1("r0", PIN("r0", (uint32_t)c));
+    uint32_t q = POOL("r1", "ldr r1, [pc, #0x3ac]");
+    *(uint8_t *)q = d;
+    RET(one);
     EPILOGUE("pop {r3, r4, r5, r6, r7, pc}");
+    __builtin_unreachable();
 }
 
 
 /* 0x080c824c (16 bytes): movs r4, #1; ldr r0, [pc, #0x2d4]; ldrb r0, [r0]; subs r0, r0, #1; ldr r1, [pc, #0x2cc]; strb r0, [r1]; mov r0, r4; pop {r4, r5, r6, pc} */
 
-__attribute__((naked)) void FUN_000c824c(void)
+__attribute__((noinline)) void FUN_000c824c(void)
 {
-    od_r4 = 1u;
-    *(uint8_t *)POOL("r1", "ldr r1, [pc, #0x2cc]") = DEC1("r0", PIN("r0", (uint32_t)*(uint8_t *)(uintptr_t)POOL("r0", "ldr r0, [pc, #0x2d4]")));
-    RET(od_r4);
+uint32_t one = PIN("r4", 1u);
+    uint32_t p = POOL("r0", "ldr r0, [pc, #0x2d4]");
+    uint8_t c = *(uint8_t *)(uintptr_t)p;
+    uint32_t d = DEC1("r0", PIN("r0", (uint32_t)c));
+    uint32_t q = POOL("r1", "ldr r1, [pc, #0x2cc]");
+    *(uint8_t *)q = d;
+    RET(one);
     EPILOGUE("pop {r4, r5, r6, pc}");
+    __builtin_unreachable();
 }
 
 
 /* 0x080c82fa (18 bytes): movs r7, #1; ldr r0, [pc, #0x224]; ldrb r0, [r0]; subs r0, r0, #1; ldr r1, [pc, #0x220]; strb r0, [r1]; mov r0, r7; add sp, #0x4c; pop {r4, r5, r6, r7, pc} */
 
-__attribute__((naked)) void FUN_000c82fa(void)
+__attribute__((noinline)) void FUN_000c82fa(void)
 {
-    od_r7 = 1u;
-    *(uint8_t *)POOL("r1", "ldr r1, [pc, #0x220]") = DEC1("r0", PIN("r0", (uint32_t)*(uint8_t *)(uintptr_t)POOL("r0", "ldr r0, [pc, #0x224]")));
-    RET(od_r7);
+uint32_t one = PIN("r7", 1u);
+    uint32_t p = POOL("r0", "ldr r0, [pc, #0x224]");
+    uint8_t c = *(uint8_t *)(uintptr_t)p;
+    uint32_t d = DEC1("r0", PIN("r0", (uint32_t)c));
+    uint32_t q = POOL("r1", "ldr r1, [pc, #0x220]");
+    *(uint8_t *)q = d;
+    RET(one);
     EPILOGUE("add sp, #0x4c\n\tpop {r4, r5, r6, r7, pc}");
+    __builtin_unreachable();
 }
 
 
 /* 0x080c8ae0 (20 bytes): nop ; nop ; movs r0, #0; ldr r1, [pc, #0x368]; strb r0, [r1]; ldr r1, [pc, #0x35c]; strb r0, [r1]; nop ; nop ; pop {r4, pc} */
 
-__attribute__((naked)) void FUN_000c8ae0(void)
+__attribute__((noinline)) void FUN_000c8ae0(void)
 {
+NOP("nop");
     NOP("nop");
-    NOP("nop");
-    register uint32_t z __asm__("r0") = 0u;
-    *(uint8_t *)POOL("r1", "ldr r1, [pc, #0x368]") = z;
-    *(uint8_t *)POOL("r1", "ldr r1, [pc, #0x35c]") = z;
+    uint32_t z = PIN("r0", 0u);
+    uint32_t p = POOL("r1", "ldr r1, [pc, #0x368]");
+    *(uint8_t *)p = z;
+    uint32_t z2 = PIN("r0", z);
+    uint32_t q = POOL("r1", "ldr r1, [pc, #0x35c]");
+    *(uint8_t *)q = z2;
     NOP("nop");
     NOP("nop");
     EPILOGUE("pop {r4, pc}");
+    __builtin_unreachable();
 }
 
 
@@ -6130,12 +6174,14 @@ __attribute__((naked)) void FUN_000cbbde(void)
 
 /* 0x080cc3ee (10 bytes): nop ; mov r0, sl; add sp, #0x18; pop.w {r4, r5, r6, r7, r8, sb, sl, pc} */
 
-__attribute__((naked)) void FUN_000cc3ee(void)
+__attribute__((noinline)) void FUN_000cc3ee(void)
 {
-    NOP("nop");
-    RET(od_r10);
+NOP("nop");
+    uint32_t v = PIN("r0", od_r10);
+    RET(v);
     EPILOGUE("add sp, #0x18");
     EPILOGUE("pop.w {r4, r5, r6, r7, r8, sb, sl, pc}");
+    __builtin_unreachable();
 }
 
 
