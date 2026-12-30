@@ -6,6 +6,8 @@
  * naked and the reference pop text follows the C body verbatim.
  * Every entry was compiled with the build's gcc -Os flags and byte-compared
  * against the reference image (out/waves/notes/m7e_nat.md).
+ * m13d: FUN_000c5da4 is the only slice whose whole body is caller-visible
+ * (push-less leaf), so it is plain non-naked C ending in __builtin_unreachable().
  */
 typedef unsigned char uint8_t;
 typedef unsigned short uint16_t;
@@ -218,7 +220,7 @@ __attribute__((naked)) void FUN_000e5f82(void) { GUARD(0x000e5f82u); uint32_t q2
 __attribute__((naked)) void FUN_000996b6(void) { GUARD(0x000996b6u); __asm volatile("bx lr"); EPILOGUE("movs r0, #0"); EPILOGUE("b .-4"); EPILOGUE(""); }
 
 /* 0x000c5da4: movs r0, #0; str r0, [r5]; movs r4, #0xde; mov r0, r4; pop.w {r4, r5, r6, r7, r8, sb, sl, pc} */
-__attribute__((naked)) void FUN_000c5da4(void) { GUARD(0x000c5da4u); uint32_t q0 = PIN0(0u); *(volatile uint32_t *)od_r5 = q0; __asm volatile("movs %0, #0xde" : "=r"(od_r4)); RET(od_r4); EPILOGUE("pop.w {r4, r5, r6, r7, r8, sb, sl, pc}"); }
+__attribute__((target("thumb"))) void FUN_000c5da4(void) { GUARD(0x000c5da4u); uint32_t q0 = PIN0(0u); *(volatile uint32_t *)od_r5 = q0; __asm volatile("movs %0, #0xde" : "=r"(od_r4)); RET(od_r4); EPILOGUE("pop.w {r4, r5, r6, r7, r8, sb, sl, pc}"); __builtin_unreachable(); }
 
 /* 0x000c0770: mov r0, r7; add sp, #0x1c; pop {r4, r5, r6, r7, pc} */
 __attribute__((naked)) void FUN_000c0770(void) { GUARD(0x000c0770u); RET(od_r7); EPILOGUE("add sp, #0x1c; pop {r4, r5, r6, r7, pc}"); }
