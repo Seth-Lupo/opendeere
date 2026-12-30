@@ -8079,8 +8079,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653294,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613483,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_00022ff2": {
   "agent": "opencode-m10a",
@@ -8173,8 +8173,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652877,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613064,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0008bbcc": {
   "agent": "opencode-m10b",
@@ -8212,8 +8212,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652858,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.661305,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0012217c": {
   "agent": "opencode-m9d",
@@ -8591,8 +8591,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652982,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613169,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_00049caa": {
   "agent": "opencode-m8c",
@@ -8737,8 +8737,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653406,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613595,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000f7e2e": {
   "agent": "opencode-m9d",
@@ -8874,8 +8874,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653447,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.661364,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0001d2ba": {
   "agent": "opencode-m10a",
@@ -9362,8 +9362,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.965274,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6612933,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_00058330": {
   "agent": "opencode-m9c",
@@ -9569,8 +9569,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653306,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613495,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000fab2c": {
   "agent": "opencode-m8d",
@@ -9833,8 +9833,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.965325,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.661345,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000d53ee": {
   "agent": "opencode-m11c",
@@ -9862,8 +9862,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.965275,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.661294,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000ff01e": {
   "agent": "opencode-m9d",
@@ -9919,8 +9919,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653385,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613574,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000d7436": {
   "agent": "opencode-m10c",
@@ -10107,8 +10107,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653132,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.661333,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_001c1010": {
   "agent": "opencode-m9d",
@@ -10499,8 +10499,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653482,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.661367,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_00049aa8": {
   "agent": "opencode-m7c",
@@ -10514,8 +10514,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.965297,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.661316,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_00071532": {
   "agent": "opencode-m8c",
@@ -10529,8 +10529,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652674,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6612854,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_00092568": {
   "agent": "opencode-m9c",
@@ -10890,8 +10890,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653475,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613665,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000e6f72": {
   "agent": "opencode-m9d",
@@ -11011,8 +11011,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652941,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.661312,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0001aebc": {
   "agent": "opencode-m7b",
@@ -11134,8 +11134,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653182,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613383,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0010cd64": {
   "agent": "opencode-m9d",
@@ -11220,8 +11220,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653196,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.66134,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000aadea": {
   "agent": "opencode-m9e",
@@ -11473,8 +11473,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653432,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613626,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0002114c": {
   "agent": "opencode-m10a",
@@ -12058,8 +12058,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653087,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613286,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0008cd10": {
   "agent": "opencode-m10b",
@@ -12093,8 +12093,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652758,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6612947,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_001c6058": {
   "agent": "opencode-m9d",
@@ -12244,16 +12244,16 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653468,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.661366,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000c5a0a": {
   "agent": "opencode-m11b",
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653049,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613243,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_00004360": {
   "agent": "opencode-m10a",
@@ -12568,8 +12568,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653137,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613343,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_001f7250": {
   "agent": "opencode-m9d",
@@ -12868,16 +12868,16 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653018,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613207,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000cbace": {
   "agent": "opencode-m11b",
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653332,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613517,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000dad78": {
   "agent": "opencode-m8e",
@@ -13203,8 +13203,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652681,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6612864,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000be76a": {
   "agent": "opencode-m8e",
@@ -13218,8 +13218,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653041,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.661323,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000f4bf4": {
   "agent": "opencode-m9d",
@@ -13375,8 +13375,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653003,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613185,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000ec79e": {
   "agent": "opencode-m6d",
@@ -13882,8 +13882,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652956,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613142,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000f70aa": {
   "agent": "opencode-m9d",
@@ -14102,8 +14102,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652822,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613016,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_00052a52": {
   "agent": "opencode-m10b",
@@ -14360,8 +14360,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652884,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613073,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0004e73a": {
   "agent": "opencode-m7c",
@@ -14760,8 +14760,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653025,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613216,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000ed4ba": {
   "agent": "opencode-m9d",
@@ -14806,8 +14806,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.965285,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613042,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_00002780": {
   "agent": "opencode-m10a",
@@ -14996,8 +14996,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653032,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613226,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0005735e": {
   "agent": "opencode-m7c",
@@ -15380,8 +15380,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653301,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613488,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_00099c0e": {
   "agent": "opencode-m11a",
@@ -15448,8 +15448,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653344,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613538,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000f92d8": {
   "agent": "opencode-m9d",
@@ -15540,8 +15540,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653342,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613529,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000e4e7e": {
   "agent": "opencode-m11c",
@@ -15572,8 +15572,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.965328,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613476,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0006ad30": {
   "agent": "opencode-m7c",
@@ -15700,8 +15700,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652917,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613097,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0008241a": {
   "agent": "opencode-m7c",
@@ -16024,8 +16024,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.965308,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613278,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000766b0": {
   "agent": "opencode-m9c",
@@ -16287,8 +16287,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652894,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613085,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_001100ac": {
   "agent": "opencode-m9d",
@@ -16422,8 +16422,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653146,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.661335,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_00056ccc": {
   "agent": "opencode-m7c",
@@ -16609,8 +16609,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653368,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613557,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000edbb0": {
   "agent": "opencode-m9d",
@@ -16731,8 +16731,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652832,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613023,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000e8fa2": {
   "agent": "opencode-m9d",
@@ -17000,8 +17000,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652963,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.661315,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0009a01a": {
   "agent": "opencode-m8e",
@@ -17252,8 +17252,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652946,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613128,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000ef6fc": {
   "agent": "opencode-m8d",
@@ -17462,8 +17462,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653008,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613195,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000c8320": {
   "agent": "opencode-m8e",
@@ -17883,8 +17883,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653263,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.661346,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000ea0ee": {
   "agent": "opencode-m8d",
@@ -18159,8 +18159,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652817,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613007,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000aaba0": {
   "agent": "opencode-m9e",
@@ -18317,8 +18317,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653113,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613314,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000b3084": {
   "agent": "opencode-m11a",
@@ -18703,8 +18703,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.965299,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613173,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000c3c00": {
   "agent": "opencode-m7e",
@@ -18749,8 +18749,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652717,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6612916,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000b00b4": {
   "agent": "opencode-m11a",
@@ -18772,16 +18772,16 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.965295,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613138,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000c5c08": {
   "agent": "opencode-m11b",
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.965306,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613255,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000737a4": {
   "agent": "opencode-m6d",
@@ -18982,8 +18982,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653225,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613424,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0011fef2": {
   "agent": "opencode-m10d",
@@ -19386,8 +19386,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.965284,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613033,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000d714c": {
   "agent": "opencode-m11c",
@@ -19522,8 +19522,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653337,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613524,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_00119fda": {
   "agent": "opencode-m9d",
@@ -19606,16 +19606,16 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653354,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613545,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000c1ac6": {
   "agent": "opencode-m11b",
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652867,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613057,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000c8c8c": {
   "agent": "opencode-m8e",
@@ -19880,8 +19880,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653237,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613438,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000f57c6": {
   "agent": "opencode-m9d",
@@ -20110,8 +20110,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653091,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613295,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000aeea0": {
   "agent": "opencode-m8e",
@@ -21356,8 +21356,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653063,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613264,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000d1bc8": {
   "agent": "opencode-m7e",
@@ -22010,8 +22010,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.965281,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6612997,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000c2db0": {
   "agent": "opencode-m10c",
@@ -22723,8 +22723,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653428,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.661362,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000858d0": {
   "agent": "opencode-m10b",
@@ -22905,8 +22905,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.965316,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613364,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_00097e74": {
   "agent": "opencode-m8e",
@@ -22930,8 +22930,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653423,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613612,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_00019d9c": {
   "agent": "opencode-m10a",
@@ -23193,8 +23193,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653106,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613307,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000b259c": {
   "agent": "opencode-m11a",
@@ -23317,8 +23317,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.965339,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.661358,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000ae106": {
   "agent": "opencode-m8e",
@@ -23775,8 +23775,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653258,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613455,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0005cabe": {
   "agent": "opencode-m7c",
@@ -23941,8 +23941,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652996,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613178,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0006cebe": {
   "agent": "opencode-m7c",
@@ -23999,8 +23999,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.965277,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.661296,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0007a03c": {
   "agent": "opencode-m9c",
@@ -24478,8 +24478,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652665,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6612847,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000edc12": {
   "agent": "opencode-m6d",
@@ -24493,8 +24493,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653013,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.66132,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000d6fa0": {
   "agent": "opencode-m7e",
@@ -24581,8 +24581,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652796,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6612985,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_001372b6": {
   "agent": "opencode-m9d",
@@ -25144,8 +25144,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.965323,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613433,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000aabd4": {
   "agent": "opencode-m9e",
@@ -25190,8 +25190,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.965321,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613412,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000fb4bc": {
   "agent": "opencode-m8d",
@@ -25614,16 +25614,16 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.965319,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.661339,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000cfabe": {
   "agent": "opencode-m11b",
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653463,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613653,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0002d984": {
   "agent": "opencode-m1d",
@@ -25787,16 +25787,16 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.96532,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613407,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000bfc50": {
   "agent": "opencode-m11b",
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652777,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6612966,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_001050b0": {
   "agent": "opencode-m9d",
@@ -25963,8 +25963,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653442,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613631,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_00108282": {
   "agent": "opencode-m9d",
@@ -26044,8 +26044,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653072,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613271,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0002329e": {
   "agent": "opencode-m7b",
@@ -27002,8 +27002,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652781,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.661297,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000c3232": {
   "agent": "opencode-m9e",
@@ -27552,8 +27552,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653373,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613564,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000d1b66": {
   "agent": "opencode-m4e",
@@ -28174,8 +28174,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653175,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613376,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_00039baa": {
   "agent": "opencode-m10a",
@@ -28266,8 +28266,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652975,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613164,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_00028216": {
   "agent": "opencode-m10a",
@@ -28281,8 +28281,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652803,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6612992,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_00044512": {
   "agent": "opencode-m10a",
@@ -28477,8 +28477,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653459,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613648,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000d931c": {
   "agent": "opencode-m8e",
@@ -28618,8 +28618,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652886,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613078,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_001190d0": {
   "agent": "opencode-m9d",
@@ -28693,8 +28693,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653165,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613371,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0001f604": {
   "agent": "opencode-m10a",
@@ -28722,8 +28722,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652727,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.661292,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000db276": {
   "agent": "opencode-m10c",
@@ -28903,8 +28903,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652689,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6612868,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_00098408": {
   "agent": "opencode-m11a",
@@ -29003,8 +29003,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652934,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613111,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_001161be": {
   "agent": "opencode-m9d",
@@ -29216,8 +29216,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653246,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613443,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000da9b4": {
   "agent": "opencode-m10c",
@@ -29416,8 +29416,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653118,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.661332,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0010cd1c": {
   "agent": "opencode-m6d",
@@ -30214,8 +30214,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653413,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.66136,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000a4596": {
   "agent": "opencode-m11a",
@@ -30387,8 +30387,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653153,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613355,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0005bcf2": {
   "agent": "opencode-m10b",
@@ -30594,8 +30594,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652765,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6612954,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000cfc7e": {
   "agent": "opencode-m10c",
@@ -31169,8 +31169,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653096,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613297,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_00019e50": {
   "agent": "opencode-m7b",
@@ -31191,8 +31191,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653127,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613324,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000fafae": {
   "agent": "opencode-m8d",
@@ -31272,8 +31272,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652846,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613035,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_00030cd8": {
   "agent": "opencode-m10a",
@@ -31453,16 +31453,16 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.965263,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6612833,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000cb812": {
   "agent": "opencode-m11b",
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653316,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613503,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_00048402": {
   "agent": "opencode-m8c",
@@ -31483,8 +31483,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653394,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613586,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000f4e0a": {
   "agent": "opencode-m9d",
@@ -31665,8 +31665,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652925,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613107,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0008dcc6": {
   "agent": "opencode-m9c",
@@ -31753,8 +31753,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653285,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613479,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0003e7a4": {
   "agent": "opencode-m10a",
@@ -32504,8 +32504,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652712,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6612904,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000e202e": {
   "agent": "opencode-m11c",
@@ -32678,8 +32678,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653325,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613512,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0006ef5a": {
   "agent": "opencode-m10b",
@@ -32727,8 +32727,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.96534,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.661359,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0001a7b2": {
   "agent": "opencode-m7b",
@@ -33038,8 +33038,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652789,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6612976,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000e4b8c": {
   "agent": "opencode-m11c",
@@ -33084,8 +33084,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652696,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6612892,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0005f674": {
   "agent": "opencode-m9c",
@@ -33301,8 +33301,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652705,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.66129,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000f69f0": {
   "agent": "opencode-m9d",
@@ -33455,8 +33455,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652734,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6612926,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_00119192": {
   "agent": "opencode-m8d",
@@ -33855,8 +33855,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.965327,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.661347,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000ab09c": {
   "agent": "opencode-m9e",
@@ -33908,8 +33908,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.965305,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613247,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0010ac28": {
   "agent": "opencode-m9d",
@@ -33958,8 +33958,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9652903,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613092,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_00071668": {
   "agent": "opencode-m8c",
@@ -34075,8 +34075,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653218,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613417,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000cda42": {
   "agent": "opencode-m5d",
@@ -34259,8 +34259,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.9653358,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.661355,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_000d5482": {
   "agent": "opencode-m11c",
@@ -34406,8 +34406,8 @@
   "session": "mcu1",
   "wave": "m11b",
   "ts": 1798591951.965332,
-  "heartbeat": "2026-12-30T00:52:31+00:00",
-  "phase": "nat wave m11b: converted (verified standalone, integrated)"
+  "heartbeat": 1798592016.6613505,
+  "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED"
  },
  "FUN_0001ed8c": {
   "agent": "opencode-m7b",
