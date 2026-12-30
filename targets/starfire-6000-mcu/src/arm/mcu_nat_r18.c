@@ -39,6 +39,7 @@ register uint32_t od_r11 __asm__("r11");
 #define ODCALL4(f, a0, a1, a2, a3) ({ register uint32_t od_a0 __asm__("r0") = (uint32_t)(a0); register uint32_t od_a1 __asm__("r1") = (uint32_t)(a1); register uint32_t od_a2 __asm__("r2") = (uint32_t)(a2); register uint32_t od_a3 __asm__("r3") = (uint32_t)(a3); __asm__ __volatile__("bl " #f : "=r"(od_a0) : "r"(od_a1), "r"(od_a2), "r"(od_a3) : "cc", "memory"); od_a0; })
 #define ODBLX(fp, a0) ({ register uint32_t od_fp __asm__("r1") = (uint32_t)(fp); register uint32_t od_a0 __asm__("r0") = (uint32_t)(a0); __asm__ __volatile__("blx %1" : : "r"(od_a0), "r"(od_fp) : "r3", "cc", "memory"); })
 
+#define ODCALLV2R(f, a0, a1) ({ register uint32_t od_a1 __asm__("r1") = (uint32_t)(a1); register uint32_t od_a0 __asm__("r0") = (uint32_t)(a0); __asm__ __volatile__("bl " #f : "+r"(od_a0), "+r"(od_a1) : : "r3", "cc", "memory"); })
 #define EPILOGUE(s) __asm volatile(s)
 
 extern void FUN_00096966();
@@ -389,41 +390,41 @@ __attribute__((noinline)) void FUN_0010124c(void)
 
 /* 0x0810377e: movw r1, #0x1608; movs r0, #0x18; bl #0x96966; pop {r4, pc} */
 
-__attribute__((naked)) void FUN_0010377e(void)
+__attribute__((noinline)) void FUN_0010377e(void)
 {
-    FUN_00096966(24u, PIN1(0x1608u)); EPILOGUE("pop {r4, pc}");
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p; ODCALLV2R(FUN_00096966, 24u, PIN1(0x1608u)); EPILOGUE("pop {r4, pc}"); __builtin_unreachable();
 }
 
 
 /* 0x081037a2: movw r1, #0x15fe; movs r0, #0x18; bl #0x96966; pop {r4, pc} */
 
-__attribute__((naked)) void FUN_001037a2(void)
+__attribute__((noinline)) void FUN_001037a2(void)
 {
-    FUN_00096966(24u, PIN1(0x15feu)); EPILOGUE("pop {r4, pc}");
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p; ODCALLV2R(FUN_00096966, 24u, PIN1(0x15feu)); EPILOGUE("pop {r4, pc}"); __builtin_unreachable();
 }
 
 
 /* 0x08103844: movw r1, #0x15f6; movs r0, #0x18; bl #0x96966; pop {r4, pc} */
 
-__attribute__((naked)) void FUN_00103844(void)
+__attribute__((noinline)) void FUN_00103844(void)
 {
-    FUN_00096966(24u, PIN1(0x15f6u)); EPILOGUE("pop {r4, pc}");
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p; ODCALLV2R(FUN_00096966, 24u, PIN1(0x15f6u)); EPILOGUE("pop {r4, pc}"); __builtin_unreachable();
 }
 
 
 /* 0x08103868: movw r1, #0x15e1; movs r0, #0x18; bl #0x96966; pop {r4, pc} */
 
-__attribute__((naked)) void FUN_00103868(void)
+__attribute__((noinline)) void FUN_00103868(void)
 {
-    FUN_00096966(24u, PIN1(0x15e1u)); EPILOGUE("pop {r4, pc}");
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p; ODCALLV2R(FUN_00096966, 24u, PIN1(0x15e1u)); EPILOGUE("pop {r4, pc}"); __builtin_unreachable();
 }
 
 
 /* 0x0810388c: movw r1, #0x15d6; movs r0, #0x18; bl #0x96966; pop {r4, pc} */
 
-__attribute__((naked)) void FUN_0010388c(void)
+__attribute__((noinline)) void FUN_0010388c(void)
 {
-    FUN_00096966(24u, PIN1(0x15d6u)); EPILOGUE("pop {r4, pc}");
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p; ODCALLV2R(FUN_00096966, 24u, PIN1(0x15d6u)); EPILOGUE("pop {r4, pc}"); __builtin_unreachable();
 }
 
 
@@ -557,17 +558,17 @@ __attribute__((noinline)) void FUN_0010f8b6(void)
 
 /* 0x081100ec: ldr r1, [r4, #0x20]; mov r0, r5; blx r1 */
 
-__attribute__((naked)) void FUN_001100ec(void)
+__attribute__((noinline)) void FUN_001100ec(void)
 {
-    RET(((uint32_t (*)())*(volatile uint32_t *)(od_r4 + 32u))(od_r5));
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p; ODBLX(*(volatile uint32_t *)(od_r4 + 32u), od_r5); __builtin_unreachable();
 }
 
 
 /* 0x08110326: ldr r1, [r4, #0x20]; mov r0, r5; blx r1 */
 
-__attribute__((naked)) void FUN_00110326(void)
+__attribute__((noinline)) void FUN_00110326(void)
 {
-    RET(((uint32_t (*)())*(volatile uint32_t *)(od_r4 + 32u))(od_r5));
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p; ODBLX(*(volatile uint32_t *)(od_r4 + 32u), od_r5); __builtin_unreachable();
 }
 
 
