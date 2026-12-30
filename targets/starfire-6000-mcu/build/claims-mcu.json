@@ -25028,12 +25028,11 @@
   "wave": "m11b"
  },
  "FUN_000be33c": {
-  "agent": "opencode-m15c",
-  "heartbeat": "2026-12-30T05:26:22+00:00",
-  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+  "agent": "opencode-m14c",
+  "heartbeat": "2026-12-30T05:59:51.446284+00:00",
+  "phase": "m14c batch4 integrated+verified (full build 19791 MATCHED)",
   "session": "mcu1",
-  "ts": 1798608382.4470243,
-  "wave": "m11b"
+  "ts": 1798610391.4463017
  },
  "FUN_000be76a": {
   "agent": "opencode-m14d",
@@ -25225,12 +25224,11 @@
   "wave": "m11b"
  },
  "FUN_000bfc94": {
-  "agent": "opencode-m15c",
-  "heartbeat": "2026-12-30T05:26:22+00:00",
-  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+  "agent": "opencode-m14c",
+  "heartbeat": "2026-12-30T05:59:51.446284+00:00",
+  "phase": "m14c batch4 integrated+verified (full build 19791 MATCHED)",
   "session": "mcu1",
-  "ts": 1798608382.4471421,
-  "wave": "m11b"
+  "ts": 1798610391.4463046
  },
  "FUN_000bfdb8": {
   "agent": "opencode-m14e",
@@ -25339,12 +25337,11 @@
   "wave": "m11b"
  },
  "FUN_000c06c2": {
-  "agent": "opencode-m15c",
-  "heartbeat": "2026-12-30T05:26:22+00:00",
-  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+  "agent": "opencode-m14c",
+  "heartbeat": "2026-12-30T05:59:51.446284+00:00",
+  "phase": "m14c batch4 integrated+verified (full build 19791 MATCHED)",
   "session": "mcu1",
-  "ts": 1798608382.447077,
-  "wave": "m11b"
+  "ts": 1798610391.4463053
  },
  "FUN_000c0770": {
   "agent": "opencode-m14d",
@@ -25409,14 +25406,11 @@
   "wave": "m11b"
  },
  "FUN_000c1ac6": {
-  "agent": "opencode-m15c",
-  "heartbeat": "2026-12-30T05:26:22+00:00",
-  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+  "agent": "opencode-m14c",
+  "heartbeat": "2026-12-30T05:59:51.446284+00:00",
+  "phase": "m14c batch4 integrated+verified (full build 19791 MATCHED)",
   "session": "mcu1",
-  "ts": 1798608382.4470227,
-  "wave": "m14c",
-  "status": "MATCHED",
-  "file": "src/arm/mcu_nat_039.c"
+  "ts": 1798610391.4463058
  },
  "FUN_000c1b6c": {
   "agent": "opencode-m15c",
