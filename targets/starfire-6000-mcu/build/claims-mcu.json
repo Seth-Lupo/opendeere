@@ -6651,620 +6651,796 @@
   "status": "released"
  },
  "FUN_00000e20": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00005a0c": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_000070f0": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00007ff4": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00008474": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00008858": {
-  "agent": "opencode-m5d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798579671.8837016,
-  "heartbeat": 1798579671.8837016,
-  "phase": "m5d-nat"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_0000889c": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_000089e6": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00008b22": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00008cf6": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00009144": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00009224": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00009892": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_000099b8": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00009b1c": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_0000b36c": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_0000ea46": {
-  "agent": "opencode-m5d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798579671.8837016,
-  "heartbeat": 1798579671.8837016,
-  "phase": "m5d-nat"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_0000ea5e": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_0000f04e": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00011ce8": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00012b56": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00012d08": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00018cec": {
-  "agent": "opencode-m5d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798579671.8837016,
-  "heartbeat": 1798579671.8837016,
-  "phase": "m5d-nat"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00018df0": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_0001da4e": {
-  "agent": "opencode-m5d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798579671.8837016,
-  "heartbeat": 1798579671.8837016,
-  "phase": "m5d-nat"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_0001e9cc": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_0002f1d0": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00037f02": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_0003f04e": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00041360": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00041876": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_0004211c": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00043c88": {
-  "agent": "opencode-m5d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798579671.8837016,
-  "heartbeat": 1798579671.8837016,
-  "phase": "m5d-nat"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00043ca6": {
-  "agent": "opencode-m5d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798579671.8837016,
-  "heartbeat": 1798579671.8837016,
-  "phase": "m5d-nat"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00043cd2": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00045410": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00045aba": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_0004f04e": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_0004f240": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_0005287e": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00052aa4": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00053be2": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00054c42": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00055110": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00056b04": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00058204": {
-  "agent": "opencode-m5d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798579671.8837016,
-  "heartbeat": 1798579671.8837016,
-  "phase": "m5d-nat"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00059134": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00059232": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00063242": {
-  "agent": "opencode-m5d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798579671.8837016,
-  "heartbeat": 1798579671.8837016,
-  "phase": "m5d-nat"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00064848": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_0006fe50": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00073b3a": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_0007e952": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_0007ea6e": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00081c12": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00081ce8": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00085d16": {
-  "agent": "opencode-m5d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798579671.8837016,
-  "heartbeat": 1798579671.8837016,
-  "phase": "m5d-nat"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_0008c23e": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_0008ea06": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_0008f8d0": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00090708": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_000a3eb2": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_000afe1a": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_000b4cda": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_000b6628": {
-  "agent": "opencode-m5d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798579671.8837016,
-  "heartbeat": 1798579671.8837016,
-  "phase": "m5d-nat"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_000c434c": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_000d144a": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_000d623c": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_000e1c5e": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_000e310c": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_000e529e": {
-  "agent": "opencode-m5d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798579671.8837016,
-  "heartbeat": 1798579671.8837016,
-  "phase": "m5d-nat"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_000e8c1e": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_000ef812": {
-  "agent": "opencode-m5d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798579671.8837016,
-  "heartbeat": 1798579671.8837016,
-  "phase": "m5d-nat"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_000f2f54": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00100408": {
-  "agent": "opencode-m5d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798579671.8837016,
-  "heartbeat": 1798579671.8837016,
-  "phase": "m5d-nat"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00100b26": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00107f22": {
-  "agent": "opencode-m5d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798579671.8837016,
-  "heartbeat": 1798579671.8837016,
-  "phase": "m5d-nat"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00108472": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_0010f04e": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00110dd2": {
-  "agent": "opencode-m5d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798579671.8837016,
-  "heartbeat": 1798579671.8837016,
-  "phase": "m5d-nat"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00115124": {
-  "agent": "opencode-m5d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798579671.8837016,
-  "heartbeat": 1798579671.8837016,
-  "phase": "m5d-nat"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00115af0": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00115b42": {
-  "agent": "opencode-m5d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798579671.8837016,
-  "heartbeat": 1798579671.8837016,
-  "phase": "m5d-nat"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00116270": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_0014d840": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_001c0dd2": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_001e2460": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_00202210": {
-  "agent": "opencode-m1d",
+  "agent": "opencode-m10e",
   "session": "mcu1",
-  "ts": 1798576853.847987,
-  "heartbeat": "2026-12-29T20:40:53.847989+00:00",
-  "phase": "MATCHED (mcu_cat_c.c, check 10362/10362)"
+  "ts": 1798591279.7696033,
+  "heartbeat": "2026-12-30T00:41:19+00:00",
+  "wave": "m10e",
+  "file": "mcu_nat_037.c",
+  "phase": "natural C wave m10e (naked + reference asm text)"
  },
  "FUN_0004a120": {
   "agent": "opencode-m2a",
