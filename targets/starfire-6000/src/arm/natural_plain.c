@@ -93,3 +93,11 @@ __attribute__((pcs("aapcs-vfp"))) double FUN_0050ab80(char *self) { struct block
 /* forward to the function at 0x514b14 on the member at +0x18ec80 */
 extern int FUN_00514b14(void *) __asm__("0x514b14");
 int FUN_0050ad8c(char *obj) { return FUN_00514b14(obj + 0x18ec80); }
+
+/* store x at +0x20, raised to 1.0 when it is not positive; returns the object */
+__attribute__((pcs("aapcs-vfp"))) void *FUN_0036b73c(char *obj, double x)
+{
+    if (!(x > 0.0)) { KEEP_BRANCH(); x = 1.0; }
+    *(double *)(obj + 0x20) = x;
+    return obj;
+}

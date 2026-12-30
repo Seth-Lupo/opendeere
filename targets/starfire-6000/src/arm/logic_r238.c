@@ -4955,30 +4955,6 @@ __asm__(
 );
 }
 
-/* FUN_00514540 @0x514540 size 0x44 */
-__attribute__((naked)) void FUN_00514540(void)
-{
-__asm__(
-".word 0xe3510000\n\t"
-".word 0x0a000009\n\t"
-".word 0xed910a00\n\t"
-".word 0xeeb70ac0\n\t"
-".word 0xed800b00\n\t"
-".word 0xed910a01\n\t"
-".word 0xeeb70ac0\n\t"
-".word 0xed800b02\n\t"
-".word 0xed910a02\n\t"
-".word 0xeeb70ac0\n\t"
-".word 0xed800b04\n\t"
-".word 0xe12fff1e\n\t"
-".word 0xf2800010\n\t"
-".word 0xed800b04\n\t"
-".word 0xed800b02\n\t"
-".word 0xed800b00\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
 /* FUN_003300d4 @0x3300d4 size 0x40 */
 __attribute__((naked)) void FUN_003300d4(void)
 {
@@ -9727,19 +9703,6 @@ __asm__(
 ".word 0xed9f1b9f\n\t"
 ".word 0xee200b01\n\t"
 ".word 0xed810b00\n\t"
-".word 0xe12fff1e\n\t"
-);
-}
-
-/* FUN_0036b73c @0x36b73c size 0x18 */
-__attribute__((naked)) void FUN_0036b73c(void)
-{
-__asm__(
-".word 0xeeb50bc0\n\t"
-".word 0xeef1fa10\n\t"
-".word 0xca000000\n\t"
-".word 0xeeb70b00\n\t"
-".word 0xed800b08\n\t"
 ".word 0xe12fff1e\n\t"
 );
 }

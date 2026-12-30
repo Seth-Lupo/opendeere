@@ -27,6 +27,7 @@ if command -v arm-none-eabi-gcc >/dev/null 2>&1; then
   arm-none-eabi-gcc() {
     local extra=()
     case " $* " in
+      */natural_*_neon.c\ *) extra=(-mfpu=neon) ;;
       *_literal_o1.c\ *) extra=(-O1 -fno-tree-ccp -fno-tree-fre -fno-tree-dominator-opts -fno-tree-ter -fno-tree-vrp -fno-tree-copy-prop -fno-tree-forwprop -fno-tree-pre -fno-code-hoisting -fno-cprop-registers -fno-gcse -fno-ivopts -fno-tree-ch -fno-tree-sink -fno-shrink-wrap -fno-if-conversion -fno-if-conversion2 -fno-reorder-blocks) ;;
       *_literal_copies.c\ *) extra=(-fno-tree-ccp -fno-tree-fre -fno-tree-dominator-opts -fno-tree-ter -fno-tree-vrp -fno-tree-copy-prop -fno-tree-forwprop -fno-tree-pre -fno-code-hoisting -fno-cprop-registers -fno-gcse -fno-ivopts -fno-tree-ch -fno-tree-sink -fno-shrink-wrap -fno-if-conversion -fno-if-conversion2 -fno-tree-coalesce-vars) ;;
       *_literal.c\ *) extra=(-fno-tree-ccp -fno-tree-fre -fno-tree-dominator-opts -fno-tree-ter -fno-tree-vrp -fno-tree-copy-prop -fno-tree-forwprop -fno-tree-pre -fno-code-hoisting -flive-range-shrinkage -fno-tree-coalesce-vars) ;;
