@@ -49,6 +49,8 @@ register uint32_t od_r11 __asm__("r11");
 #define PIN(r, x) ({ register uint32_t __pin_v __asm__(r); __asm volatile("" : "=r"(__pin_v) : "0"(x)); __pin_v; })
 #define POOL(reg, s) ({ register uint32_t __pool_p __asm__(reg); __asm volatile(s : "=r"(__pool_p)); __pool_p; })
 #define BLT(s) __asm volatile("bl " s : : : "r0", "r1", "r2", "r3", "r12", "lr", "cc", "memory")
+/* leaf call: same as BLT without the lr clobber, so a non-naked body needs no lr save */
+#define BLTL(s) __asm volatile("bl " s : : : "r0", "r1", "r2", "r3", "r12", "cc", "memory")
 #define KEEP(v) __asm volatile("" : "+r"(v))
 #define BAR() __asm volatile("" ::: "memory")
 #define EPILOGUE(s) __asm volatile(s)
@@ -213,13 +215,17 @@ __attribute__((noinline)) void FUN_00103eea(void)
 }
 
 /* 0x081040cc (20 bytes) */
-__attribute__((naked)) void FUN_001040cc(void)
+__attribute__((noinline)) void FUN_001040cc(void)
 {
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
     od_r1 = 6;
     od_r0 = od_r7;
-    BLT(".-0x2b4");
-    FUN_00103e82(7, 1);
+    BLTL(".-0x2b4");
+    od_r1 = 1;
+    od_r0 = 7;
+    BLTL(".-0x256");
     EPILOGUE("pop.w {r4, r5, r6, r7, r8, sb, sl, pc}");
+    __builtin_unreachable();
 }
 
 /* 0x08104c80 (6 bytes) */
@@ -623,12 +629,13 @@ __attribute__((noinline)) void FUN_00111974(void)
 }
 
 /* 0x081164f8 (58 bytes) */
-__attribute__((naked)) void FUN_001164f8(void)
+__attribute__((noinline)) void FUN_001164f8(void)
 {
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
     od_r0 = *(uint32_t *)(od_r8 + 0x30);
     od_r0 = *(uint32_t *)(od_r0 + 4);
     if ((int)od_r0 < (int)od_r7 || (int)od_r7 < 0)
-        BLT(".-0xa4516");
+        BLTL(".-0xa4516");
     od_r0 = *(uint32_t *)(od_r8 + 0x30);
     od_r0 = *(uint32_t *)(od_r0 + 0x10);
     od_r1 = od_r7 * 3;
@@ -637,6 +644,7 @@ __attribute__((naked)) void FUN_001164f8(void)
     BAR();
     od_r4 = *(uint32_t *)(od_r6 + 0xc);
     EPILOGUE2("ldrsh.w r0, [%0, #12]\n\tcmp r0, #126\n\tbgt 1f\n\tldrsh.w r0, [%0, #12]\n\tcmp r0, #0\n\tbgt 2f\n1:\n\tbl .-0xa452e\n2:\n\tldr r0, [%0]\n\tcbnz r0, .+6", od_r4, od_r5);
+    __builtin_unreachable();
 }
 
 /* 0x081165ae (6 bytes) */
@@ -894,28 +902,31 @@ __attribute__((noinline)) void FUN_0011f95c(void)
 }
 
 /* 0x0811f9ec (28 bytes) */
-__attribute__((naked)) void FUN_0011f9ec(void)
+__attribute__((noinline)) void FUN_0011f9ec(void)
 {
-    BLT(".-0xad900");
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
+    BLTL(".-0xad900");
     od_r0 = *(uint32_t *)(od_r7 + 0x58);
     od_r4 = *(uint32_t *)(od_r0 + (od_r6 << 2));
     od_r0 = *(uint8_t *)od_r4;
     if (!(od_r0 & 1))
-        BLT(".-0xad90c");
+        BLTL(".-0xad90c");
     od_r0 = *(uint16_t *)od_r4;
     KEEP(od_r0);
     od_r0 &= ~3u;
+    __builtin_unreachable();
 }
 
 /* 0x0811fa30 (50 bytes) */
-__attribute__((naked)) void FUN_0011fa30(void)
+__attribute__((noinline)) void FUN_0011fa30(void)
 {
-    BLT(".-0xad944");
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
+    BLTL(".-0xad944");
     od_r0 = *(uint32_t *)(od_r6 + 0x58);
     od_r4 = *(uint32_t *)(od_r0 + (od_r5 << 2));
     od_r0 = *(uint8_t *)od_r4;
     if (!(od_r0 & 1))
-        BLT(".-0xad950");
+        BLTL(".-0xad950");
     od_r0 = *(uint8_t *)(od_r4 + 0x21);
     if (od_r0 == 1) {
         od_r0 = 0x14;
@@ -925,25 +936,27 @@ __attribute__((naked)) void FUN_0011fa30(void)
         od_r0 = *(uint32_t *)(od_r4 + 0x28);
         *(uint32_t *)(od_r4 + 0x14) = od_r0;
         od_r0 = od_r4;
-        BLT(".-0xadfb2");
+        BLTL(".-0xadfb2");
         od_r0 = 0;
     }
     EPILOGUE("pop {r4, r5, r6, pc}");
+    __builtin_unreachable();
 }
 
 /* 0x0811fa7a (50 bytes) */
-__attribute__((naked)) void FUN_0011fa7a(void)
+__attribute__((noinline)) void FUN_0011fa7a(void)
 {
-    BLT(".-0xad98e");
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
+    BLTL(".-0xad98e");
     od_r0 = *(uint32_t *)(od_r6 + 0x58);
     od_r4 = *(uint32_t *)(od_r0 + (od_r5 << 2));
     od_r0 = *(uint8_t *)od_r4;
     if (!(od_r0 & 1))
-        BLT(".-0xad99a");
+        BLTL(".-0xad99a");
     od_r0 = *(uint8_t *)(od_r4 + 0x21);
     if (od_r0 == 1) {
         od_r0 = od_r4;
-        BLT(".-0xadef0");
+        BLTL(".-0xadef0");
         KEEP(od_r4);
         od_r7 = od_r0;
         od_r0 = 0x14;
@@ -951,6 +964,7 @@ __attribute__((naked)) void FUN_0011fa7a(void)
     }
     od_r0 = od_r7;
     EPILOGUE("pop.w {r4, r5, r6, r7, r8, pc}");
+    __builtin_unreachable();
 }
 
 /* 0x0811faca (76 bytes) */
@@ -990,18 +1004,19 @@ __attribute__((noinline)) void FUN_0011faca(void)
 }
 
 /* 0x0811fb48 (50 bytes) */
-__attribute__((naked)) void FUN_0011fb48(void)
+__attribute__((noinline)) void FUN_0011fb48(void)
 {
-    BLT(".-0xada5c");
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
+    BLTL(".-0xada5c");
     od_r0 = *(uint32_t *)(od_r6 + 0x58);
     od_r4 = *(uint32_t *)(od_r0 + (od_r5 << 2));
     od_r0 = *(uint8_t *)od_r4;
     if (!(od_r0 & 1))
-        BLT(".-0xada68");
+        BLTL(".-0xada68");
     od_r0 = *(uint8_t *)(od_r4 + 0x21);
     if (od_r0 == 1) {
         od_r0 = od_r4;
-        BLT(".-0xadfbe");
+        BLTL(".-0xadfbe");
         KEEP(od_r4);
         od_r7 = od_r0;
         od_r0 = 0xa;
@@ -1009,19 +1024,22 @@ __attribute__((naked)) void FUN_0011fb48(void)
     }
     od_r0 = od_r7;
     EPILOGUE("pop.w {r4, r5, r6, r7, r8, pc}");
+    __builtin_unreachable();
 }
 
 /* 0x0811fbd0 (26 bytes) */
-__attribute__((naked)) void FUN_0011fbd0(void)
+__attribute__((noinline)) void FUN_0011fbd0(void)
 {
-    BLT(".-0xadaf0");
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
+    BLTL(".-0xadaf0");
     od_r0 = *(uint32_t *)(od_r6 + 0x54);
     od_r5 = *(uint32_t *)(od_r0 + (od_r4 << 2));
     od_r0 = *(uint8_t *)od_r5;
     if (!(od_r0 & 1))
-        BLT(".-0xadafc");
+        BLTL(".-0xadafc");
     od_r0 = *(uint32_t *)(od_r5 + 0x18);
     EPILOGUE("pop {r4, r5, r6, pc}");
+    __builtin_unreachable();
 }
 
 /* 0x0811fc0e (134 bytes) */
@@ -1085,17 +1103,19 @@ __attribute__((noinline)) void FUN_0011fc0e(void)
 }
 
 /* 0x0811fcac (28 bytes) */
-__attribute__((naked)) void FUN_0011fcac(void)
+__attribute__((noinline)) void FUN_0011fcac(void)
 {
-    BLT(".-0xadbcc");
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
+    BLTL(".-0xadbcc");
     od_r0 = *(uint32_t *)(od_r7 + 0x54);
     od_r4 = *(uint32_t *)(od_r0 + (od_r5 << 2));
     od_r0 = *(uint8_t *)od_r4;
     if (!(od_r0 & 1))
-        BLT(".-0xadbd8");
+        BLTL(".-0xadbd8");
     od_r0 = *(uint16_t *)od_r4;
     KEEP(od_r0);
     od_r0 &= ~0x11u;
+    __builtin_unreachable();
 }
 
 /* 0x0811fcf2 (118 bytes) */
@@ -1156,31 +1176,35 @@ __attribute__((noinline)) void FUN_0011fcf2(void)
 }
 
 /* 0x0811fd80 (32 bytes) */
-__attribute__((naked)) void FUN_0011fd80(void)
+__attribute__((noinline)) void FUN_0011fd80(void)
 {
-    BLT(".-0xadca0");
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
+    BLTL(".-0xadca0");
     od_r0 = *(uint32_t *)(od_r7 + 0x54);
     od_r5 = *(uint32_t *)(od_r0 + (od_r4 << 2));
     od_r0 = *(uint8_t *)od_r5;
     if (!(od_r0 & 1))
-        BLT(".-0xadcac");
+        BLTL(".-0xadcac");
     od_r0 = *(uint16_t *)od_r5;
     KEEP(od_r0);
     od_r0 |= od_r6;
     *(uint16_t *)od_r5 = od_r0;
     EPILOGUE("pop.w {r4, r5, r6, r7, r8, pc}");
+    __builtin_unreachable();
 }
 
 /* 0x0811fdb8 (26 bytes) */
-__attribute__((naked)) void FUN_0011fdb8(void)
+__attribute__((noinline)) void FUN_0011fdb8(void)
 {
-    BLT(".-0xadcd8");
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
+    BLTL(".-0xadcd8");
     od_r0 = *(uint32_t *)(od_r7 + 0x54);
     od_r5 = *(uint32_t *)(od_r0 + (od_r4 << 2));
     od_r0 = *(uint8_t *)od_r5;
     if (!(od_r0 & 1))
-        BLT(".-0xadce4");
+        BLTL(".-0xadce4");
     EPILOGUE("ldrh r0, [r5]\n\tbics r0, r6");
+    __builtin_unreachable();
 }
 
 /* 0x0811fdf4 (138 bytes) */
@@ -1357,9 +1381,10 @@ __attribute__((noinline)) void FUN_0012057e(void)
 }
 
 /* 0x08120618 (54 bytes) */
-__attribute__((naked)) void FUN_00120618(void)
+__attribute__((noinline)) void FUN_00120618(void)
 {
-    BLT(".-0xae5ce");
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
+    BLTL(".-0xae5ce");
     od_r0 = *(uint32_t *)(od_r7 + 0x3c);
     BAR();
     od_r0 = *(uint32_t *)(od_r0 + 0x10);
@@ -1372,13 +1397,14 @@ __attribute__((naked)) void FUN_00120618(void)
     KEEP(od_r4);
     od_r0 = *(uint8_t *)od_r4;
     if (!(od_r0 & 1))
-        BLT(".-0xae5e6");
+        BLTL(".-0xae5e6");
     od_r6 = *(uint32_t *)(od_r5 + 0xc);
     *(uint32_t *)(od_r6 + 8) = *(uint32_t *)(od_r4 + 0x1c);
     *(uint32_t *)(od_r6 + 0xc) = *(uint32_t *)(od_r4 + 0x18);
     *(uint32_t *)(od_r6 + 4) = *(uint32_t *)(od_r4 + 0x10);
     od_r0 = *(uint16_t *)od_r4;
     EPILOGUE1("bic.w r0, r0, #1", od_r0);
+    __builtin_unreachable();
 }
 
 /* 0x081207f6 (38 bytes) */
@@ -1403,16 +1429,18 @@ __attribute__((noinline)) void FUN_001207f6(void)
 }
 
 /* 0x08120a84 (26 bytes) */
-__attribute__((naked)) void FUN_00120a84(void)
+__attribute__((noinline)) void FUN_00120a84(void)
 {
-    BLT(".-0xae9e6");
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
+    BLTL(".-0xae9e6");
     od_r0 = *(uint32_t *)(od_r6 + 0x5c);
     od_r5 = *(uint32_t *)(od_r0 + (od_r4 << 2));
     od_r0 = *(uint8_t *)od_r5;
     if (!(od_r0 & 1))
-        BLT(".-0xae9f2");
+        BLTL(".-0xae9f2");
     od_r0 = *(uint32_t *)(od_r5 + 8);
     EPILOGUE("pop {r4, r5, r6, pc}");
+    __builtin_unreachable();
 }
 
 /* 0x08120ac4 (28 bytes) */
@@ -1668,17 +1696,19 @@ __attribute__((noinline)) void FUN_00121442(void)
 }
 
 /* 0x081214dc (28 bytes) */
-__attribute__((naked)) void FUN_001214dc(void)
+__attribute__((noinline)) void FUN_001214dc(void)
 {
-    BLT(".-0xaf43e");
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
+    BLTL(".-0xaf43e");
     od_r0 = *(uint32_t *)(od_r7 + 0x5c);
     od_r4 = *(uint32_t *)(od_r0 + (od_r6 << 2));
     od_r0 = *(uint8_t *)od_r4;
     if (!(od_r0 & 1))
-        BLT(".-0xaf44a");
+        BLTL(".-0xaf44a");
     od_r0 = *(uint16_t *)od_r4;
     KEEP(od_r0);
     od_r0 &= ~1u;
+    __builtin_unreachable();
 }
 
 /* 0x08121552 (8 bytes) */
