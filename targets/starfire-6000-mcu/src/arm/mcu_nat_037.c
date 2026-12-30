@@ -4,6 +4,9 @@
  * ARMCC pool-load accessors (m8a recipe). Every entry was compiled with the
  * build's gcc -Os flags and byte-compared against the reference image
  * (out/waves/notes/m10e_nat.md).
+
+ * Wave m14f (opencode-m14d): naked dropped - noinline + __builtin_unreachable() after the asm block
+ * (m14d/m14e recipes, out/waves/notes/m14f_nat.md).
  */
 typedef unsigned char uint8_t;
 typedef unsigned short uint16_t;
@@ -374,7 +377,7 @@ extern void FUN_0011a434();
 extern void FUN_0011ae98();
 extern void FUN_0014d52c();
 
-__attribute__((naked)) void FUN_00000e20(void)
+__attribute__((noinline)) void FUN_00000e20(void)
 {
     __asm volatile(
         "ldr r0, [pc, #0x2a0]\n"
@@ -632,8 +635,9 @@ __attribute__((naked)) void FUN_00000e20(void)
         "nop \n"
         "b .-0xf0\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00005a0c(void)
+__attribute__((noinline)) void FUN_00005a0c(void)
 {
     __asm volatile(
         "bne .+0x58\n"
@@ -694,8 +698,9 @@ __attribute__((naked)) void FUN_00005a0c(void)
         "ldr r0, [sp, #0xe8]\n"
         "strb r1, [r0]\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000070f0(void)
+__attribute__((noinline)) void FUN_000070f0(void)
 {
     __asm volatile(
         "ldrh.w sb, [sl, r3]\n"
@@ -1159,8 +1164,9 @@ __attribute__((naked)) void FUN_000070f0(void)
         "add sp, #0x24\n"
         "pop.w {r4, r5, r6, r7, r8, sb, sl, fp, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00007ff4(void)
+__attribute__((noinline)) void FUN_00007ff4(void)
 {
     __asm volatile(
         "sub.w sp, sp, #0x490\n"
@@ -1581,8 +1587,9 @@ __attribute__((naked)) void FUN_00007ff4(void)
         "add ip, r0\n"
         "lsrs r2, r2, #0x20\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00008474(void)
+__attribute__((noinline)) void FUN_00008474(void)
 {
     __asm volatile(
         "mov r8, r0\n"
@@ -1638,8 +1645,9 @@ __attribute__((naked)) void FUN_00008474(void)
         "lsls r4, r0, #9\n"
         "strb r0, [r6, #2]\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00008858(void)
+__attribute__((noinline)) void FUN_00008858(void)
 {
     __asm volatile(
         "mov r4, r0\n"
@@ -1656,8 +1664,9 @@ __attribute__((naked)) void FUN_00008858(void)
         "nop \n"
         "b .-0x16\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_0000889c(void)
+__attribute__((noinline)) void FUN_0000889c(void)
 {
     __asm volatile(
         "mov r4, r0\n"
@@ -1787,8 +1796,9 @@ __attribute__((naked)) void FUN_0000889c(void)
         "lsls r0, r5, #9\n"
         "strb r0, [r6, #2]\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000089e6(void)
+__attribute__((noinline)) void FUN_000089e6(void)
 {
     __asm volatile(
         "mov r4, r0\n"
@@ -1841,8 +1851,9 @@ __attribute__((naked)) void FUN_000089e6(void)
         "lsls r0, r7, #9\n"
         "strb r0, [r6, #2]\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00008b22(void)
+__attribute__((noinline)) void FUN_00008b22(void)
 {
     __asm volatile(
         "sub sp, #0x40\n"
@@ -2014,8 +2025,9 @@ __attribute__((naked)) void FUN_00008b22(void)
         "movs r0, r0\n"
         "bics r0, r0, #0x16a\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00008cf6(void)
+__attribute__((noinline)) void FUN_00008cf6(void)
 {
     __asm volatile(
         "sub sp, #0x58\n"
@@ -2432,8 +2444,9 @@ __attribute__((naked)) void FUN_00008cf6(void)
         "movs r0, r0\n"
         "movs r0, r0\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00009144(void)
+__attribute__((noinline)) void FUN_00009144(void)
 {
     __asm volatile(
         "mov r4, r0\n"
@@ -2484,8 +2497,9 @@ __attribute__((naked)) void FUN_00009144(void)
         "lsls r0, r1, #0xb\n"
         "strb r0, [r6, #2]\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00009224(void)
+__attribute__((noinline)) void FUN_00009224(void)
 {
     __asm volatile(
         "sub sp, #0x60\n"
@@ -3067,8 +3081,9 @@ __attribute__((naked)) void FUN_00009224(void)
         "movs r0, r0\n"
         "movs r0, r0\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00009892(void)
+__attribute__((noinline)) void FUN_00009892(void)
 {
     __asm volatile(
         "mov r5, r0\n"
@@ -3117,8 +3132,9 @@ __attribute__((naked)) void FUN_00009892(void)
         "lsls r0, r6, #0xb\n"
         "strb r0, [r6, #2]\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000099b8(void)
+__attribute__((noinline)) void FUN_000099b8(void)
 {
     __asm volatile(
         "mov r4, r0\n"
@@ -3184,8 +3200,9 @@ __attribute__((naked)) void FUN_000099b8(void)
         "movs r1, r0\n"
         "rsb.w r0, r8, #0x16a0000\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00009b1c(void)
+__attribute__((noinline)) void FUN_00009b1c(void)
 {
     __asm volatile(
         "mov r6, r0\n"
@@ -3276,8 +3293,9 @@ __attribute__((naked)) void FUN_00009b1c(void)
         "movs r5, #0x20\n"
         "lsls r4, r4, #1\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_0000b36c(void)
+__attribute__((noinline)) void FUN_0000b36c(void)
 {
     __asm volatile(
         "strh r5, [r2, r5]\n"
@@ -3373,8 +3391,9 @@ __attribute__((naked)) void FUN_0000b36c(void)
         "mov r0, r6\n"
         "pop.w {r4, r5, r6, r7, r8, sb, sl, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_0000ea46(void)
+__attribute__((noinline)) void FUN_0000ea46(void)
 {
     __asm volatile(
         "mov sb, r0\n"
@@ -3388,8 +3407,9 @@ __attribute__((naked)) void FUN_0000ea46(void)
         "ldr r0, [r0]\n"
         "str.w r0, [r8, #0x1c]\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_0000ea5e(void)
+__attribute__((noinline)) void FUN_0000ea5e(void)
 {
     __asm volatile(
         "movs r0, #0x2c\n"
@@ -3496,8 +3516,9 @@ __attribute__((naked)) void FUN_0000ea5e(void)
         "add sp, #0x10\n"
         "pop.w {r4, r5, r6, r7, r8, sb, sl, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_0000f04e(void)
+__attribute__((noinline)) void FUN_0000f04e(void)
 {
     __asm volatile(
         "movs r4, r0\n"
@@ -3555,8 +3576,9 @@ __attribute__((naked)) void FUN_0000f04e(void)
         "bl FUN_000ac180\n"
         "add r4, r0\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00011ce8(void)
+__attribute__((noinline)) void FUN_00011ce8(void)
 {
     __asm volatile(
         "cmp r0, r1\n"
@@ -3709,8 +3731,9 @@ __attribute__((naked)) void FUN_00011ce8(void)
         "strb r0, [r5]\n"
         "b .-0x2f2\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00012b56(void)
+__attribute__((noinline)) void FUN_00012b56(void)
 {
     __asm volatile(
         ".inst.w 0xeef0ba60\n"
@@ -3834,8 +3857,9 @@ __attribute__((naked)) void FUN_00012b56(void)
         ".inst.w 0xecbd8b0a\n"
         "pop.w {r4, r5, r6, r7, r8, sb, sl, fp, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00012d08(void)
+__attribute__((noinline)) void FUN_00012d08(void)
 {
     __asm volatile(
         "mov fp, r0\n"
@@ -3980,8 +4004,9 @@ __attribute__((naked)) void FUN_00012d08(void)
         "add sp, #0x10\n"
         "pop.w {r4, r5, r6, r7, r8, sb, sl, fp, ip, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00018cec(void)
+__attribute__((noinline)) void FUN_00018cec(void)
 {
     __asm volatile(
         "movs r0, #0x14\n"
@@ -3997,8 +4022,9 @@ __attribute__((naked)) void FUN_00018cec(void)
         ".inst.n 0x1c60\n"
         "uxtb r4, r0\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00018df0(void)
+__attribute__((noinline)) void FUN_00018df0(void)
 {
     __asm volatile(
         "asrs r0, r0, #0x20\n"
@@ -4026,8 +4052,9 @@ __attribute__((naked)) void FUN_00018df0(void)
         "pop {r4, pc}\n"
         "bx lr\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_0001da4e(void)
+__attribute__((noinline)) void FUN_0001da4e(void)
 {
     __asm volatile(
         "ldr.w r0, [r4, #0x9c]\n"
@@ -4048,8 +4075,9 @@ __attribute__((naked)) void FUN_0001da4e(void)
         "mov r0, r5\n"
         "b .-0x1fe\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_0001e9cc(void)
+__attribute__((noinline)) void FUN_0001e9cc(void)
 {
     __asm volatile(
         "ldrb r0, [r0]\n"
@@ -4183,8 +4211,9 @@ __attribute__((naked)) void FUN_0001e9cc(void)
         "add sp, #0x5c\n"
         "pop.w {r4, r5, r6, r7, r8, sb, sl, fp, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_0002f1d0(void)
+__attribute__((noinline)) void FUN_0002f1d0(void)
 {
     __asm volatile(
         "stc2l p6, c4, [fp, #-0x10]\n"
@@ -4219,8 +4248,9 @@ __attribute__((naked)) void FUN_0002f1d0(void)
         "mov r0, r4\n"
         "b .-0x9e\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00037f02(void)
+__attribute__((noinline)) void FUN_00037f02(void)
 {
     __asm volatile(
         "str r0, [sp, #0x34]\n"
@@ -4471,8 +4501,9 @@ __attribute__((naked)) void FUN_00037f02(void)
         "str r0, [r1, #0x38]\n"
         "bx lr\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_0003f04e(void)
+__attribute__((noinline)) void FUN_0003f04e(void)
 {
     __asm volatile(
         "bic r0, r0, #0x40\n"
@@ -4535,8 +4566,9 @@ __attribute__((naked)) void FUN_0003f04e(void)
         "b .+0x4\n"
         "b .+0xc\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00041360(void)
+__attribute__((noinline)) void FUN_00041360(void)
 {
     __asm volatile(
         "movs r0, #0\n"
@@ -4570,8 +4602,9 @@ __attribute__((naked)) void FUN_00041360(void)
         "nop \n"
         "b .-0x30\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00041876(void)
+__attribute__((noinline)) void FUN_00041876(void)
 {
     __asm volatile(
         "ldr r0, [sp, #8]\n"
@@ -4706,8 +4739,9 @@ __attribute__((naked)) void FUN_00041876(void)
         "add sp, #0x2c\n"
         "pop.w {r4, r5, r6, r7, r8, sb, sl, fp, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_0004211c(void)
+__attribute__((noinline)) void FUN_0004211c(void)
 {
     __asm volatile(
         "tst.w r6, #2\n"
@@ -4743,8 +4777,9 @@ __attribute__((naked)) void FUN_0004211c(void)
         "str r0, [sp, #4]\n"
         "nop \n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00043c88(void)
+__attribute__((noinline)) void FUN_00043c88(void)
 {
     __asm volatile(
         "ldrh.w r2, [r4, #1]\n"
@@ -4758,8 +4793,9 @@ __attribute__((naked)) void FUN_00043c88(void)
         "mov r4, r0\n"
         "tst.w r5, #0x80\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00043ca6(void)
+__attribute__((noinline)) void FUN_00043ca6(void)
 {
     __asm volatile(
         "beq .+0x66\n"
@@ -4782,8 +4818,9 @@ __attribute__((naked)) void FUN_00043ca6(void)
         "b .+0x14\n"
         "cmp r4, #8\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00043cd2(void)
+__attribute__((noinline)) void FUN_00043cd2(void)
 {
     __asm volatile(
         "beq .+0x20\n"
@@ -4812,8 +4849,9 @@ __attribute__((naked)) void FUN_00043cd2(void)
         "mov r0, r4\n"
         "pop.w {r2, r3, r4, r5, r6, r7, r8, sb, sl, fp, ip, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00045410(void)
+__attribute__((noinline)) void FUN_00045410(void)
 {
     __asm volatile(
         "add.w r0, r4, #0x1d4\n"
@@ -4906,8 +4944,9 @@ __attribute__((naked)) void FUN_00045410(void)
         "add sp, #0x2c\n"
         "pop.w {r4, r5, r6, r7, r8, sb, sl, fp, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00045aba(void)
+__attribute__((noinline)) void FUN_00045aba(void)
 {
     __asm volatile(
         "ldrb.w r0, [r8, #0x24b]\n"
@@ -4954,8 +4993,9 @@ __attribute__((naked)) void FUN_00045aba(void)
         "add sp, #0x24\n"
         "pop.w {r4, r5, r6, r7, r8, sb, sl, fp, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_0004f04e(void)
+__attribute__((noinline)) void FUN_0004f04e(void)
 {
     __asm volatile(
         "asrs r7, r0, #3\n"
@@ -5026,8 +5066,9 @@ __attribute__((naked)) void FUN_0004f04e(void)
         "add.w r0, r1, r0, lsl #1\n"
         "add.w r1, r4, r4, lsl #3\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_0004f240(void)
+__attribute__((noinline)) void FUN_0004f240(void)
 {
     __asm volatile(
         "lsls r4, r0, #7\n"
@@ -5086,8 +5127,9 @@ __attribute__((naked)) void FUN_0004f240(void)
         "add.w r1, r5, r1, lsl #2\n"
         "b .+0xe\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_0005287e(void)
+__attribute__((noinline)) void FUN_0005287e(void)
 {
     __asm volatile(
         "ldrh r0, [r6, #0x3e]\n"
@@ -5262,8 +5304,9 @@ __attribute__((naked)) void FUN_0005287e(void)
         "ldr r0, [sp]\n"
         "b .-0x1a8\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00052aa4(void)
+__attribute__((noinline)) void FUN_00052aa4(void)
 {
     __asm volatile(
         "lsls r0, r0, #2\n"
@@ -5407,8 +5450,9 @@ __attribute__((naked)) void FUN_00052aa4(void)
         "ldr r0, [sp]\n"
         "b .-0x174\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00053be2(void)
+__attribute__((noinline)) void FUN_00053be2(void)
 {
     __asm volatile(
         "adds r1, #0x70\n"
@@ -5533,8 +5577,9 @@ __attribute__((naked)) void FUN_00053be2(void)
         "str r2, [r0]\n"
         "bx lr\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00054c42(void)
+__attribute__((noinline)) void FUN_00054c42(void)
 {
     __asm volatile(
         "tst.w r7, #2\n"
@@ -5655,8 +5700,9 @@ __attribute__((naked)) void FUN_00054c42(void)
         "mov.w sl, #0x800\n"
         "nop \n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00055110(void)
+__attribute__((noinline)) void FUN_00055110(void)
 {
     __asm volatile(
         "ldr r0, [sp, #0x24]\n"
@@ -5756,8 +5802,9 @@ __attribute__((naked)) void FUN_00055110(void)
         "str r0, [sp, #0x20]\n"
         "nop \n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00056b04(void)
+__attribute__((noinline)) void FUN_00056b04(void)
 {
     __asm volatile(
         "beq .+0xa\n"
@@ -5857,8 +5904,9 @@ __attribute__((naked)) void FUN_00056b04(void)
         "movs r0, #0\n"
         "pop.w {r3, r4, r5, r6, r7, r8, sb, sl, fp, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00058204(void)
+__attribute__((noinline)) void FUN_00058204(void)
 {
     __asm volatile(
         "bne .+0x12\n"
@@ -5877,8 +5925,9 @@ __attribute__((naked)) void FUN_00058204(void)
         "add sp, #0x14\n"
         "pop.w {r4, r5, r6, r7, r8, sb, sl, fp, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00059134(void)
+__attribute__((noinline)) void FUN_00059134(void)
 {
     __asm volatile(
         "lsls r2, r0, #0x18\n"
@@ -5974,8 +6023,9 @@ __attribute__((naked)) void FUN_00059134(void)
         "cmp r0, #0\n"
         "ble .+0x14\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00059232(void)
+__attribute__((noinline)) void FUN_00059232(void)
 {
     __asm volatile(
         "ldrh.w r0, [r4, #0x2fe]\n"
@@ -6370,8 +6420,9 @@ __attribute__((naked)) void FUN_00059232(void)
         "add sp, #0x34\n"
         "pop.w {r4, r5, r6, r7, r8, sb, sl, fp, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00063242(void)
+__attribute__((noinline)) void FUN_00063242(void)
 {
     __asm volatile(
         "ands r0, r5\n"
@@ -6399,8 +6450,9 @@ __attribute__((naked)) void FUN_00063242(void)
         "ldrh r0, [r3, #4]\n"
         "movs r2, r0\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00064848(void)
+__attribute__((noinline)) void FUN_00064848(void)
 {
     __asm volatile(
         ".inst.n 0x1df1\n"
@@ -6594,8 +6646,9 @@ __attribute__((naked)) void FUN_00064848(void)
         "str r0, [sp, #0x3c]\n"
         "b.w .-0x828\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_0006fe50(void)
+__attribute__((noinline)) void FUN_0006fe50(void)
 {
     __asm volatile(
         "add.w r8, r8, #1\n"
@@ -6653,8 +6706,9 @@ __attribute__((naked)) void FUN_0006fe50(void)
         "lsls r7, r3, #0x1f\n"
         "movs r5, r1\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00073b3a(void)
+__attribute__((noinline)) void FUN_00073b3a(void)
 {
     __asm volatile(
         "str.w r8, [sp]\n"
@@ -6862,8 +6916,9 @@ __attribute__((naked)) void FUN_00073b3a(void)
         "add sp, #0x2c\n"
         "pop.w {r4, r5, r6, r7, r8, sb, sl, fp, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_0007e952(void)
+__attribute__((noinline)) void FUN_0007e952(void)
 {
     __asm volatile(
         ".inst.w 0xfb4fb300\n"
@@ -6912,8 +6967,9 @@ __attribute__((naked)) void FUN_0007e952(void)
         "str r0, [r4, r1]\n"
         "pop.w {r4, r5, r6, r7, r8, sb, sl, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_0007ea6e(void)
+__attribute__((noinline)) void FUN_0007ea6e(void)
 {
     __asm volatile(
         "bl FUN_000de992\n"
@@ -7088,8 +7144,9 @@ __attribute__((naked)) void FUN_0007ea6e(void)
         "add sp, #0xf4\n"
         "pop.w {r4, r5, r6, r7, r8, sb, sl, fp, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00081c12(void)
+__attribute__((noinline)) void FUN_00081c12(void)
 {
     __asm volatile(
         ".inst.w 0xf9cb4606\n"
@@ -7176,8 +7233,9 @@ __attribute__((naked)) void FUN_00081c12(void)
         "movs r0, #0\n"
         "bl FUN_00080f80\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00081ce8(void)
+__attribute__((noinline)) void FUN_00081ce8(void)
 {
     __asm volatile(
         "mov r6, r0\n"
@@ -7236,8 +7294,9 @@ __attribute__((naked)) void FUN_00081ce8(void)
         "bl FUN_000811ba\n"
         "b .-0x262\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00085d16(void)
+__attribute__((noinline)) void FUN_00085d16(void)
 {
     __asm volatile(
         "add.w r0, r8, #4\n"
@@ -7255,8 +7314,9 @@ __attribute__((naked)) void FUN_00085d16(void)
         "strb r0, [r3, #0xf]\n"
         "strb r6, [r3, #5]\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_0008c23e(void)
+__attribute__((noinline)) void FUN_0008c23e(void)
 {
     __asm volatile(
         "bl FUN_000d3392\n"
@@ -7630,8 +7690,9 @@ __attribute__((naked)) void FUN_0008c23e(void)
         "mov r0, r6\n"
         "b .-0x46c\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_0008ea06(void)
+__attribute__((noinline)) void FUN_0008ea06(void)
 {
     __asm volatile(
         "cbz r0, .+0x18\n"
@@ -7679,8 +7740,9 @@ __attribute__((naked)) void FUN_0008ea06(void)
         "ldr r0, [sp, #8]\n"
         "b .-0x2e2\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_0008f8d0(void)
+__attribute__((noinline)) void FUN_0008f8d0(void)
 {
     __asm volatile(
         "cdp2 p0, #9, c2, c12, c0, #0\n"
@@ -7980,8 +8042,9 @@ __attribute__((naked)) void FUN_0008f8d0(void)
         "movs r0, #1\n"
         "b .-0x2de\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00090708(void)
+__attribute__((noinline)) void FUN_00090708(void)
 {
     __asm volatile(
         "mov r0, r4\n"
@@ -8014,8 +8077,9 @@ __attribute__((naked)) void FUN_00090708(void)
         "movs r0, #1\n"
         "b .-0x62a\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000a3eb2(void)
+__attribute__((noinline)) void FUN_000a3eb2(void)
 {
     __asm volatile(
         "stc2 p2, c14, [r6], {0xfd}\n"
@@ -8474,8 +8538,9 @@ __attribute__((naked)) void FUN_000a3eb2(void)
         "lsls r2, r7, #0x18\n"
         "strb r6, [r6, #2]\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000afe1a(void)
+__attribute__((noinline)) void FUN_000afe1a(void)
 {
     __asm volatile(
         "tst.w r0, #4\n"
@@ -8606,8 +8671,9 @@ __attribute__((naked)) void FUN_000afe1a(void)
         "movs r0, #0xca\n"
         "pop.w {r4, r5, r6, r7, r8, sb, sl, fp, ip, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000b4cda(void)
+__attribute__((noinline)) void FUN_000b4cda(void)
 {
     __asm volatile(
         "ldr r0, [sp, #0x84]\n"
@@ -9250,8 +9316,9 @@ __attribute__((naked)) void FUN_000b4cda(void)
         "ldrb r4, [r0, #0xb]\n"
         "strb r6, [r3, #5]\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000b6628(void)
+__attribute__((noinline)) void FUN_000b6628(void)
 {
     __asm volatile(
         "mla r0, r2, r4, sb\n"
@@ -9272,8 +9339,9 @@ __attribute__((naked)) void FUN_000b6628(void)
         "add sp, #0x84\n"
         "pop.w {r4, r5, r6, r7, r8, sb, sl, fp, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000c434c(void)
+__attribute__((noinline)) void FUN_000c434c(void)
 {
     __asm volatile(
         "b .+0x16\n"
@@ -9502,8 +9570,9 @@ __attribute__((naked)) void FUN_000c434c(void)
         "add sp, #0x34\n"
         "pop {r4, r5, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000d144a(void)
+__attribute__((noinline)) void FUN_000d144a(void)
 {
     __asm volatile(
         "movw r1, #0x246d\n"
@@ -9662,8 +9731,9 @@ __attribute__((naked)) void FUN_000d144a(void)
         "bl FUN_000d112c\n"
         "pop {r3, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000d623c(void)
+__attribute__((noinline)) void FUN_000d623c(void)
 {
     __asm volatile(
         "adr r5, .+0x3e8\n"
@@ -9728,8 +9798,9 @@ __attribute__((naked)) void FUN_000d623c(void)
         "udiv r0, r1, r0\n"
         "bx lr\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000e1c5e(void)
+__attribute__((noinline)) void FUN_000e1c5e(void)
 {
     __asm volatile(
         "ldm r1, {r0, r1}\n"
@@ -9771,8 +9842,9 @@ __attribute__((naked)) void FUN_000e1c5e(void)
         "add sp, #0x1c\n"
         "pop.w {r4, r5, r6, r7, r8, sb, sl, fp, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000e310c(void)
+__attribute__((noinline)) void FUN_000e310c(void)
 {
     __asm volatile(
         "ldr r0, [r4, #0x14]\n"
@@ -9835,8 +9907,9 @@ __attribute__((naked)) void FUN_000e310c(void)
         "mov r0, r6\n"
         "pop {r4, r5, r6, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000e529e(void)
+__attribute__((noinline)) void FUN_000e529e(void)
 {
     __asm volatile(
         "ldrb r0, [r4, #5]\n"
@@ -9852,8 +9925,9 @@ __attribute__((naked)) void FUN_000e529e(void)
         "bl FUN_000e5280\n"
         "pop {r4, r5, r6, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000e8c1e(void)
+__attribute__((noinline)) void FUN_000e8c1e(void)
 {
     __asm volatile(
         "ldrh r0, [r4]\n"
@@ -9889,8 +9963,9 @@ __attribute__((naked)) void FUN_000e8c1e(void)
         ".inst.n 0x1c68\n"
         "uxtb r5, r0\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000ef812(void)
+__attribute__((noinline)) void FUN_000ef812(void)
 {
     __asm volatile(
         "ldrb r0, [r0]\n"
@@ -9903,8 +9978,9 @@ __attribute__((naked)) void FUN_000ef812(void)
         "mov r0, sb\n"
         "pop.w {r4, r5, r6, r7, r8, sb, sl, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_000f2f54(void)
+__attribute__((noinline)) void FUN_000f2f54(void)
 {
     __asm volatile(
         "bl FUN_000f2db2\n"
@@ -10047,8 +10123,9 @@ __attribute__((naked)) void FUN_000f2f54(void)
         ".inst.w 0xecbd8b04\n"
         "pop.w {r4, r5, r6, r7, r8, sb, sl, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00100408(void)
+__attribute__((noinline)) void FUN_00100408(void)
 {
     __asm volatile(
         "lsrs r0, r2, #0x1c\n"
@@ -10069,8 +10146,9 @@ __attribute__((naked)) void FUN_00100408(void)
         "bl FUN_000a60c8\n"
         "pop.w {r4, r5, r6, r7, r8, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00100b26(void)
+__attribute__((noinline)) void FUN_00100b26(void)
 {
     __asm volatile(
         "lsls r5, r0, #2\n"
@@ -10134,8 +10212,9 @@ __attribute__((naked)) void FUN_00100b26(void)
         ".inst.n 0x1c60\n"
         "uxtb r4, r0\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00107f22(void)
+__attribute__((noinline)) void FUN_00107f22(void)
 {
     __asm volatile(
         "bl FUN_000db8f0\n"
@@ -10151,8 +10230,9 @@ __attribute__((naked)) void FUN_00107f22(void)
         "pop.w {r3, r4, r5, r6, r7, r8, sb, sl, fp, pc}\n"
         "bx lr\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00108472(void)
+__attribute__((noinline)) void FUN_00108472(void)
 {
     __asm volatile(
         "lsrs r0, r0, #0x1c\n"
@@ -10191,8 +10271,9 @@ __attribute__((naked)) void FUN_00108472(void)
         "bl FUN_00108018\n"
         "nop \n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_0010f04e(void)
+__attribute__((noinline)) void FUN_0010f04e(void)
 {
     __asm volatile(
         "bl FUN_0010d7b6\n"
@@ -10708,8 +10789,9 @@ __attribute__((naked)) void FUN_0010f04e(void)
         "adds r5, #0x20\n"
         "adds r4, #0x3c\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00110dd2(void)
+__attribute__((noinline)) void FUN_00110dd2(void)
 {
     __asm volatile(
         "ldr r1, [r0, #0x10]\n"
@@ -10733,8 +10815,9 @@ __attribute__((naked)) void FUN_00110dd2(void)
         "ldrb r0, [r5]\n"
         "pop.w {r1, r2, r3, r4, r5, r6, r7, r8, sb, sl, fp, pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00115124(void)
+__attribute__((noinline)) void FUN_00115124(void)
 {
     __asm volatile(
         "ldr r0, [pc, #0x94]\n"
@@ -10759,8 +10842,9 @@ __attribute__((naked)) void FUN_00115124(void)
         "add sp, #0x34\n"
         "pop {pc}\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00115af0(void)
+__attribute__((noinline)) void FUN_00115af0(void)
 {
     __asm volatile(
         "movs r5, #0\n"
@@ -10797,8 +10881,9 @@ __attribute__((naked)) void FUN_00115af0(void)
         "bl FUN_000a675e\n"
         "b .-0x1c\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00115b42(void)
+__attribute__((noinline)) void FUN_00115b42(void)
 {
     __asm volatile(
         "movs r0, #0\n"
@@ -10824,8 +10909,9 @@ __attribute__((naked)) void FUN_00115b42(void)
         "nop \n"
         "b .+0x0\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00116270(void)
+__attribute__((noinline)) void FUN_00116270(void)
 {
     __asm volatile(
         "sub sp, #0x30\n"
@@ -11042,8 +11128,9 @@ __attribute__((naked)) void FUN_00116270(void)
         "movs r4, #0x68\n"
         "strb r6, [r6, #2]\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_0014d840(void)
+__attribute__((noinline)) void FUN_0014d840(void)
 {
     __asm volatile(
         "ldr r1, [pc, #0x2d8]\n"
@@ -11376,8 +11463,9 @@ __attribute__((naked)) void FUN_0014d840(void)
         "strh r0, [r0]\n"
         "ands r0, r0\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_001c0dd2(void)
+__attribute__((noinline)) void FUN_001c0dd2(void)
 {
     __asm volatile(
         "asrs r5, r2, #0x1d\n"
@@ -11431,8 +11519,9 @@ __attribute__((naked)) void FUN_001c0dd2(void)
         "subs r4, #0x7e\n"
         "cmp r2, #0x48\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_001e2460(void)
+__attribute__((noinline)) void FUN_001e2460(void)
 {
     __asm volatile(
         "ldrb r2, [r5, r5]\n"
@@ -11474,8 +11563,9 @@ __attribute__((naked)) void FUN_001e2460(void)
         "str r5, [r0, r4]\n"
         "lsrs r4, r0, #0x16\n"
     );
+    __builtin_unreachable();
 }
-__attribute__((naked)) void FUN_00202210(void)
+__attribute__((noinline)) void FUN_00202210(void)
 {
     __asm volatile(
         "strb r6, [r3, #1]\n"
@@ -11594,4 +11684,5 @@ __attribute__((naked)) void FUN_00202210(void)
         "lsrs r6, r5, #3\n"
         "lsrs r7, r4, #0xd\n"
     );
+    __builtin_unreachable();
 }
