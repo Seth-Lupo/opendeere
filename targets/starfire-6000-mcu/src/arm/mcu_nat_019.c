@@ -6,6 +6,8 @@
 
 typedef unsigned int uint32_t;
 
+#define EPILOGUE(s) __asm volatile(s)
+
 
 /* 0x0800cefa: bx lr ; movs r0, #0 ; b #0x800cefa */
 
@@ -26,7 +28,7 @@ __attribute__((section(".text.FUN_0000cefa"))) void FUN_0800cefc(void)
 static __attribute__((noinline, noipa, section(".text.FUN_00017696"))) void FUN_00017696(uint32_t unused)
 {
     (void)unused;
-    __asm volatile("pop {r4, pc}");
+    EPILOGUE("pop {r4, pc}");
     __builtin_unreachable();
 }
 
@@ -56,7 +58,7 @@ __attribute__((section(".text.FUN_00019ac6"))) void FUN_08019ac8(void)
 static __attribute__((noinline, noipa, section(".text.FUN_00019c64"))) void FUN_00019c64(uint32_t unused)
 {
     (void)unused;
-    __asm volatile("pop.w {r4, r5, r6, r7, r8, pc}");
+    EPILOGUE("pop.w {r4, r5, r6, r7, r8, pc}");
     __builtin_unreachable();
 }
 
@@ -114,7 +116,7 @@ __attribute__((section(".text.FUN_0001a260"))) void FUN_0801a262(void)
 static __attribute__((noinline, noipa, section(".text.FUN_0001a448"))) void FUN_0001a448(uint32_t unused)
 {
     (void)unused;
-    __asm volatile("pop {r4, r5, r6, pc}");
+    EPILOGUE("pop {r4, r5, r6, pc}");
     __builtin_unreachable();
 }
 
@@ -130,7 +132,7 @@ __attribute__((section(".text.FUN_0001a448"))) void FUN_0801a44a(void)
 static __attribute__((noinline, noipa, section(".text.FUN_0001a462"))) void FUN_0001a462(uint32_t unused)
 {
     (void)unused;
-    __asm volatile("pop {r4, r5, r6, pc}");
+    EPILOGUE("pop {r4, r5, r6, pc}");
     __builtin_unreachable();
 }
 
@@ -146,7 +148,7 @@ __attribute__((section(".text.FUN_0001a462"))) void FUN_0801a464(void)
 static __attribute__((noinline, noipa, section(".text.FUN_0001d292"))) void FUN_0001d292(uint32_t unused)
 {
     (void)unused;
-    __asm volatile("add sp, #0x10; pop {r4, r5, r6, pc}");
+    EPILOGUE("add sp, #0x10; pop {r4, r5, r6, pc}");
     __builtin_unreachable();
 }
 
@@ -162,7 +164,7 @@ __attribute__((section(".text.FUN_0001d292"))) void FUN_0801d296(void)
 static __attribute__((noinline, noipa, section(".text.FUN_0001dc24"))) void FUN_0001dc24(uint32_t unused)
 {
     (void)unused;
-    __asm volatile("add sp, #0x10; pop {r4, r5, r6, pc}");
+    EPILOGUE("add sp, #0x10; pop {r4, r5, r6, pc}");
     __builtin_unreachable();
 }
 
@@ -178,7 +180,7 @@ __attribute__((section(".text.FUN_0001dc24"))) void FUN_0801dc28(void)
 static __attribute__((noinline, noipa, section(".text.FUN_0001e144"))) void FUN_0001e144(uint32_t unused)
 {
     (void)unused;
-    __asm volatile("pop.w {r1, r2, r3, r4, r5, r6, r7, r8, sb, sl, fp, pc}");
+    EPILOGUE("pop.w {r1, r2, r3, r4, r5, r6, r7, r8, sb, sl, fp, pc}");
     __builtin_unreachable();
 }
 
@@ -208,7 +210,7 @@ __attribute__((section(".text.FUN_0001fe24"))) void FUN_0801fe26(void)
 static __attribute__((noinline, noipa, section(".text.FUN_00020c08"))) void FUN_00020c08(uint32_t unused)
 {
     (void)unused;
-    __asm volatile("pop {r4, pc}");
+    EPILOGUE("pop {r4, pc}");
     __builtin_unreachable();
 }
 
@@ -224,7 +226,7 @@ __attribute__((section(".text.FUN_00020c08"))) void FUN_08020c0a(void)
 static __attribute__((noinline, noipa, section(".text.FUN_00020c54"))) void FUN_00020c54(uint32_t unused)
 {
     (void)unused;
-    __asm volatile("pop {r4, pc}");
+    EPILOGUE("pop {r4, pc}");
     __builtin_unreachable();
 }
 
@@ -240,7 +242,7 @@ __attribute__((section(".text.FUN_00020c54"))) void FUN_08020c56(void)
 static __attribute__((noinline, noipa, section(".text.FUN_00020d1a"))) void FUN_00020d1a(uint32_t unused)
 {
     (void)unused;
-    __asm volatile("pop {r4, pc}");
+    EPILOGUE("pop {r4, pc}");
     __builtin_unreachable();
 }
 
@@ -256,7 +258,7 @@ __attribute__((section(".text.FUN_00020d1a"))) void FUN_08020d1c(void)
 static __attribute__((noinline, noipa, section(".text.FUN_00020d3a"))) void FUN_00020d3a(uint32_t unused)
 {
     (void)unused;
-    __asm volatile("pop {r4, pc}");
+    EPILOGUE("pop {r4, pc}");
     __builtin_unreachable();
 }
 
@@ -272,7 +274,7 @@ __attribute__((section(".text.FUN_00020d3a"))) void FUN_08020d3c(void)
 static __attribute__((noinline, noipa, section(".text.FUN_00021dd6"))) void FUN_00021dd6(uint32_t unused)
 {
     (void)unused;
-    __asm volatile("pop {r4, pc}");
+    EPILOGUE("pop {r4, pc}");
     __builtin_unreachable();
 }
 
@@ -288,7 +290,7 @@ __attribute__((section(".text.FUN_00021dd6"))) void FUN_08021dd8(void)
 static __attribute__((noinline, noipa, section(".text.FUN_0002329e"))) void FUN_0002329e(uint32_t unused)
 {
     (void)unused;
-    __asm volatile("add sp, #0x10; pop {r4, r5, r6, pc}");
+    EPILOGUE("add sp, #0x10; pop {r4, r5, r6, pc}");
     __builtin_unreachable();
 }
 
@@ -346,7 +348,7 @@ __attribute__((section(".text.FUN_00024f60"))) void FUN_08024f62(void)
 static __attribute__((noinline, noipa, section(".text.FUN_00026e32"))) void FUN_00026e32(uint32_t unused)
 {
     (void)unused;
-    __asm volatile("pop.w {r4, r5, r6, r7, r8, sb, sl, pc}");
+    EPILOGUE("pop.w {r4, r5, r6, r7, r8, sb, sl, pc}");
     __builtin_unreachable();
 }
 
@@ -362,7 +364,7 @@ __attribute__((section(".text.FUN_00026e32"))) void FUN_08026e36(void)
 static __attribute__((noinline, noipa, section(".text.FUN_000281d8"))) void FUN_000281d8(uint32_t unused)
 {
     (void)unused;
-    __asm volatile("pop {r4, r5, r6, pc}");
+    EPILOGUE("pop {r4, r5, r6, pc}");
     __builtin_unreachable();
 }
 
@@ -378,7 +380,7 @@ __attribute__((section(".text.FUN_000281d8"))) void FUN_080281da(void)
 static __attribute__((noinline, noipa, section(".text.FUN_00029344"))) void FUN_00029344(uint32_t unused)
 {
     (void)unused;
-    __asm volatile("pop {r4, r5, r6, pc}");
+    EPILOGUE("pop {r4, r5, r6, pc}");
     __builtin_unreachable();
 }
 
@@ -394,7 +396,7 @@ __attribute__((section(".text.FUN_00029344"))) void FUN_08029346(void)
 static __attribute__((noinline, noipa, section(".text.FUN_0002941a"))) void FUN_0002941a(uint32_t unused)
 {
     (void)unused;
-    __asm volatile("pop {r4, pc}");
+    EPILOGUE("pop {r4, pc}");
     __builtin_unreachable();
 }
 
@@ -452,7 +454,7 @@ __attribute__((section(".text.FUN_0002cd5c"))) void FUN_0802cd5e(void)
 static __attribute__((noinline, noipa, section(".text.FUN_0002d392"))) void FUN_0002d392(uint32_t unused)
 {
     (void)unused;
-    __asm volatile("pop {r4, r5, r6, pc}");
+    EPILOGUE("pop {r4, r5, r6, pc}");
     __builtin_unreachable();
 }
 
@@ -468,7 +470,7 @@ __attribute__((section(".text.FUN_0002d392"))) void FUN_0802d394(void)
 static __attribute__((noinline, noipa, section(".text.FUN_0002d3ae"))) void FUN_0002d3ae(uint32_t unused)
 {
     (void)unused;
-    __asm volatile("pop {r4, pc}");
+    EPILOGUE("pop {r4, pc}");
     __builtin_unreachable();
 }
 
@@ -484,7 +486,7 @@ __attribute__((section(".text.FUN_0002d3ae"))) void FUN_0802d3b0(void)
 static __attribute__((noinline, noipa, section(".text.FUN_0002d7c0"))) void FUN_0002d7c0(uint32_t unused)
 {
     (void)unused;
-    __asm volatile("pop.w {r4, r5, r6, r7, r8, pc}");
+    EPILOGUE("pop.w {r4, r5, r6, r7, r8, pc}");
     __builtin_unreachable();
 }
 
@@ -500,7 +502,7 @@ __attribute__((section(".text.FUN_0002d7c0"))) void FUN_0802d7c4(void)
 static __attribute__((noinline, noipa, section(".text.FUN_000305e6"))) void FUN_000305e6(uint32_t unused)
 {
     (void)unused;
-    __asm volatile("pop {r3, pc}");
+    EPILOGUE("pop {r3, pc}");
     __builtin_unreachable();
 }
 
@@ -516,7 +518,7 @@ __attribute__((section(".text.FUN_000305e6"))) void FUN_080305e8(void)
 static __attribute__((noinline, noipa, section(".text.FUN_000311ea"))) void FUN_000311ea(uint32_t unused)
 {
     (void)unused;
-    __asm volatile("pop {r3, pc}");
+    EPILOGUE("pop {r3, pc}");
     __builtin_unreachable();
 }
 
@@ -588,7 +590,7 @@ __attribute__((section(".text.FUN_00032866"))) void FUN_08032868(void)
 static __attribute__((noinline, noipa, section(".text.FUN_00034924"))) void FUN_00034924(uint32_t unused)
 {
     (void)unused;
-    __asm volatile("pop {r2, r3, pc}");
+    EPILOGUE("pop {r2, r3, pc}");
     __builtin_unreachable();
 }
 
@@ -604,7 +606,7 @@ __attribute__((section(".text.FUN_00034924"))) void FUN_08034926(void)
 static __attribute__((noinline, noipa, section(".text.FUN_00039962"))) void FUN_00039962(uint32_t unused)
 {
     (void)unused;
-    __asm volatile("pop {r3, r4, r5, pc}");
+    EPILOGUE("pop {r3, r4, r5, pc}");
     __builtin_unreachable();
 }
 
@@ -648,7 +650,7 @@ __attribute__((section(".text.FUN_0003c6f4"))) void FUN_0803c6f6(void)
 static __attribute__((noinline, noipa, section(".text.FUN_0003ce3e"))) void FUN_0003ce3e(uint32_t unused)
 {
     (void)unused;
-    __asm volatile(".inst.w 0xecbd8b06; pop {r4, r5, r6, pc}");
+    EPILOGUE(".fpu fpv4-sp-d16\nvpop {d8, d9, d10}; pop {r4, r5, r6, pc}");
     __builtin_unreachable();
 }
 
@@ -664,7 +666,7 @@ __attribute__((section(".text.FUN_0003ce3e"))) void FUN_0803ce44(void)
 static __attribute__((noinline, noipa, section(".text.FUN_0003ce9a"))) void FUN_0003ce9a(uint32_t unused)
 {
     (void)unused;
-    __asm volatile(".inst.w 0xecbd8b06; pop {r4, r5, r6, pc}");
+    EPILOGUE(".fpu fpv4-sp-d16\nvpop {d8, d9, d10}; pop {r4, r5, r6, pc}");
     __builtin_unreachable();
 }
 
@@ -680,7 +682,7 @@ __attribute__((section(".text.FUN_0003ce9a"))) void FUN_0803cea0(void)
 static __attribute__((noinline, noipa, section(".text.FUN_0003cf30"))) void FUN_0003cf30(uint32_t unused)
 {
     (void)unused;
-    __asm volatile(".inst.w 0xecbd8b06; pop {r4, r5, r6, pc}");
+    EPILOGUE(".fpu fpv4-sp-d16\nvpop {d8, d9, d10}; pop {r4, r5, r6, pc}");
     __builtin_unreachable();
 }
 
@@ -696,7 +698,7 @@ __attribute__((section(".text.FUN_0003cf30"))) void FUN_0803cf36(void)
 static __attribute__((noinline, noipa, section(".text.FUN_0003cf8c"))) void FUN_0003cf8c(uint32_t unused)
 {
     (void)unused;
-    __asm volatile(".inst.w 0xecbd8b06; pop {r4, r5, r6, pc}");
+    EPILOGUE(".fpu fpv4-sp-d16\nvpop {d8, d9, d10}; pop {r4, r5, r6, pc}");
     __builtin_unreachable();
 }
 
@@ -712,7 +714,7 @@ __attribute__((section(".text.FUN_0003cf8c"))) void FUN_0803cf92(void)
 static __attribute__((noinline, noipa, section(".text.FUN_0003cffc"))) void FUN_0003cffc(uint32_t unused)
 {
     (void)unused;
-    __asm volatile(".inst.w 0xecbd8b06; pop {r4, r5, r6, pc}");
+    EPILOGUE(".fpu fpv4-sp-d16\nvpop {d8, d9, d10}; pop {r4, r5, r6, pc}");
     __builtin_unreachable();
 }
 
@@ -728,7 +730,7 @@ __attribute__((section(".text.FUN_0003cffc"))) void FUN_0803d002(void)
 static __attribute__((noinline, noipa, section(".text.FUN_0003d06c"))) void FUN_0003d06c(uint32_t unused)
 {
     (void)unused;
-    __asm volatile(".inst.w 0xecbd8b06; pop {r4, r5, r6, pc}");
+    EPILOGUE(".fpu fpv4-sp-d16\nvpop {d8, d9, d10}; pop {r4, r5, r6, pc}");
     __builtin_unreachable();
 }
 
@@ -744,7 +746,7 @@ __attribute__((section(".text.FUN_0003d06c"))) void FUN_0803d072(void)
 static __attribute__((noinline, noipa, section(".text.FUN_0003d0c6"))) void FUN_0003d0c6(uint32_t unused)
 {
     (void)unused;
-    __asm volatile(".inst.w 0xecbd8b04; pop {r4, r5, r6, pc}");
+    EPILOGUE(".fpu fpv4-sp-d16\nvpop {d8, d9}; pop {r4, r5, r6, pc}");
     __builtin_unreachable();
 }
 
@@ -760,7 +762,7 @@ __attribute__((section(".text.FUN_0003d0c6"))) void FUN_0803d0cc(void)
 static __attribute__((noinline, noipa, section(".text.FUN_0003d120"))) void FUN_0003d120(uint32_t unused)
 {
     (void)unused;
-    __asm volatile(".inst.w 0xecbd8b04; pop {r4, r5, r6, pc}");
+    EPILOGUE(".fpu fpv4-sp-d16\nvpop {d8, d9}; pop {r4, r5, r6, pc}");
     __builtin_unreachable();
 }
 
@@ -776,7 +778,7 @@ __attribute__((section(".text.FUN_0003d120"))) void FUN_0803d126(void)
 static __attribute__((noinline, noipa, section(".text.FUN_0003d17a"))) void FUN_0003d17a(uint32_t unused)
 {
     (void)unused;
-    __asm volatile(".inst.w 0xecbd8b04; pop {r4, r5, r6, pc}");
+    EPILOGUE(".fpu fpv4-sp-d16\nvpop {d8, d9}; pop {r4, r5, r6, pc}");
     __builtin_unreachable();
 }
 
@@ -792,7 +794,7 @@ __attribute__((section(".text.FUN_0003d17a"))) void FUN_0803d180(void)
 static __attribute__((noinline, noipa, section(".text.FUN_0003d1d4"))) void FUN_0003d1d4(uint32_t unused)
 {
     (void)unused;
-    __asm volatile(".inst.w 0xecbd8b04; pop {r4, r5, r6, pc}");
+    EPILOGUE(".fpu fpv4-sp-d16\nvpop {d8, d9}; pop {r4, r5, r6, pc}");
     __builtin_unreachable();
 }
 
@@ -808,7 +810,7 @@ __attribute__((section(".text.FUN_0003d1d4"))) void FUN_0803d1da(void)
 static __attribute__((noinline, noipa, section(".text.FUN_0003d242"))) void FUN_0003d242(uint32_t unused)
 {
     (void)unused;
-    __asm volatile(".inst.w 0xecbd8b04; pop {r4, r5, r6, pc}");
+    EPILOGUE(".fpu fpv4-sp-d16\nvpop {d8, d9}; pop {r4, r5, r6, pc}");
     __builtin_unreachable();
 }
 
@@ -824,7 +826,7 @@ __attribute__((section(".text.FUN_0003d242"))) void FUN_0803d248(void)
 static __attribute__((noinline, noipa, section(".text.FUN_0003d2b0"))) void FUN_0003d2b0(uint32_t unused)
 {
     (void)unused;
-    __asm volatile(".inst.w 0xecbd8b04; pop {r4, r5, r6, pc}");
+    EPILOGUE(".fpu fpv4-sp-d16\nvpop {d8, d9}; pop {r4, r5, r6, pc}");
     __builtin_unreachable();
 }
 
@@ -840,7 +842,7 @@ __attribute__((section(".text.FUN_0003d2b0"))) void FUN_0803d2b6(void)
 static __attribute__((noinline, noipa, section(".text.FUN_00040856"))) void FUN_00040856(uint32_t unused)
 {
     (void)unused;
-    __asm volatile("pop {r4, pc}");
+    EPILOGUE("pop {r4, pc}");
     __builtin_unreachable();
 }
 
