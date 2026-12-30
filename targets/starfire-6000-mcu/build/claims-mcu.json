@@ -34874,11 +34874,10 @@
   "ts": 1798604512.47024
  },
  "FUN_00111316": {
-  "agent": "opencode-m9d",
-  "heartbeat": "2026-12-29T23:46:59+00:00",
-  "phase": "nat wave m9d: converted (verified standalone)",
-  "session": "mcu1",
-  "ts": 1798588019.4269438
+  "agent": "opencode-m19h",
+  "status": "CONVERTED",
+  "ts": "2026-12-30",
+  "evidence": "sec.py 34/34; check-mcu 19791 MATCHED"
  },
  "FUN_001114a2": {
   "agent": "opencode-m5e",

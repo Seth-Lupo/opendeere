@@ -10273,24 +10273,12 @@ __attribute__((noinline)) void FUN_0011110e(void)
 
 /* 0x08111316 (34 bytes): bl #0xaafac; mov sb, r0; movs r1, #0; str r1, [sp, #8]; movs r0, #1; str r1, [sp, #0xc]; str r0, [sp]; ldr.w r0, [sb]; mov r2, r1; mov r3, r1; ldr.w ip, [r0, #0x14]; add r1, sp, #8; mov r0, sb; blx ip */
 
-__attribute__((naked)) void FUN_00111316(void)
+__attribute__((noinline)) void FUN_00111316(void)
 {
-    __asm volatile(
-        "bl FUN_000aafac\n"
-        "mov sb, r0\n"
-        "movs r1, #0\n"
-        "str r1, [sp, #8]\n"
-        "movs r0, #1\n"
-        "str r1, [sp, #0xc]\n"
-        "str r0, [sp]\n"
-        "ldr.w r0, [sb]\n"
-        "mov r2, r1\n"
-        "mov r3, r1\n"
-        "ldr.w ip, [r0, #0x14]\n"
-        "add r1, sp, #8\n"
-        "mov r0, sb\n"
-        "blx ip\n"
-    );
+    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
+    CALL0R("0xf799fe49");
+    EPILOGUE("mov sb, r0\nmovs r1, #0\nstr r1, [sp, #8]\nmovs r0, #1\nstr r1, [sp, #0xc]\nstr r0, [sp]\nldr.w r0, [sb]\nmov r2, r1\nmov r3, r1\nldr.w ip, [r0, #0x14]\nadd r1, sp, #8\nmov r0, sb\nblx ip");
+    UNR;
 }
 
 /* 0x081118ca (154 bytes): ldr r0, [sp, #0x48]; cmp r0, #2; bne #0x1118de; ldr r2, [pc, #0x14c]; ldr r0, [pc, #0x15c]; ldr r1, [sp, #0x4c]; bl #0xc8074; ldr r1, [pc, #0x150]; strb r0, [r1]; ldr r0, [sp, #0x48]; cmp r0, #3; bne #0x1118ee; ldr r0, [pc, #0x138]; bl #0xc7eb8; ldr r1, [pc, #0x140]; strb r0, [r1]; ldr r0, [sp, #0x48]; cmp r0, #4; bne #0x111902; ldr r2, [pc, #0x128]; ldr r0, [pc, #0x13c]; ldr r1, [sp, #0x4c]; bl #0xc7fce; ldr r1, [pc, #0x12c]; strb r0, [r1]; ldr r0, [sp, #0x48]; cmp r0, #5; bne #0x111914; ldr r1, [pc, #0x114]; add r0, sp, #0x50; bl #0xc7f78; ldr r1, [pc, #0x118]; strb r0, [r1]; ldr r0, [sp, #0x48]; cmp r0, #6; bne #0x111926; ldr r1, [pc, #0x104]; add r0, sp, #0x4c; bl #0xc8120; ldr r1, [pc, #0x108]; strb r0, [r1]; ldr r0, [sp, #0x48]; cmp r0, #7; bne #0x111940; mov.w r0, #-1; str r0, [sp]; ldr r0, [pc, #0xf4]; str r0, [sp, #4]; mov r0, sp; bl #0xc822e; ldr r1, [pc, #0xec]; strb r0, [r1]; ldr r0, [sp, #0x48]; cmp r0, #8; bne #0x111950; ldr r0, [pc, #0xd8]; bl #0xc8324; ldr r1, [pc, #0xdc]; strb r0, [r1]; ldr r0, [sp, #0x48]; cmp r0, #9; bne #0x111960; add r0, sp, #0x3c; bl #0xc825c; ldr r1, [pc, #0xcc]; strb r0, [r1]; add sp, #0x54; pop {pc} */
