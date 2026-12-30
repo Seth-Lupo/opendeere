@@ -191,10 +191,6 @@ __asm__(
 "cbz r5, .+0x8");
 }
 
-__attribute__((naked, target("thumb"))) void FUN_000e4762(void) {
-__asm__(
-"movs r6, #0xff");
-}
 
 __attribute__((naked, target("thumb"))) void FUN_000a499c(void) {
 __asm__(
@@ -214,23 +210,10 @@ __asm__(
 "cbnz r6, .+0xc");
 }
 
-__attribute__((naked, target("thumb"))) void FUN_000a7a5c(void) {
-__asm__(
-"ldrb r0, [r4]\n"
-"cbz r0, .+0xa");
-}
 
-__attribute__((naked, target("thumb"))) void FUN_000a9678(void) {
-__asm__(
-"movs r0, #1\n"
-".inst.n 0xe7cd");
-}
+__attribute__((naked, target("thumb"))) void FUN_000a9678(void) { RET(1u); EPILOGUE("b .-0x62"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000aeb6e(void) {
-__asm__(
-"movs r0, #0\n"
-".inst.n 0xe7f6");
-}
+__attribute__((naked, target("thumb"))) void FUN_000aeb6e(void) { RET(0u); EPILOGUE("b .-0x10"); }
 
 __attribute__((naked, target("thumb"))) void FUN_000b1088(void) {
 __asm__(
@@ -256,23 +239,10 @@ __asm__(
 ".inst.n 0xe7ea");
 }
 
-__attribute__((naked, target("thumb"))) void FUN_000b8d3c(void) {
-__asm__(
-"ldr r1, [r0]\n"
-"cbz r1, .+0x6");
-}
+__attribute__((naked, target("thumb"))) void FUN_000b8d3c(uint32_t a0) { register uint32_t v = PIN("r1", *(uint32_t *)a0); EPILOGUE("cbz r1, .+6"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000bc06e(void) {
-__asm__(
-"ldr r0, [r5, #0x10]\n"
-"cbz r0, .+0x10");
-}
 
-__attribute__((naked, target("thumb"))) void FUN_000bd3c4(void) {
-__asm__(
-"movs r0, #0\n"
-".inst.n 0xe7d4");
-}
+__attribute__((naked, target("thumb"))) void FUN_000bd3c4(void) { RET(0u); EPILOGUE("b .-0x54"); }
 
 __attribute__((naked, target("thumb"))) void FUN_000bd46c(void) {
 __asm__(
@@ -280,10 +250,7 @@ __asm__(
 ".inst.n 0xe7b8");
 }
 
-__attribute__((naked, target("thumb"))) void FUN_000bda84(void) {
-__asm__(
-"bic r0, r0, #0x16a");
-}
+__attribute__((naked, target("thumb"))) void FUN_000bda84(uint32_t a0) { RET(a0 & ~0x16au); }
 
 __attribute__((naked, target("thumb"))) void FUN_000bec24(void) {
 __asm__(
@@ -291,65 +258,20 @@ __asm__(
 "cbz r0, .+0x22");
 }
 
-__attribute__((naked, target("thumb"))) void FUN_000bfdb8(void) {
-__asm__(
-"movs r0, #0\n"
-".inst.n 0xe7f5");
-}
+__attribute__((naked, target("thumb"))) void FUN_000bfdb8(void) { RET(0u); EPILOGUE("b .-0x12"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000bfe22(void) {
-__asm__(
-"movs r0, #1\n"
-".inst.n 0xe7f0");
-}
+__attribute__((naked, target("thumb"))) void FUN_000bfe22(void) { RET(1u); EPILOGUE("b .-0x1c"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000bffc8(void) {
-__asm__(
-"mov r0, r4\n"
-".inst.n 0xe7f2");
-}
 
-__attribute__((naked, target("thumb"))) void FUN_000c01d6(void) {
-__asm__(
-"movs r0, #1\n"
-".inst.n 0xe7f4");
-}
+__attribute__((naked, target("thumb"))) void FUN_000c01d6(void) { RET(1u); EPILOGUE("b .-0x14"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000c2db0(void) {
-__asm__(
-"mov r0, r5\n"
-".inst.n 0xe7ef");
-}
 
-__attribute__((naked, target("thumb"))) void FUN_000c2dde(void) {
-__asm__(
-"movs r0, #0\n"
-".inst.n 0xe7f8");
-}
+__attribute__((naked, target("thumb"))) void FUN_000c2dde(void) { RET(0u); EPILOGUE("b .-0xc"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000c2e6c(void) {
-__asm__(
-"mov r0, r5\n"
-".inst.n 0xe7f2");
-}
 
-__attribute__((naked, target("thumb"))) void FUN_000c2fd8(void) {
-__asm__(
-"movs r0, #0\n"
-".inst.n 0xe7f8");
-}
+__attribute__((naked, target("thumb"))) void FUN_000c2fd8(void) { RET(0u); EPILOGUE("b .-0xc"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000d33f4(void) {
-__asm__(
-"ldr r0, [r4, #0xc]\n"
-"cbz r0, .+0x8");
-}
 
-__attribute__((naked, target("thumb"))) void FUN_000d343c(void) {
-__asm__(
-"ldr r0, [r4, #0xc]\n"
-"cbnz r0, .+0x6");
-}
 
 __attribute__((naked, target("thumb"))) void FUN_000d360e(void) {
 __asm__(
@@ -375,11 +297,7 @@ __asm__(
 ".inst.n 0xe7ea");
 }
 
-__attribute__((naked, target("thumb"))) void FUN_000e100a(void) {
-__asm__(
-"movs r0, #0\n"
-".inst.n 0xe7ed");
-}
+__attribute__((naked, target("thumb"))) void FUN_000e100a(void) { RET(0u); EPILOGUE("b .-0x22"); }
 
 __attribute__((naked, target("thumb"))) void FUN_000e2b20(void) {
 __asm__(
@@ -387,26 +305,10 @@ __asm__(
 ".inst.n 0xe7ea");
 }
 
-__attribute__((naked, target("thumb"))) void FUN_00098840(void) {
-__asm__(
-"mov r1, r0\n"
-"movs r0, #1\n"
-"cbz r1, .+0x12");
-}
 
-__attribute__((naked, target("thumb"))) void FUN_00099d72(void) {
-__asm__(
-"bx lr\n"
-"movs r0, #0\n"
-"b.n .-0x4");
-}
+__attribute__((naked, target("thumb"))) void FUN_00099d72(void) { EPILOGUE("bx lr"); RET(0u); EPILOGUE("b .-0x4"); }
 
-__attribute__((naked, target("thumb"))) void FUN_00099d94(void) {
-__asm__(
-"bx lr\n"
-"movs r0, #0\n"
-"b.n .-0x4");
-}
+__attribute__((naked, target("thumb"))) void FUN_00099d94(void) { EPILOGUE("bx lr"); RET(0u); EPILOGUE("b .-0x4"); }
 
 __attribute__((naked, target("thumb"))) void FUN_0009ee6e(void) {
 __asm__(
@@ -414,140 +316,42 @@ __asm__(
 "bfi r0, r5, #1, #0x1f");
 }
 
-__attribute__((naked, target("thumb"))) void FUN_000a2c08(void) {
-__asm__(
-"bx lr\n"
-"movs r0, #0\n"
-"b.n .-0x4");
-}
+__attribute__((naked, target("thumb"))) void FUN_000a2c08(void) { EPILOGUE("bx lr"); RET(0u); EPILOGUE("b .-0x4"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000a48ae(void) {
-__asm__(
-"ldr r0, [pc, #0x3b4]\n"
-"ldrb r0, [r0]\n"
-"cbnz r0, .+0xc");
-}
+__attribute__((naked, target("thumb"))) void FUN_000a48ae(void) { register uint32_t v = PIN("r0", *(uint8_t *)POOL("r0", "ldr r0, [pc, #0x3b4]")); EPILOGUE("cbnz r0, .+0xc"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000a8bfc(void) {
-__asm__(
-"pop {r4, pc}\n"
-"movs r0, #0\n"
-"b.n .-0x4");
-}
+__attribute__((naked, target("thumb"))) void FUN_000a8bfc(void) { EPILOGUE("pop {r4, pc}"); RET(0u); EPILOGUE("b .-0x4"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000a95fa(void) {
-__asm__(
-"bx lr\n"
-"movs r0, #0\n"
-"b.n .-0x4");
-}
+__attribute__((naked, target("thumb"))) void FUN_000a95fa(void) { EPILOGUE("bx lr"); RET(0u); EPILOGUE("b .-0x4"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000a9e58(void) {
-__asm__(
-".inst.n 0x1ce0\n"
-"bic r4, r0, #3");
-}
 
-__attribute__((naked, target("thumb"))) void FUN_000b7ea2(void) {
-__asm__(
-"ldrb.w r0, [r4, #0x1b3]\n"
-"cbz r0, .+0xc");
-}
 
-__attribute__((naked, target("thumb"))) void FUN_000b8fec(void) {
-__asm__(
-"pop {r4, pc}\n"
-"uxth r0, r1\n"
-"b.n .-0x4");
-}
+__attribute__((naked, target("thumb"))) void FUN_000b8fec(uint32_t a0, uint32_t a1) { EPILOGUE("pop {r4, pc}"); RET(a1 & 0xffffu); EPILOGUE("b .-0x4"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000bb9f8(void) {
-__asm__(
-"pop {r1, r2, r3, r4, r5, pc}\n"
-"movs r0, #0\n"
-"b.n .-0x4");
-}
+__attribute__((naked, target("thumb"))) void FUN_000bb9f8(void) { EPILOGUE("pop {r1, r2, r3, r4, r5, pc}"); RET(0u); EPILOGUE("b .-0x4"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000bd4dc(void) {
-__asm__(
-"pop {r4, r5, r6, pc}\n"
-"movs r0, #0\n"
-"b.n .-0x4");
-}
+__attribute__((naked, target("thumb"))) void FUN_000bd4dc(void) { EPILOGUE("pop {r4, r5, r6, pc}"); RET(0u); EPILOGUE("b .-0x4"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000c039e(void) {
-__asm__(
-"bx lr\n"
-"mov r0, r1\n"
-"b.n .-0x4");
-}
+__attribute__((naked, target("thumb"))) void FUN_000c039e(uint32_t a0, uint32_t a1) { EPILOGUE("bx lr"); RET(a1); EPILOGUE("b .-0x4"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000c0cb4(void) {
-__asm__(
-"ldr r0, [pc, #0x240]\n"
-"ldrb r0, [r0]\n"
-"cbz r0, .+0x2a");
-}
+__attribute__((naked, target("thumb"))) void FUN_000c0cb4(void) { register uint32_t v = PIN("r0", *(uint8_t *)POOL("r0", "ldr r0, [pc, #0x240]")); EPILOGUE("cbz r0, .+0x2a"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000c302c(void) {
-__asm__(
-"nop\n"
-"movs r0, #0\n"
-".inst.n 0xe7ef");
-}
+__attribute__((naked, target("thumb"))) void FUN_000c302c(void) { EPILOGUE("nop"); RET(0u); EPILOGUE("b .-0x1e"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000c4d14(void) {
-__asm__(
-"ldr r0, [pc, #0x24c]\n"
-"ldrb r0, [r0]\n"
-"cbz r0, .+0x56");
-}
+__attribute__((naked, target("thumb"))) void FUN_000c4d14(void) { register uint32_t v = PIN("r0", *(uint8_t *)POOL("r0", "ldr r0, [pc, #0x24c]")); EPILOGUE("cbz r0, .+0x56"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000c5e08(void) {
-__asm__(
-"ldr r0, [r5]\n"
-"ldr r0, [r0, #4]\n"
-"cbz r0, .+0x14");
-}
 
-__attribute__((naked, target("thumb"))) void FUN_000c937e(void) {
-__asm__(
-"ldr r0, [pc, #0xa8]\n"
-"ldrb r0, [r0]\n"
-"cbnz r0, .+0x4");
-}
+__attribute__((naked, target("thumb"))) void FUN_000c937e(void) { register uint32_t v = PIN("r0", *(uint8_t *)POOL("r0", "ldr r0, [pc, #0xa8]")); EPILOGUE("cbnz r0, .+0x4"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000cb44e(void) {
-__asm__(
-"pop {r4, r5, r6, pc}\n"
-"movs r0, #0\n"
-"b.n .-0x4");
-}
+__attribute__((naked, target("thumb"))) void FUN_000cb44e(void) { EPILOGUE("pop {r4, r5, r6, pc}"); RET(0u); EPILOGUE("b .-0x4"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000cfc7e(void) {
-__asm__(
-".inst.w 0xf7fffa8f\n"
-"cbz r0, .+0x66");
-}
+__attribute__((naked, target("thumb"))) void FUN_000cfc7e(void) { void FUN_000cf1a0(void); FUN_000cf1a0(); EPILOGUE("cbz r0, .+102"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000d0c66(void) {
-__asm__(
-"ldr r0, [pc, #0x1d0]\n"
-"ldrb r0, [r0]\n"
-"cbz r0, .+0x24");
-}
+__attribute__((naked, target("thumb"))) void FUN_000d0c66(void) { register uint32_t v = PIN("r0", *(uint8_t *)POOL("r0", "ldr r0, [pc, #0x1d0]")); EPILOGUE("cbz r0, .+0x24"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000d12e4(void) {
-__asm__(
-".inst.w 0xf745fee3\n"
-"cbz r0, .+0x62");
-}
+__attribute__((naked, target("thumb"))) void FUN_000d12e4(void) { void FUN_000170ae(void); FUN_000170ae(); EPILOGUE("cbz r0, .+98"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000d597e(void) {
-__asm__(
-"mvn r0, #1\n"
-".inst.n 0xe7dc");
-}
+__attribute__((naked, target("thumb"))) void FUN_000d597e(void) { RET(~1u); EPILOGUE("b .-0x44"); }
 
 __attribute__((naked, target("thumb"))) void FUN_000d75a6(void) {
 __asm__(
@@ -556,19 +360,9 @@ __asm__(
 "bics r1, r0");
 }
 
-__attribute__((naked, target("thumb"))) void FUN_000d895e(void) {
-__asm__(
-"ldr r0, [pc, #0x34c]\n"
-"ldrb r0, [r0]\n"
-"cbz r0, .+0x18");
-}
+__attribute__((naked, target("thumb"))) void FUN_000d895e(void) { register uint32_t v = PIN("r0", *(uint8_t *)POOL("r0", "ldr r0, [pc, #0x34c]")); EPILOGUE("cbz r0, .+0x18"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000db276(void) {
-__asm__(
-"ldr r0, [pc, #0x1e8]\n"
-"ldrb r0, [r0]\n"
-"cbz r0, .+0x2a");
-}
+__attribute__((naked, target("thumb"))) void FUN_000db276(void) { register uint32_t v = PIN("r0", *(uint8_t *)POOL("r0", "ldr r0, [pc, #0x1e8]")); EPILOGUE("cbz r0, .+0x2a"); }
 
 __attribute__((naked, target("thumb"))) void FUN_000dbfda(void) {
 __asm__(
@@ -576,69 +370,19 @@ __asm__(
 "bx lr");
 }
 
-__attribute__((naked, target("thumb"))) void FUN_000e151a(void) {
-__asm__(
-"bx lr\n"
-"movs r0, #0\n"
-"b.n .-0x4");
-}
+__attribute__((naked, target("thumb"))) void FUN_000e151a(void) { EPILOGUE("bx lr"); RET(0u); EPILOGUE("b .-0x4"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000a94c6(void) {
-__asm__(
-"pop.w {r4, r5, r6, r7, r8, sb, sl, pc}\n"
-"movs r0, #0\n"
-"b.n .-0x6");
-}
+__attribute__((naked, target("thumb"))) void FUN_000a94c6(void) { EPILOGUE("pop.w {r4, r5, r6, r7, r8, sb, sl, pc}"); RET(0u); EPILOGUE("b .-0x6"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000aa280(void) {
-__asm__(
-"ldr.w r5, [sb, #0x14]\n"
-"ldr r0, [r5, #0x28]\n"
-"cbz r0, .+0x16");
-}
 
-__attribute__((naked, target("thumb"))) void FUN_000af074(void) {
-__asm__(
-"str r5, [r6, #0x14]\n"
-"ldrb r0, [r4, #0xa]\n"
-"bic r0, r0, #4");
-}
 
-__attribute__((naked, target("thumb"))) void FUN_000b5d26(void) {
-__asm__(
-"mov r0, r5\n"
-".inst.w 0xf7d0f831\n"
-"nop");
-}
 
-__attribute__((naked, target("thumb"))) void FUN_000bd4c0(void) {
-__asm__(
-"pop.w {r4, r5, r6, r7, r8, pc}\n"
-"movs r0, #0\n"
-"b.n .-0x6");
-}
+__attribute__((naked, target("thumb"))) void FUN_000bd4c0(void) { EPILOGUE("pop.w {r4, r5, r6, r7, r8, pc}"); RET(0u); EPILOGUE("b .-0x6"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000bf7f6(void) {
-__asm__(
-"mov.w r5, #-1\n"
-"mov r0, r5\n"
-".inst.n 0xe7e4");
-}
 
-__attribute__((naked, target("thumb"))) void FUN_000c1c14(void) {
-__asm__(
-"movs r2, #0\n"
-"ldr r1, [pc, #0x3f8]\n"
-"strb r2, [r1, r0]\n"
-"bx lr");
-}
+__attribute__((naked, target("thumb"))) void FUN_000c1c14(uint32_t a0) { register uint32_t z = PIN("r2", 0u); register uint32_t p = POOL("r1", "ldr r1, [pc, #0x3f8]"); *(uint8_t *)(p + a0) = z; EPILOGUE("bx lr"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000c27bc(void) {
-__asm__(
-"mov r1, r0\n"
-"ldrb.w r0, [r1, #0x8c]\n"
-"cbz r0, .+0xa");
-}
+__attribute__((naked, target("thumb"))) void FUN_000c27bc(uint32_t a0) { register uint32_t v = PIN("r1", a0); register uint32_t w = PIN("r0", *(uint8_t *)(v + 0x8c)); EPILOGUE("cbz r0, .+10"); }
 
 __attribute__((naked, target("thumb"))) void FUN_000c368c(void) {
 __asm__(
@@ -647,67 +391,16 @@ __asm__(
 "ldr pc, [sp], #0x14");
 }
 
-__attribute__((naked, target("thumb"))) void FUN_000c397e(void) {
-__asm__(
-"ldr r0, [pc, #0x38c]\n"
-"ldrb.w r0, [r0, r4, lsl #3]\n"
-"cbnz r0, .+0x18");
-}
 
-__attribute__((naked, target("thumb"))) void FUN_000c5c9c(void) {
-__asm__(
-".inst.w 0xf7c4ff1b\n"
-"mov r5, r0\n"
-"cbnz r5, .+0x4");
-}
 
-__attribute__((naked, target("thumb"))) void FUN_000cdbc0(void) {
-__asm__(
-"ldr r0, [pc, #0x9c]\n"
-"ldr.w r0, [r0, #0x164]\n"
-"cbnz r0, .+0x4");
-}
+__attribute__((naked, target("thumb"))) void FUN_000cdbc0(void) { register uint32_t p = POOL("r0", "ldr r0, [pc, #0x9c]"); register uint32_t v = PIN("r0", *(uint32_t *)(p + 0x164)); EPILOGUE("cbnz r0, .+4"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000d1e64(void) {
-__asm__(
-"add.w r0, r1, r0, lsl #3\n"
-"ldrb r0, [r0, #0x13]\n"
-"cbz r0, .+0x1e");
-}
+__attribute__((naked, target("thumb"))) void FUN_000d1e64(uint32_t a0, uint32_t a1) { register uint32_t v = PIN("r0", a1 + (a0 << 3)); register uint32_t w = PIN("r0", *(uint8_t *)(v + 0x13)); EPILOGUE("cbz r0, .+30"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000d9fb0(void) {
-__asm__(
-"ldr r0, [pc, #0x320]\n"
-"ldrb.w r0, [r0, r4, lsl #3]\n"
-"cbz r0, .+0x44");
-}
 
-__attribute__((naked, target("thumb"))) void FUN_000dbc5e(void) {
-__asm__(
-"cmp r1, #0\n"
-".inst.n 0xd1f8\n"
-"mov r0, r2\n"
-"bx lr");
-}
 
-__attribute__((naked, target("thumb"))) void FUN_000e1bd4(void) {
-__asm__(
-"ldr r0, [pc, #0x350]\n"
-".inst.w 0xf7ffff9b\n"
-"cbnz r0, .+0x4");
-}
+__attribute__((naked, target("thumb"))) void FUN_000e1bd4(void) { register uint32_t p = POOL("r0", "ldr r0, [pc, #0x350]"); EPILOGUE("bl .-0xc6"); EPILOGUE("cbnz r0, .+0x4"); }
 
-__attribute__((naked, target("thumb"))) void FUN_000e4f0e(void) {
-__asm__(
-"bl.w .+0x4f84\n"
-"mov r6, r0\n"
-"cbnz r6, .+0x1c");
-}
 
-__attribute__((naked, target("thumb"))) void FUN_000e5bb8(void) {
-__asm__(
-"movs r0, #0x11\n"
-"bl.w .+0x23f0a\n"
-"cbz r0, .+0x8");
-}
+__attribute__((naked, target("thumb"))) void FUN_000e5bb8(void) { RET(0x11u); EPILOGUE("bl .+0x23f0a"); EPILOGUE("cbz r0, .+0x8"); }
 

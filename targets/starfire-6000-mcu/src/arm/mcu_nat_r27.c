@@ -83,3 +83,65 @@ __asm__(
 "pop.w {r4, r5, r6, r7, r8, pc}");
 }
 
+/* 0x0 */
+__attribute__((naked, target("thumb"))) void FUN_000bc06e(void) { register uint32_t v = PIN("r0", *(uint32_t *)(od_r5 + 0x10)); EPILOGUE("cbz r0, .+0x10"); }
+
+/* 0x0 */
+__attribute__((naked, target("thumb"))) void FUN_000d33f4(void) { register uint32_t v = PIN("r0", *(uint32_t *)(od_r4 + 0xc)); EPILOGUE("cbz r0, .+0x8"); }
+
+/* 0x0 */
+__attribute__((naked, target("thumb"))) void FUN_000d343c(void) { register uint32_t v = PIN("r0", *(uint32_t *)(od_r4 + 0xc)); EPILOGUE("cbnz r0, .+0x6"); }
+
+/* 0x0 */
+__attribute__((naked, target("thumb"))) void FUN_000a7a5c(void) { register uint32_t v = PIN("r0", *(uint8_t *)od_r4); EPILOGUE("cbz r0, .+10"); }
+
+/* 0x0 */
+__attribute__((naked, target("thumb"))) void FUN_000b7ea2(void) { register uint32_t v = PIN("r0", *(uint8_t *)(od_r4 + 0x1b3)); EPILOGUE("cbz r0, .+12"); }
+
+/* 0x0 */
+__attribute__((naked, target("thumb"))) void FUN_000c5e08(void) { register uint32_t q = PIN("r0", *(uint32_t *)od_r5); register uint32_t v = PIN("r0", *(uint32_t *)(q + 4)); EPILOGUE("cbz r0, .+20"); }
+
+/* 0x0 */
+__attribute__((naked, target("thumb"))) void FUN_000bffc8(void) { RET(od_r4); EPILOGUE("b .-0x18"); }
+
+/* 0x0 */
+__attribute__((naked, target("thumb"))) void FUN_000c2db0(void) { RET(od_r5); EPILOGUE("b .-0x1e"); }
+
+/* 0x0 */
+__attribute__((naked, target("thumb"))) void FUN_000c2e6c(void) { RET(od_r5); EPILOGUE("b .-0x18"); }
+
+/* 0x0 */
+__attribute__((naked, target("thumb"))) void FUN_000c5c9c(void) { uint32_t FUN_0008aad6(void); od_r5 = FUN_0008aad6(); EPILOGUE("cbnz r5, .+4"); }
+
+/* 0x0 */
+__attribute__((naked, target("thumb"))) void FUN_000b5d26(void) { void FUN_00085d8e(uint32_t); FUN_00085d8e(od_r5); EPILOGUE("nop"); }
+
+/* 0x0 */
+__attribute__((naked, target("thumb"))) void FUN_000aa280(void) { od_r5 = *(uint32_t *)(od_r9 + 0x14); register uint32_t v = PIN("r0", *(uint32_t *)(od_r5 + 0x28)); EPILOGUE("cbz r0, .+22"); }
+
+/* 0x0 */
+__attribute__((naked, target("thumb"))) void FUN_000af074(void) { *(uint32_t *)(od_r6 + 0x14) = od_r5; RET(*(uint8_t *)(od_r4 + 0xa) & ~4u); }
+
+/* 0x0 */
+__attribute__((naked, target("thumb"))) void FUN_000bf7f6(void) { PIN("r5", 0xffffffffu); RET(od_r5); EPILOGUE("b .-0x34"); }
+
+/* 0x0 */
+__attribute__((naked, target("thumb"))) void FUN_000c397e(void) { register uint32_t p = POOL("r0", "ldr r0, [pc, #0x38c]"); register uint32_t v = PIN("r0", *(uint8_t *)(p + (od_r4 << 3))); EPILOGUE("cbnz r0, .+24"); }
+
+/* 0x0 */
+__attribute__((naked, target("thumb"))) void FUN_000d9fb0(void) { register uint32_t p = POOL("r0", "ldr r0, [pc, #0x320]"); register uint32_t v = PIN("r0", *(uint8_t *)(p + (od_r4 << 3))); EPILOGUE("cbz r0, .+68"); }
+
+/* 0x0 */
+__attribute__((naked, target("thumb"))) void FUN_000dbc5e(uint32_t a0, uint32_t a1) { EPILOGUE("cmp r1, #0\nbne .-0xc"); RET(od_r2); EPILOGUE("bx lr"); }
+
+/* 0x0 */
+__attribute__((naked, target("thumb"))) void FUN_000a9e58(void) { register uint32_t s = PIN("r0", od_r4 + 3u); od_r4 = PIN("r4", s & ~3u); }
+
+/* 0x0 */
+__attribute__((naked, target("thumb"))) void FUN_000e4762(void) { od_r6 = 0xffu; }
+
+/* 0x0 */
+__attribute__((naked, target("thumb"))) void FUN_00098840(uint32_t a0) { PIN("r1", a0); RET(1u); EPILOGUE("cbz r1, .+0x12"); }
+
+/* 0x0 */
+__attribute__((naked, target("thumb"))) void FUN_000e4f0e(void) { register uint32_t rv __asm__("r0"); __asm volatile("bl .+0x4f84" : "=r"(rv)); od_r6 = PIN("r6", rv); EPILOGUE("cbnz r6, .+0x1c"); }
