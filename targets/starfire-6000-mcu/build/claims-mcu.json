@@ -24808,8 +24808,8 @@
  "FUN_000bd2fe": {
   "agent": "opencode-m12b",
   "file": "mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:50:19+00:00",
-  "phase": "natural C conversion (applied, building)",
+  "heartbeat": "2026-12-30T02:55:26+00:00",
+  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
   "ts": 1798599019.9852586,
   "wave": "m12b"
@@ -24935,8 +24935,8 @@
  "FUN_000bdd86": {
   "agent": "opencode-m12b",
   "file": "mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:50:19+00:00",
-  "phase": "natural C conversion (applied, building)",
+  "heartbeat": "2026-12-30T02:55:26+00:00",
+  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
   "ts": 1798599019.9852586,
   "wave": "m12b"
@@ -25602,8 +25602,8 @@
  "FUN_000c305a": {
   "agent": "opencode-m12b",
   "file": "mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:50:19+00:00",
-  "phase": "natural C conversion (applied, building)",
+  "heartbeat": "2026-12-30T02:55:26+00:00",
+  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
   "ts": 1798599019.9852586,
   "wave": "m12b"
@@ -25767,8 +25767,8 @@
  "FUN_000c3d92": {
   "agent": "opencode-m12b",
   "file": "mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:50:19+00:00",
-  "phase": "natural C conversion (applied, building)",
+  "heartbeat": "2026-12-30T02:55:26+00:00",
+  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
   "ts": 1798599019.9852586,
   "wave": "m12b"
@@ -26138,8 +26138,8 @@
  "FUN_000c7aa8": {
   "agent": "opencode-m12b",
   "file": "mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:50:19+00:00",
-  "phase": "natural C conversion (applied, building)",
+  "heartbeat": "2026-12-30T02:55:26+00:00",
+  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
   "ts": 1798599019.9852586,
   "wave": "m12b"
@@ -26155,8 +26155,8 @@
  "FUN_000c7bde": {
   "agent": "opencode-m12b",
   "file": "mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:50:19+00:00",
-  "phase": "natural C conversion (applied, building)",
+  "heartbeat": "2026-12-30T02:55:26+00:00",
+  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
   "ts": 1798599019.9852586,
   "wave": "m12b"
@@ -26172,8 +26172,8 @@
  "FUN_000c7f66": {
   "agent": "opencode-m12b",
   "file": "mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:50:19+00:00",
-  "phase": "natural C conversion (applied, building)",
+  "heartbeat": "2026-12-30T02:55:26+00:00",
+  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
   "ts": 1798599019.9852586,
   "wave": "m12b"
@@ -26197,8 +26197,8 @@
  "FUN_000c8100": {
   "agent": "opencode-m12b",
   "file": "mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:50:19+00:00",
-  "phase": "natural C conversion (applied, building)",
+  "heartbeat": "2026-12-30T02:55:26+00:00",
+  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
   "ts": 1798599019.9852586,
   "wave": "m12b"
@@ -26206,8 +26206,8 @@
  "FUN_000c816e": {
   "agent": "opencode-m12b",
   "file": "mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:50:19+00:00",
-  "phase": "natural C conversion (applied, building)",
+  "heartbeat": "2026-12-30T02:55:26+00:00",
+  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
   "ts": 1798599019.9852586,
   "wave": "m12b"
@@ -26215,8 +26215,8 @@
  "FUN_000c824c": {
   "agent": "opencode-m12b",
   "file": "mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:50:19+00:00",
-  "phase": "natural C conversion (applied, building)",
+  "heartbeat": "2026-12-30T02:55:26+00:00",
+  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
   "ts": 1798599019.9852586,
   "wave": "m12b"
@@ -26224,8 +26224,8 @@
  "FUN_000c82fa": {
   "agent": "opencode-m12b",
   "file": "mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:50:19+00:00",
-  "phase": "natural C conversion (applied, building)",
+  "heartbeat": "2026-12-30T02:55:26+00:00",
+  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
   "ts": 1798599019.9852586,
   "wave": "m12b"
@@ -26254,8 +26254,8 @@
  "FUN_000c8ae0": {
   "agent": "opencode-m12b",
   "file": "mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:50:19+00:00",
-  "phase": "natural C conversion (applied, building)",
+  "heartbeat": "2026-12-30T02:55:26+00:00",
+  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
   "ts": 1798599019.9852586,
   "wave": "m12b"
@@ -26536,8 +26536,8 @@
  "FUN_000cab2a": {
   "agent": "opencode-m12b",
   "file": "mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:50:19+00:00",
-  "phase": "natural C conversion (applied, building)",
+  "heartbeat": "2026-12-30T02:55:26+00:00",
+  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
   "ts": 1798599019.9852586,
   "wave": "m12b"
@@ -26700,8 +26700,8 @@
  "FUN_000cc3ee": {
   "agent": "opencode-m12b",
   "file": "mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:50:19+00:00",
-  "phase": "natural C conversion (applied, building)",
+  "heartbeat": "2026-12-30T02:55:26+00:00",
+  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
   "ts": 1798599019.9852586,
   "wave": "m12b"
@@ -26933,8 +26933,8 @@
  "FUN_000cf4e2": {
   "agent": "opencode-m12b",
   "file": "mcu_nat_039.c",
-  "heartbeat": "2026-12-30T02:50:19+00:00",
-  "phase": "natural C conversion (applied, building)",
+  "heartbeat": "2026-12-30T02:55:26+00:00",
+  "phase": "released (commit 3f46236, 19791 MATCHED)",
   "session": "mcu1",
   "ts": 1798599019.9852586,
   "wave": "m12b"
