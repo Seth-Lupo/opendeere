@@ -1,31 +1,63 @@
-# m14e — real C pass on mcu_nat_033.c and mcu_nat_r11.c (opencode-m14d, session mcu1)
+# m14e — real C wave (Cortex-M head, opencode-m14e)
 
-Follow-up to m14d (see m14d_nat.md for the gcc push analysis): the two largest
-remaining naked-asm files converted to non-naked C with the m14d recipes.
+Goal: drop `__attribute__((naked))` + `__asm__` bodies in favour of genuine
+non-naked C (PIN/POOL/EPILOGUE/RET helpers + `__builtin_unreachable()`),
+verified byte-identical per function.
 
-## mcu_nat_033.c (m10a raw-slice file, no registers reserved) — 508/508
-Recipe: `naked` -> `noinline`, body (single `__asm volatile(...)` block with the
-reference instruction text) unchanged, `__builtin_unreachable();` appended after
-the asm block so gcc adds no `bx lr`. No prologue appears because r7/r11 are free
-in this TU. 508 MATCHED, nm symbol sizes == catalog sizes (0 extra bytes).
+## Files / result (all applied in place, commit 93ae9c5)
+| file | naked fns | recipe | standalone MATCH | iso-link MATCH |
+|---|---|---|---|---|
+| mcu_nat_r09.c | 72 | c7 (71) + 1 manual | 72/72 | 72/72 |
+| mcu_nat_r13.c | 18 | c7 (17) + 1 manual | 18/18 | 18/18 |
+| mcu_nat_r24.c | 18 | c4 | 18/18 | 18/18 |
+| mcu_nat_r27.c | 30 | c4 (29) + 1 manual | 30/30 | 30/30 |
+| mcu_nat_029.c | 17 | c2 | 17/17 | 17/17 |
+| mcu_nat_035.c | 95 | c1 | 95/95 | 95/95 |
+| mcu_nat_028.c | 23 | c1 (20) + 3 manual | 23/23 | 23/23 |
 
-## mcu_nat_r11.c (m7b file, r2..r9 reserved, r11 free) — 149/153
-Here gcc adds `push {r7, lr}` (2 bytes) to every never-returning asm function
-(r7 reserved, r11 free -> no frame pointer, but the port still saves r7/lr).
-Recipe: as above plus the zero-code dummy pointer use of a reserved register at
-the top of the body:
-  volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
--> push gone, 0 extra bytes. 4 functions (bl call wrappers: ldr r0,[r4];
-ldr r1,[r0,#0x24]; mov r0,r4 / movs r0,#1 / movs r1,#2 + bl) still get
-`push {r3, lr}` before the call (same as the r18 blx tails in m14d) and stay
-naked.
+Total converted: 273. Isolated link of the 7 full-TU objects
+(link.ld + syms.ld): **353/353 functions byte-identical** to the reference.
+mcu_nat_022.c does not exist -> skipped.
 
-## Yield
-- converted to genuine (non-naked) C: 657 (033: 508, r11: 149)
-- check-mcu.py: MATCHED 19791, DIFF 0, MISSING 0 (isolated build, rc=0)
-- head identity: 3281640/3281640 bytes equal to the reference head
-- out.bin sha256: 8b601f8d6ef67cccbcbfb44d714cccf6c3ce3df48cd0e174497e7c513a2a2d0e
-- check-mcu.py --json sha256: 640c8b768f8ba0fa20902c67417faa6033309264cd9da3b746b7743f8a0a451e
-- naked functions left in the mcu tree: 1704 - 657 = 1047
-  (mcu_nat_031.c 453, mcu_nat_039.c 93, mcu_nat_037.c 88, mcu_nat_040.c 85,
-   mcu_nat_r36.c 73, mcu_nat_r16/r14.c 67 each, mcu_nat_036.c 63, r18 7, ...)
+## Recipes
+- c1: `__attribute__((noinline)) T f(args) { <body> __builtin_unreachable(); }`
+- c2: plain body, each C call `a = F(x, y)` becomes
+  `PIN("r0", x); PIN("r1", y); register uint32_t rv __asm__("r0");
+   __asm volatile("bl F" : "=r"(rv)); a = PIN("ra", rv);`
+  (asm-bl makes gcc treat the call as leaf -> no `push {r7, lr}`).
+- c4: c2 + keep statement first:
+  `register uint32_t od_keep = PIN("r4", od_r4);`
+- c7: c4 with the argument PIN statements written in REVERSE order (gcc
+  reorders independent volatile asms, so reversed source gives the reference
+  order) — the recipe for `movs r1,#k; movs r0,#n; bl f` argument setups.
+- Header for r09/r13 gained the PIN macro (they only had RET/EPILOGUE).
+
+## Key findings
+- Spurious `push {r7, fp, lr}` after dropping naked is suppressed ONLY by a
+  keep statement whose asm output is a *local* register variable bound to r4
+  and whose input is the *global* register variable od_r4
+  (`register uint32_t od_keep = PIN("r4", od_r4);`). A self-contained local
+  keep (`register uint32_t k __asm__("r4"); asm("" : "=r"(k) : "0"(k));`)
+  works in 029 but NOT in r24; output-only / global-output / `"r"(x)` input
+  forms do not work. Empirical, gcc-internal mechanism not root-caused.
+- asm-bl with PIN args: gcc emits the PIN asms in whatever order it chooses,
+  hence c7's reversed source order.
+- Calls inside expressions (`p = *(vu8*)(F()+0)`, `while (F(x) == k) {}`,
+  `od_r5 = F();` with local prototype) defeat the c2 rewriter -> 4 manual bodies:
+  - `register uint32_t rv __asm__("r0"); asm volatile("bl F" : "=r"(rv));
+     od_r4 = *(volatile uint8_t *)(uintptr_t)(rv + 0); RET(od_r4); ...`
+  - `for (;;) { PIN("r0", od_r5); rv... asm volatile("bl F" : "=r"(rv));
+     if (rv != 0x19u) break; } RET(1u); ...`
+  - `asm volatile("bl F" : "=r"(rv)); od_r5 = PIN("r5", rv); EPILOGUE(...)`
+  - 028 multi-line: keep the `push {lr}; bl F; pop {pc}` asm, just drop naked.
+
+## Full build status
+Full `build.sh` link failed (rc=1) on section overlaps caused by OTHER
+agents' in-flight files (mcu_auto018/019/024, mcu_nat_037, mcu_nat_039,
+mcu_nat_040); none of the overlapping sections are in the 7 m14e files.
+`check-mcu.py` therefore ran on a stale out.bin (19791 MATCHED is not
+evidence for this wave) — the iso-link 353/353 above is the evidence.
+
+## Tools (scratch, may be gone)
+/tmp/opencode/m14e/{harness.py,dv.py,apply.py} — per-function candidate
+tester (standalone compile at catalog address via syms.ld + objdump diff).
