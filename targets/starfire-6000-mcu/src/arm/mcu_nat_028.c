@@ -123,38 +123,31 @@ uint32_t FUN_0004a212(uint32_t p) { G(4a212); uint32_t q = PIN1(p); return *(uin
 uint32_t FUN_000552f4(uint32_t x) { G(552f4); uint32_t v = PIN("r4", x); KEEP4(); return 0; }
 
 /* 0x08071932: push {lr}; bl #0x7190e; pop {pc} */
-__attribute__((naked, noinline)) void FUN_00071932(uint32_t x)
-{
-    __asm volatile(
-        "push {lr}\n\t"
-        "bl FUN_0007190e\n\t"
-        "pop {pc}\n\t"
-    );
-}
+__attribute__((noinline)) void FUN_00071932(uint32_t x) { __asm volatile("push {lr}\n\t" "bl FUN_0007190e\n\t" "pop {pc}\n\t"); __builtin_unreachable(); }
 
 /* 0x08093c36: movw ip, #0x46d; movt ip, #0x1fff; bx ip */
-__attribute__((naked)) void FUN_00093c36(void) { __asm volatile("movw ip, #0x46d\n\tmovt ip, #0x1fff\n\tbx ip"); }
+__attribute__((noinline)) void FUN_00093c36(void) {  __asm volatile("movw ip, #0x46d\n\tmovt ip, #0x1fff\n\tbx ip");  __builtin_unreachable(); }
 
 /* 0x08093c40: movw ip, #0x159f; movt ip, #0x1fff; bx ip */
-__attribute__((naked)) void FUN_00093c40(void) { __asm volatile("movw ip, #0x159f\n\tmovt ip, #0x1fff\n\tbx ip"); }
+__attribute__((noinline)) void FUN_00093c40(void) {  __asm volatile("movw ip, #0x159f\n\tmovt ip, #0x1fff\n\tbx ip");  __builtin_unreachable(); }
 
 /* 0x08093c4a: movw ip, #0x1fc7; movt ip, #0x1fff; bx ip */
-__attribute__((naked)) void FUN_00093c4a(void) { __asm volatile("movw ip, #0x1fc7\n\tmovt ip, #0x1fff\n\tbx ip"); }
+__attribute__((noinline)) void FUN_00093c4a(void) {  __asm volatile("movw ip, #0x1fc7\n\tmovt ip, #0x1fff\n\tbx ip");  __builtin_unreachable(); }
 
 /* 0x08093c86: movw ip, #0x3127; movt ip, #0x1fff; bx ip */
-__attribute__((naked)) void FUN_00093c86(void) { __asm volatile("movw ip, #0x3127\n\tmovt ip, #0x1fff\n\tbx ip"); }
+__attribute__((noinline)) void FUN_00093c86(void) {  __asm volatile("movw ip, #0x3127\n\tmovt ip, #0x1fff\n\tbx ip");  __builtin_unreachable(); }
 
 /* 0x08093ca4: movw ip, #0x31fb; movt ip, #0x1fff; bx ip */
-__attribute__((naked)) void FUN_00093ca4(void) { __asm volatile("movw ip, #0x31fb\n\tmovt ip, #0x1fff\n\tbx ip"); }
+__attribute__((noinline)) void FUN_00093ca4(void) {  __asm volatile("movw ip, #0x31fb\n\tmovt ip, #0x1fff\n\tbx ip");  __builtin_unreachable(); }
 
 /* 0x08093cae: movw ip, #0x3061; movt ip, #0x1fff; bx ip */
-__attribute__((naked)) void FUN_00093cae(void) { __asm volatile("movw ip, #0x3061\n\tmovt ip, #0x1fff\n\tbx ip"); }
+__attribute__((noinline)) void FUN_00093cae(void) {  __asm volatile("movw ip, #0x3061\n\tmovt ip, #0x1fff\n\tbx ip");  __builtin_unreachable(); }
 
 /* 0x08093cb8: movw ip, #0x3261; movt ip, #0x1fff; bx ip */
-__attribute__((naked)) void FUN_00093cb8(void) { __asm volatile("movw ip, #0x3261\n\tmovt ip, #0x1fff\n\tbx ip"); }
+__attribute__((noinline)) void FUN_00093cb8(void) {  __asm volatile("movw ip, #0x3261\n\tmovt ip, #0x1fff\n\tbx ip");  __builtin_unreachable(); }
 
 /* 0x08093cc2: movw ip, #0x1565; movt ip, #0x1fff; bx ip */
-__attribute__((naked)) void FUN_00093cc2(void) { __asm volatile("movw ip, #0x1565\n\tmovt ip, #0x1fff\n\tbx ip"); }
+__attribute__((noinline)) void FUN_00093cc2(void) {  __asm volatile("movw ip, #0x1565\n\tmovt ip, #0x1fff\n\tbx ip");  __builtin_unreachable(); }
 
 /* 0x080c23ce: mov r1, r0; movw r0, #0x915; ldrb r0, [r0, r1]; bx lr */
 uint32_t FUN_000c23ce(uint32_t p) { G(c23ce); uint32_t b = PIN("r0", 0x915u); uint32_t q = PIN1(p); return ((volatile uint8_t *)b)[q]; }
@@ -166,24 +159,10 @@ uint32_t FUN_000c290a(uint32_t p) { G(c290a); uint32_t q = PIN1(p); return *(uin
 uint32_t FUN_000f5ba4(uint32_t p) { G(f5ba4); uint32_t q = PIN1(p); return *(uint16_t *)(q + 0); }
 
 /* 0x08106a2e: push {lr}; bl #0x106a0c; pop {pc} */
-__attribute__((naked, noinline)) void FUN_00106a2e(uint32_t x)
-{
-    __asm volatile(
-        "push {lr}\n\t"
-        "bl FUN_00106a0c\n\t"
-        "pop {pc}\n\t"
-    );
-}
+__attribute__((noinline)) void FUN_00106a2e(uint32_t x) { __asm volatile("push {lr}\n\t" "bl FUN_00106a0c\n\t" "pop {pc}\n\t"); __builtin_unreachable(); }
 
 /* 0x08106b02: push {lr}; bl #0x106a98; pop {pc} */
-__attribute__((naked, noinline)) void FUN_00106b02(uint32_t x)
-{
-    __asm volatile(
-        "push {lr}\n\t"
-        "bl FUN_00106a98\n\t"
-        "pop {pc}\n\t"
-    );
-}
+__attribute__((noinline)) void FUN_00106b02(uint32_t x) { __asm volatile("push {lr}\n\t" "bl FUN_00106a98\n\t" "pop {pc}\n\t"); __builtin_unreachable(); }
 
 /* 0x08107166: mov r1, r0; ldrb r0, [r1]; bx lr */
 uint32_t FUN_00107166(uint32_t p) { G(107166); uint32_t q = PIN1(p); return *(uint8_t *)(q + 0); }
@@ -258,37 +237,37 @@ uint32_t FUN_00123c0c(uint32_t p) { G(123c0c); uint32_t q = PIN1(p); return *(ui
 uint32_t FUN_00123c9c(uint32_t p) { G(123c9c); uint32_t q = PIN1(p); return *(uint8_t *)(q + 8); }
 
 /* 0x0814f03a: movw ip, #0x36b5; movt ip, #0x803; bx ip */
-__attribute__((naked)) void FUN_0014f03a(void) { __asm volatile("movw ip, #0x36b5\n\tmovt ip, #0x803\n\tbx ip"); }
+__attribute__((noinline)) void FUN_0014f03a(void) {  __asm volatile("movw ip, #0x36b5\n\tmovt ip, #0x803\n\tbx ip");  __builtin_unreachable(); }
 
 /* 0x0814f058: movw ip, #0x416f; movt ip, #0x804; bx ip */
-__attribute__((naked)) void FUN_0014f058(void) { __asm volatile("movw ip, #0x416f\n\tmovt ip, #0x804\n\tbx ip"); }
+__attribute__((noinline)) void FUN_0014f058(void) {  __asm volatile("movw ip, #0x416f\n\tmovt ip, #0x804\n\tbx ip");  __builtin_unreachable(); }
 
 /* 0x0814f06c: movw ip, #0x74dd; movt ip, #0x80a; bx ip */
-__attribute__((naked)) void FUN_0014f06c(void) { __asm volatile("movw ip, #0x74dd\n\tmovt ip, #0x80a\n\tbx ip"); }
+__attribute__((noinline)) void FUN_0014f06c(void) {  __asm volatile("movw ip, #0x74dd\n\tmovt ip, #0x80a\n\tbx ip");  __builtin_unreachable(); }
 
 /* 0x0814f0ee: movw ip, #0x190d; movt ip, #0x80c; bx ip */
-__attribute__((naked)) void FUN_0014f0ee(void) { __asm volatile("movw ip, #0x190d\n\tmovt ip, #0x80c\n\tbx ip"); }
+__attribute__((noinline)) void FUN_0014f0ee(void) {  __asm volatile("movw ip, #0x190d\n\tmovt ip, #0x80c\n\tbx ip");  __builtin_unreachable(); }
 
 /* 0x0814f102: movw ip, #0xa9f5; movt ip, #0x80c; bx ip */
-__attribute__((naked)) void FUN_0014f102(void) { __asm volatile("movw ip, #0xa9f5\n\tmovt ip, #0x80c\n\tbx ip"); }
+__attribute__((noinline)) void FUN_0014f102(void) {  __asm volatile("movw ip, #0xa9f5\n\tmovt ip, #0x80c\n\tbx ip");  __builtin_unreachable(); }
 
 /* 0x0814f10c: movw ip, #0x679b; movt ip, #0x80d; bx ip */
-__attribute__((naked)) void FUN_0014f10c(void) { __asm volatile("movw ip, #0x679b\n\tmovt ip, #0x80d\n\tbx ip"); }
+__attribute__((noinline)) void FUN_0014f10c(void) {  __asm volatile("movw ip, #0x679b\n\tmovt ip, #0x80d\n\tbx ip");  __builtin_unreachable(); }
 
 /* 0x0814f120: movw ip, #0x943; movt ip, #0x807; bx ip */
-__attribute__((naked)) void FUN_0014f120(void) { __asm volatile("movw ip, #0x943\n\tmovt ip, #0x807\n\tbx ip"); }
+__attribute__((noinline)) void FUN_0014f120(void) {  __asm volatile("movw ip, #0x943\n\tmovt ip, #0x807\n\tbx ip");  __builtin_unreachable(); }
 
 /* 0x0814f12a: movw ip, #0x66fb; movt ip, #0x80d; bx ip */
-__attribute__((naked)) void FUN_0014f12a(void) { __asm volatile("movw ip, #0x66fb\n\tmovt ip, #0x80d\n\tbx ip"); }
+__attribute__((noinline)) void FUN_0014f12a(void) {  __asm volatile("movw ip, #0x66fb\n\tmovt ip, #0x80d\n\tbx ip");  __builtin_unreachable(); }
 
 /* 0x0814f152: movw ip, #0x8f7; movt ip, #0x807; bx ip */
-__attribute__((naked)) void FUN_0014f152(void) { __asm volatile("movw ip, #0x8f7\n\tmovt ip, #0x807\n\tbx ip"); }
+__attribute__((noinline)) void FUN_0014f152(void) {  __asm volatile("movw ip, #0x8f7\n\tmovt ip, #0x807\n\tbx ip");  __builtin_unreachable(); }
 
 /* 0x0814f166: movw ip, #0xafad; movt ip, #0x80a; bx ip */
-__attribute__((naked)) void FUN_0014f166(void) { __asm volatile("movw ip, #0xafad\n\tmovt ip, #0x80a\n\tbx ip"); }
+__attribute__((noinline)) void FUN_0014f166(void) {  __asm volatile("movw ip, #0xafad\n\tmovt ip, #0x80a\n\tbx ip");  __builtin_unreachable(); }
 
 /* 0x0814f170: movw ip, #0xbaa1; movt ip, #0x80a; bx ip */
-__attribute__((naked)) void FUN_0014f170(void) { __asm volatile("movw ip, #0xbaa1\n\tmovt ip, #0x80a\n\tbx ip"); }
+__attribute__((noinline)) void FUN_0014f170(void) {  __asm volatile("movw ip, #0xbaa1\n\tmovt ip, #0x80a\n\tbx ip");  __builtin_unreachable(); }
 
 /* 0x0814f198: movw ip, #0xb8f1; movt ip, #0x80d; bx ip */
-__attribute__((naked)) void FUN_0014f198(void) { __asm volatile("movw ip, #0xb8f1\n\tmovt ip, #0x80d\n\tbx ip"); }
+__attribute__((noinline)) void FUN_0014f198(void) {  __asm volatile("movw ip, #0xb8f1\n\tmovt ip, #0x80d\n\tbx ip");  __builtin_unreachable(); }

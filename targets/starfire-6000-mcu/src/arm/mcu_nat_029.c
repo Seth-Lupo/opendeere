@@ -16,19 +16,19 @@ typedef unsigned char uint8_t; typedef unsigned int uint32_t; typedef unsigned s
 __asm__(".weak FUN_00038150\n.set FUN_00038150, 0x08038150\n");
 __asm__(".weak FUN_00018058\n.set FUN_00018058, 0x08018058\n");
 
-__attribute__((naked)) uint32_t FUN_00000784(void) { ICF(0x784); __asm volatile("ldr r0, .+(612); pop {r4, pc}"); }
+__attribute__((noinline)) uint32_t FUN_00000784(void) {  ICF(0x784); __asm volatile("ldr r0, .+(612); pop {r4, pc}");  __builtin_unreachable(); }
 
-__attribute__((naked)) uint32_t FUN_00005c82(void) { ICF(0x5c82); __asm volatile("ldr r0, .+(716); pop {r4, pc}"); }
+__attribute__((noinline)) uint32_t FUN_00005c82(void) {  ICF(0x5c82); __asm volatile("ldr r0, .+(716); pop {r4, pc}");  __builtin_unreachable(); }
 
-__attribute__((naked)) uint32_t FUN_0000af36(void) { ICF(0xaf36); __asm volatile("ldr r0, .+(988); pop {r4, pc}"); }
+__attribute__((noinline)) uint32_t FUN_0000af36(void) {  ICF(0xaf36); __asm volatile("ldr r0, .+(988); pop {r4, pc}");  __builtin_unreachable(); }
 
-__attribute__((naked)) uint32_t FUN_0000b60e(void) { ICF(0xb60e); __asm volatile("ldr r0, .+(776); pop {r4, pc}"); }
+__attribute__((noinline)) uint32_t FUN_0000b60e(void) {  ICF(0xb60e); __asm volatile("ldr r0, .+(776); pop {r4, pc}");  __builtin_unreachable(); }
 
-__attribute__((naked)) uint32_t FUN_0000b9ac(void) { ICF(0xb9ac); __asm volatile("ldr r0, .+(204); pop {r4, pc}"); }
+__attribute__((noinline)) uint32_t FUN_0000b9ac(void) {  ICF(0xb9ac); __asm volatile("ldr r0, .+(204); pop {r4, pc}");  __builtin_unreachable(); }
 
-__attribute__((naked)) uint32_t FUN_00014fa2(void) { ICF(0x14fa2); __asm volatile("ldr r0, .+(96); pop {r4, pc}"); }
+__attribute__((noinline)) uint32_t FUN_00014fa2(void) {  ICF(0x14fa2); __asm volatile("ldr r0, .+(96); pop {r4, pc}");  __builtin_unreachable(); }
 
-__attribute__((naked)) uint32_t FUN_000151ce(void) { ICF(0x151ce); __asm volatile("ldr r0, .+(416); pop {r4, pc}"); }
+__attribute__((noinline)) uint32_t FUN_000151ce(void) {  ICF(0x151ce); __asm volatile("ldr r0, .+(416); pop {r4, pc}");  __builtin_unreachable(); }
 
 void FUN_00017040(uint32_t a, uint32_t b) { ICF(0x17040); uint32_t p = POOL("r2", 376); *(uint32_t *)p = a; p = POOL("r2", 376); *(uint32_t *)p = b; }
 
@@ -46,35 +46,35 @@ void FUN_00017234(uint32_t a) { ICF(0x17234); uint32_t p = POOL("r1", 496); *(ui
 
 void FUN_00017250(uint32_t a) { ICF(0x17250); uint32_t p = POOL("r1", 472); *(uint32_t *)p = a; }
 
-__attribute__((naked)) uint32_t FUN_000174d4(void) { ICF(0x174d4); __asm volatile("ldr r0, .+(924); pop {r4, pc}"); }
+__attribute__((noinline)) uint32_t FUN_000174d4(void) {  ICF(0x174d4); __asm volatile("ldr r0, .+(924); pop {r4, pc}");  __builtin_unreachable(); }
 
 uint32_t FUN_000194b4(void) { ICF(0x194b4); uint32_t p = POOL("r0", 84); return *(uint8_t *)p; }
 
-__attribute__((naked)) uint32_t FUN_0001d5ea(void) { ICF(0x1d5ea); __asm volatile("ldr r0, .+(788); pop {r4, pc}"); }
+__attribute__((noinline)) uint32_t FUN_0001d5ea(void) {  ICF(0x1d5ea); __asm volatile("ldr r0, .+(788); pop {r4, pc}");  __builtin_unreachable(); }
 
-__attribute__((naked)) uint32_t FUN_0001e28e(void) { ICF(0x1e28e); __asm volatile("ldr r0, .+(144); pop {r4, pc}"); }
+__attribute__((noinline)) uint32_t FUN_0001e28e(void) {  ICF(0x1e28e); __asm volatile("ldr r0, .+(144); pop {r4, pc}");  __builtin_unreachable(); }
 
 uint32_t FUN_0001e674(void) { ICF(0x1e674); __asm volatile("nop"); uint32_t p = POOL("r0", 998); return p; }
 
 uint32_t FUN_0001e6a6(void) { ICF(0x1e6a6); __asm volatile("nop"); uint32_t p = POOL("r0", 954); return p; }
 
-__attribute__((naked)) uint32_t FUN_00028980(void) { ICF(0x28980); __asm volatile("ldr r0, .+(640); pop {r4, pc}"); }
+__attribute__((noinline)) uint32_t FUN_00028980(void) {  ICF(0x28980); __asm volatile("ldr r0, .+(640); pop {r4, pc}");  __builtin_unreachable(); }
 
-__attribute__((naked)) uint32_t FUN_00029706(void) { ICF(0x29706); __asm volatile("ldr r0, .+(472); pop {r4, pc}"); }
+__attribute__((noinline)) uint32_t FUN_00029706(void) {  ICF(0x29706); __asm volatile("ldr r0, .+(472); pop {r4, pc}");  __builtin_unreachable(); }
 
-__attribute__((naked)) uint32_t FUN_0002973e(void) { ICF(0x2973e); __asm volatile("ldr r0, .+(424); pop {r4, pc}"); }
+__attribute__((noinline)) uint32_t FUN_0002973e(void) {  ICF(0x2973e); __asm volatile("ldr r0, .+(424); pop {r4, pc}");  __builtin_unreachable(); }
 
-__attribute__((naked)) uint32_t FUN_0002d786(void) { ICF(0x2d786); __asm volatile("ldr r0, .+(900); pop {r4, pc}"); }
+__attribute__((noinline)) uint32_t FUN_0002d786(void) {  ICF(0x2d786); __asm volatile("ldr r0, .+(900); pop {r4, pc}");  __builtin_unreachable(); }
 
-__attribute__((naked)) uint32_t FUN_0003c61c(void) { ICF(0x3c61c); __asm volatile("ldr r0, .+(12); add r0, pc; pop {r4, pc}"); }
+__attribute__((noinline)) uint32_t FUN_0003c61c(void) {  ICF(0x3c61c); __asm volatile("ldr r0, .+(12); add r0, pc; pop {r4, pc}");  __builtin_unreachable(); }
 
-__attribute__((naked)) void FUN_00037b02(void) { ICF(0x37b02); register uint32_t p __asm__("r0"); __asm volatile("ldr r0, .+(984)" : "=r"(p)); extern void FUN_000a98b2(); FUN_000a98b2(p); EPILOGUE("pop {r4, pc}"); }
+__attribute__((noinline)) void FUN_00037b02(void) {  ICF(0x37b02); register uint32_t p __asm__("r0"); __asm volatile("ldr r0, .+(984)" : "=r"(p)); extern void FUN_000a98b2(); PIN("r0", p);__asm volatile("bl FUN_000a98b2"); EPILOGUE("pop {r4, pc}");  __builtin_unreachable(); }
 
 uint32_t FUN_000175ee(uint32_t x) { ICF(0x175ee); register uint32_t q __asm__("r1"); __asm volatile("" : "=r"(q) : "0"(x)); __asm volatile("nop"); uint32_t p = POOL("r0", 644); return *(uint32_t *)p; }
 
 void FUN_0002808a(void) { ICF(0x2808a); uint32_t v = PIN("r0", 1); uint32_t p = POOL("r1", 86); *(uint8_t *)p = v; }
 
-__attribute__((naked)) void FUN_0001e5f2(void) { ICF(0x1e5f2); extern void FUN_0001e560(); extern void FUN_00038150(); FUN_0001e560(); FUN_00038150(); EPILOGUE("pop {r4, r5, r6, pc}"); }
+__attribute__((noinline)) void FUN_0001e5f2(void) {  ICF(0x1e5f2); extern void FUN_0001e560(); extern void FUN_00038150(); __asm volatile("bl FUN_0001e560"); __asm volatile("bl FUN_00038150"); EPILOGUE("pop {r4, r5, r6, pc}");  __builtin_unreachable(); }
 
 uint32_t FUN_0001ae74(uint32_t idx) { ICF(0x1ae74u); uint32_t b = PIN("r0", 0x939u); uint32_t q = ({ register uint32_t v __asm__("r1"); __asm volatile("" : "=r"(v) : "0"(idx)); v; }); return ((volatile uint8_t *)b)[q]; }
 
