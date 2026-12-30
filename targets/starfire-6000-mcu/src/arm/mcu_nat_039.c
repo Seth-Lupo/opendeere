@@ -188,145 +188,55 @@ __attribute__((noinline)) void FUN_000bdd86(void)
 
 /* 0x080be0d4 (138 bytes): cmp r0, #1; bne #0xbe0f6; ldr r0, [pc, #0x3ac]; ldrb r0, [r0, #8]; strb r0, [r5, #6]; ldr r0, [pc, #0x3a8]; ldrh r0, [r0, #8]; ldr r1, [r4, #0x28]; cmp r0, r1; blo #0xbe15a; ldr r0, [pc, #0x39c]; ldrh r0, [r0, #8]; ldr r1, [r4, #0x2c]; cmp r0, r1; bhi #0xbe15a; movs r6, #1; b #0xbe15a; ldrb r0, [r4, #0x18]; cmp r0, #5; bne #0xbe122; ldr r0, [pc, #0x388]; ldrh r0, [r0, #8]; movw r1, #0xc35; muls r0, r1, r0; ldr r1, [pc, #0x384]; add.w r0, r1, r0, lsl #1; str r0, [r5]; ldr r0, [r5]; ldr r1, [r4, #0x28]; cmp r0, r1; blo #0xbe15a; ldr r0, [r5]; ldr r1, [r4, #0x2c]; cmp r0, r1; bhi #0xbe15a; movs r6, #1; b #0xbe15a; ldrb r0, [r4, #0x18]; cmp r0, #2; bne #0xbe15a; ldr r0, [pc, #0x35c]; ldrb r0, [r0, #0xa]; subs r0, r0, #1; strb r0, [r5, #8]; ldr r0, [pc, #0x354]; ldrb r0, [r0, #8]; strb r0, [r5, #6]; ldr r0, [pc, #0x350]; ldrh r0, [r0, #8]; ldr r1, [r4, #0x28]; cmp r0, r1; blo #0xbe15a; ldr r0, [pc, #0x344]; ldrh r0, [r0, #8]; ldr r1, [r4, #0x2c]; cmp r0, r1; bhi #0xbe15a; ldr r0, [pc, #0x33c]; ldrb r0, [r0, #0xa]; cbz r0, #0xbe15a; ldr r0, [pc, #0x334]; ldrb r0, [r0, #0xa]; cmp r0, #0xa; bhi #0xbe15a; movs r6, #1; mov r0, r6; pop {r4, r5, r6, pc} */
 
-__attribute__((noinline)) void FUN_000be0d4(void)
+
+__attribute__((noinline, optimize("-fno-reorder-blocks", "-fno-crossjumping", "-fno-cse-follow-jumps"))) uint32_t FUN_000be0d4(uint32_t a)
 {
-    volatile uint32_t *od_p = (volatile uint32_t *)od_r5; (void)od_p;
-    __asm volatile(
-        "cmp r0, #1\n"
-
-        "bne .+0x20\n"
-
-        "ldr r0, [pc, #0x3ac]\n"
-
-        "ldrb r0, [r0, #8]\n"
-
-        "strb r0, [r5, #6]\n"
-
-        "ldr r0, [pc, #0x3a8]\n"
-
-        "ldrh r0, [r0, #8]\n"
-
-        "ldr r1, [r4, #0x28]\n"
-
-        "cmp r0, r1\n"
-
-        "blo .+0x74\n"
-
-        "ldr r0, [pc, #0x39c]\n"
-
-        "ldrh r0, [r0, #8]\n"
-
-        "ldr r1, [r4, #0x2c]\n"
-
-        "cmp r0, r1\n"
-
-        "bhi .+0x6a\n"
-
-        "movs r6, #1\n"
-
-        "b .+0x66\n"
-
-        "ldrb r0, [r4, #0x18]\n"
-
-        "cmp r0, #5\n"
-
-        "bne .+0x28\n"
-
-        "ldr r0, [pc, #0x388]\n"
-
-        "ldrh r0, [r0, #8]\n"
-
-        "movw r1, #0xc35\n"
-
-        "muls r0, r1, r0\n"
-
-        "ldr r1, [pc, #0x384]\n"
-
-        "add.w r0, r1, r0, lsl #1\n"
-
-        "str r0, [r5]\n"
-
-        "ldr r0, [r5]\n"
-
-        "ldr r1, [r4, #0x28]\n"
-
-        "cmp r0, r1\n"
-
-        "blo .+0x46\n"
-
-        "ldr r0, [r5]\n"
-
-        "ldr r1, [r4, #0x2c]\n"
-
-        "cmp r0, r1\n"
-
-        "bhi .+0x3e\n"
-
-        "movs r6, #1\n"
-
-        "b .+0x3a\n"
-
-        "ldrb r0, [r4, #0x18]\n"
-
-        "cmp r0, #2\n"
-
-        "bne .+0x34\n"
-
-        "ldr r0, [pc, #0x35c]\n"
-
-        "ldrb r0, [r0, #0xa]\n"
-
-        ".inst.n 0x1e40\n"
-
-        "strb r0, [r5, #8]\n"
-
-        "ldr r0, [pc, #0x354]\n"
-
-        "ldrb r0, [r0, #8]\n"
-
-        "strb r0, [r5, #6]\n"
-
-        "ldr r0, [pc, #0x350]\n"
-
-        "ldrh r0, [r0, #8]\n"
-
-        "ldr r1, [r4, #0x28]\n"
-
-        "cmp r0, r1\n"
-
-        "blo .+0x1c\n"
-
-        "ldr r0, [pc, #0x344]\n"
-
-        "ldrh r0, [r0, #8]\n"
-
-        "ldr r1, [r4, #0x2c]\n"
-
-        "cmp r0, r1\n"
-
-        "bhi .+0x12\n"
-
-        "ldr r0, [pc, #0x33c]\n"
-
-        "ldrb r0, [r0, #0xa]\n"
-
-        "cbz r0, .+0xc\n"
-
-        "ldr r0, [pc, #0x334]\n"
-
-        "ldrb r0, [r0, #0xa]\n"
-
-        "cmp r0, #0xa\n"
-
-        "bhi .+0x4\n"
-
-        "movs r6, #1\n"
-
-        "mov r0, r6\n"
-
-        "pop {r4, r5, r6, pc}\n"
-    );
-__builtin_unreachable();
+    if (a == 1u) {
+        uint32_t g = POOL("r0", "ldr r0, [pc, #0x3ac]");
+        SPSTORE("strb r0, [r5, #6]", PIN("r0", *(volatile uint8_t *)(uintptr_t)(g + 8u)));
+        uint32_t v = PIN("r0", *(volatile uint16_t *)(uintptr_t)(POOL("r0", "ldr r0, [pc, #0x3a8]") + 8u));
+        uint32_t lo = PIN("r1", *(volatile uint32_t *)(uintptr_t)(od_r4 + 0x28u));
+        if (v < lo) goto out;
+        v = PIN("r0", *(volatile uint16_t *)(uintptr_t)(POOL("r0", "ldr r0, [pc, #0x39c]") + 8u));
+        uint32_t hi = PIN("r1", *(volatile uint32_t *)(uintptr_t)(od_r4 + 0x2cu));
+        if (v > hi) goto out;
+        od_r6 = 1u;
+        asm volatile("" ::: "memory");
+    }
+    else if (PIN("r0", *(volatile uint8_t *)(uintptr_t)(od_r4 + 0x18u)) == 5u) {
+        uint32_t h = PIN("r0", *(volatile uint16_t *)(uintptr_t)(POOL("r0", "ldr r0, [pc, #0x388]") + 8u));
+        uint32_t w = PIN("r0", h * PIN("r1", 0xc35u));
+        uint32_t t = POOL("r1", "ldr r1, [pc, #0x384]");
+        *(volatile uint32_t *)(uintptr_t)od_r5 = PIN("r0", t + (w << 1));
+        uint32_t v = PIN("r0", *(volatile uint32_t *)(uintptr_t)od_r5);
+        uint32_t lo = PIN("r1", *(volatile uint32_t *)(uintptr_t)(od_r4 + 0x28u));
+        if (v < lo) goto out;
+        v = PIN("r0", *(volatile uint32_t *)(uintptr_t)od_r5);
+        uint32_t hi = PIN("r1", *(volatile uint32_t *)(uintptr_t)(od_r4 + 0x2cu));
+        if (v > hi) goto out;
+        od_r6 = 1u;
+        asm volatile("" ::: "memory");
+    }
+    else if (PIN("r0", *(volatile uint8_t *)(uintptr_t)(od_r4 + 0x18u)) == 2u) {
+        uint32_t g = POOL("r0", "ldr r0, [pc, #0x35c]");
+        SPSTORE("strb r0, [r5, #8]", DEC1("r0", *(volatile uint8_t *)(uintptr_t)(g + 0xau)));
+        uint32_t g2 = POOL("r0", "ldr r0, [pc, #0x354]");
+        SPSTORE("strb r0, [r5, #6]", PIN("r0", *(volatile uint8_t *)(uintptr_t)(g2 + 8u)));
+        uint32_t v = PIN("r0", *(volatile uint16_t *)(uintptr_t)(POOL("r0", "ldr r0, [pc, #0x350]") + 8u));
+        uint32_t lo = PIN("r1", *(volatile uint32_t *)(uintptr_t)(od_r4 + 0x28u));
+        if (v < lo) goto out;
+        v = PIN("r0", *(volatile uint16_t *)(uintptr_t)(POOL("r0", "ldr r0, [pc, #0x344]") + 8u));
+        uint32_t hi = PIN("r1", *(volatile uint32_t *)(uintptr_t)(od_r4 + 0x2cu));
+        if (v > hi) goto out;
+        if (PIN("r0", *(volatile uint8_t *)(uintptr_t)(POOL("r0", "ldr r0, [pc, #0x33c]") + 0xau)) == 0u) goto out;
+        if (PIN("r0", *(volatile uint8_t *)(uintptr_t)(POOL("r0", "ldr r0, [pc, #0x334]") + 0xau)) > 10u) goto out;
+        od_r6 = 1u;
+        asm volatile("" ::: "memory");
+    }
+out:
+    RET(od_r6);
+    EPILOGUE("pop {r4, r5, r6, pc}");
+    __builtin_unreachable();
 }
 
 

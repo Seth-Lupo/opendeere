@@ -25158,8 +25158,8 @@
   "ts": 1798608382.446966
  },
  "FUN_000be0d4": {
-  "agent": "opencode-m16c",
-  "heartbeat": "2026-12-30T06:49:58+00:00",
+  "agent": "opencode-m14c",
+  "heartbeat": "2026-12-30T08:11:20+00:00",
   "phase": "m16c real-C converted (naked->noinline)",
   "session": "mcu1",
   "ts": 1798613398.5575182,
@@ -25215,8 +25215,8 @@
   "ts": 1798604391.222086
  },
  "FUN_000beab2": {
-  "agent": "opencode-m16c",
-  "heartbeat": "2026-12-30T06:49:58+00:00",
+  "agent": "opencode-m14c",
+  "heartbeat": "2026-12-30T08:11:20+00:00",
   "phase": "m16c real-C converted (naked->noinline)",
   "session": "mcu1",
   "ts": 1798613398.5575182,
@@ -25302,8 +25302,8 @@
   "wave": "m11b"
  },
  "FUN_000bf14c": {
-  "agent": "opencode-m16c",
-  "heartbeat": "2026-12-30T06:49:58+00:00",
+  "agent": "opencode-m14c",
+  "heartbeat": "2026-12-30T08:11:20+00:00",
   "phase": "m16c real-C converted (naked->noinline)",
   "session": "mcu1",
   "ts": 1798613398.5575182,

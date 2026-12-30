@@ -75,3 +75,5 @@ Converted in mcu_nat_039.c: be33c bfc94 c06c2 c1ac6 (bee28/befb6/bfc10/bfc50 wer
 - bfc94: tail is `b .-0x56` (target 0xbfc7e).
 - c1ac6: top-level `uint32_t d = PINR("r1");` suppresses push (rule confirmed again).
 - Remaining batch-4 fns (10, still naked in file, also claimed by m15c): bd80e be0d4 beab2 bf14c bfdce c011a c0202 c0312 c05ac c19b2.
+
+- part2 bd80e: MATCHED commit ef7db5d. Root causes: (1) do not PIN r0 before the bl asm (gcc copies to ip); read r0 after via PINR. (2) blx: no-input asm clobbering r0-r3 (inputs in "r" + clobber = spills). (3) loads must be C-level (EPILOGUE loads drop the ldr r1,[r1] chain). (4) orrs guard: EPILOGUE("orrs r0, r0, r1\n\tbeq") (pure C -> dest r3/cbz/push). (5) ARMCC encodes adds r5,r5,#1 as imm3 (0x1c6d), gcc picks imm8 -> INC1P macro (0x1c40+9*reg), mirror of DEC1P.
