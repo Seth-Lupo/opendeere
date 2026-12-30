@@ -4340,6 +4340,12 @@
   "session": "mcu1",
   "ts": 1798604474.469962
  },
+ "FUN_0001e560": {
+  "agent": "opencode-m14e",
+  "file": "029",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
+ },
  "FUN_0001e5bc": {
   "agent": "opencode-m14d",
   "heartbeat": "2026-12-30T04:21:14.469949+00:00",
@@ -13184,6 +13190,12 @@
   "session": "mcu1",
   "ts": 1798584863.015198
  },
+ "FUN_0004b7aa": {
+  "agent": "opencode-m14e",
+  "file": "r09",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
+ },
  "FUN_0004b7e6": {
   "agent": "opencode-m7a",
   "heartbeat": "2026-12-29T22:46:03.713761+00:00",
@@ -13391,6 +13403,12 @@
   "status": "MATCHED",
   "ts": 1798591518.1687894,
   "wave": "m10b"
+ },
+ "FUN_0004dab8": {
+  "agent": "opencode-m14e",
+  "file": "r09",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
  },
  "FUN_0004daea": {
   "agent": "opencode-m10b",
@@ -17213,6 +17231,12 @@
   "session": "mcu1",
   "ts": 1798584863.015198
  },
+ "FUN_0007190e": {
+  "agent": "opencode-m14e",
+  "file": "028",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
+ },
  "FUN_00071930": {
   "agent": "opencode-m4d",
   "heartbeat": "2026-12-29T21:06:17+00:00",
@@ -17315,6 +17339,12 @@
   "phase": "nat wave m9c: naked+asm 154, pool hybrid C 4, reservation C 2 (mcu_nat_030.c, mcu_nat_r22.c)",
   "session": "mcu1",
   "ts": 1798588155.2321095
+ },
+ "FUN_00072c14": {
+  "agent": "opencode-m14e",
+  "file": "r09",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
  },
  "FUN_00072c88": {
   "agent": "opencode-m9c",
@@ -18301,6 +18331,18 @@
   "session": "mcu1",
   "ts": 1798584863.015198
  },
+ "FUN_0007cc00": {
+  "agent": "opencode-m14e",
+  "file": "r09",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
+ },
+ "FUN_0007cd32": {
+  "agent": "opencode-m14e",
+  "file": "r09",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
+ },
  "FUN_0007cd70": {
   "agent": "opencode-m14e",
   "heartbeat": "2026-12-30T04:21:52.470240",
@@ -19164,6 +19206,12 @@
   "session": "mcu1",
   "ts": 1798584863.015198
  },
+ "FUN_000861f2": {
+  "agent": "opencode-m14e",
+  "file": "r09",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
+ },
  "FUN_00086266": {
   "agent": "opencode-m10b",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_034.c",
@@ -19633,6 +19681,12 @@
   "phase": "m7c natural C (r2..r11 reserved / plain thunks)",
   "session": "mcu1",
   "ts": 1798584863.015198
+ },
+ "FUN_0008aad6": {
+  "agent": "opencode-m14e",
+  "file": "r27",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
  },
  "FUN_0008ab3a": {
   "agent": "opencode-m8c",
@@ -20894,6 +20948,12 @@
   "session": "mcu1",
   "ts": 1798588155.2321095
  },
+ "FUN_000956ac": {
+  "agent": "opencode-m14e",
+  "file": "r09",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
+ },
  "FUN_00095ace": {
   "agent": "opencode-m10b",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_034.c",
@@ -20927,6 +20987,12 @@
   "session": "mcu1",
   "ts": 1798604512.47024
  },
+ "FUN_00096870": {
+  "agent": "opencode-m14e",
+  "file": "r13",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
+ },
  "FUN_000968fc": {
   "agent": "opencode-m14d",
   "heartbeat": "2026-12-30T04:42:30+00:00",
@@ -20940,6 +21006,12 @@
   "phase": "m14f real C wave (opencode-m14d): naked dropped -> noinline + __builtin_unreachable (+ dummy r5 pointer); 12 stale r36 bodies re-emitted as raw .2byte; iso build at e0ca74e 19791 MATCHED",
   "session": "mcu1",
   "ts": 1798605750.9602706
+ },
+ "FUN_00096966": {
+  "agent": "opencode-m14e",
+  "file": "r13",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
  },
  "FUN_00096a4c": {
   "agent": "opencode-m14d",
@@ -21154,6 +21226,12 @@
   "ts": 1798591830.0883486,
   "wave": "m11a"
  },
+ "FUN_00097684": {
+  "agent": "opencode-m14e",
+  "file": "r13",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
+ },
  "FUN_00097760": {
   "agent": "opencode-m14d",
   "heartbeat": "2026-12-30T04:19:51+00:00",
@@ -21340,6 +21418,12 @@
   "phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)",
   "session": "mcu1",
   "ts": 1798586563.617455
+ },
+ "FUN_00098ad4": {
+  "agent": "opencode-m14e",
+  "file": "r13",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
  },
  "FUN_00098ce6": {
   "agent": "opencode-m14d",
@@ -21593,6 +21677,12 @@
   "session": "mcu1",
   "ts": 1798591830.0883486,
   "wave": "m11a"
+ },
+ "FUN_00099e16": {
+  "agent": "opencode-m14e",
+  "file": "r13",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
  },
  "FUN_00099e2e": {
   "agent": "opencode-m13c",
@@ -22187,6 +22277,12 @@
   "session": "mcu1",
   "ts": 1798586563.617455
  },
+ "FUN_000a3cfe": {
+  "agent": "opencode-m14e",
+  "file": "r09",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
+ },
  "FUN_000a3da2": {
   "agent": "opencode-m14d",
   "heartbeat": "2026-12-30T04:19:51+00:00",
@@ -22389,6 +22485,12 @@
   "ts": 1798591830.0883486,
   "wave": "m11a"
  },
+ "FUN_000a60c8": {
+  "agent": "opencode-m14e",
+  "file": "r09",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
+ },
  "FUN_000a60e2": {
   "agent": "opencode-m11a",
   "heartbeat": 1798591830.0883486,
@@ -22474,6 +22576,12 @@
   "phase": "wave m7a natural C converted (mcu_nat_015.c), 19791 MATCHED",
   "session": "mcu1",
   "ts": 1798584363.7138202
+ },
+ "FUN_000a6836": {
+  "agent": "opencode-m14e",
+  "file": "r13",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
  },
  "FUN_000a68ee": {
   "agent": "opencode-m7a",
@@ -23100,6 +23208,12 @@
   "ts": 1798591830.0883486,
   "wave": "m11a"
  },
+ "FUN_000a775a": {
+  "agent": "opencode-m14e",
+  "file": "r09",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
+ },
  "FUN_000a7788": {
   "agent": "opencode-m7a",
   "heartbeat": "2026-12-29T22:46:03.713761+00:00",
@@ -23344,6 +23458,12 @@
   "session": "mcu1",
   "ts": 1798604512.47024
  },
+ "FUN_000a98b2": {
+  "agent": "opencode-m14e",
+  "file": "r09",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
+ },
  "FUN_000a98e8": {
   "agent": "opencode-m11a",
   "heartbeat": 1798591830.0883486,
@@ -23380,6 +23500,12 @@
   "phase": "m15b real-C: naked -> noinline + CALL/ICALL/PINI helpers (mcu_nat_r14/r16/r36.c), converted, full build 19791 MATCHED",
   "session": "mcu1",
   "ts": 1798609172.910004
+ },
+ "FUN_000a9d28": {
+  "agent": "opencode-m14e",
+  "file": "r09",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
  },
  "FUN_000a9e58": {
   "agent": "opencode-m14e",
@@ -23840,6 +23966,12 @@
   "ts": 1798591830.0883486,
   "wave": "m11a"
  },
+ "FUN_000ac1ac": {
+  "agent": "opencode-m14e",
+  "file": "r13",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
+ },
  "FUN_000ac3d0": {
   "agent": "opencode-m11a",
   "heartbeat": 1798591830.0883486,
@@ -24290,6 +24422,12 @@
   "session": "mcu1",
   "ts": 1798591830.0883486,
   "wave": "m11a"
+ },
+ "FUN_000b1520": {
+  "agent": "opencode-m14e",
+  "file": "r09",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
  },
  "FUN_000b17f4": {
   "agent": "opencode-m15b",
@@ -24886,10 +25024,10 @@
  "FUN_000bd2fe": {
   "agent": "opencode-m15c",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
   "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
   "status": "MATCHED",
-  "heartbeat": "2026-12-30T05:26:22+00:00",
   "ts": 1798608382.4471388
  },
  "FUN_000bd3c4": {
@@ -24990,10 +25128,10 @@
  "FUN_000bd80e": {
   "agent": "opencode-m14c",
   "heartbeat": "2026-12-30T06:35:22.277470+00:00",
-  "ts": 1798612522.2774868,
-  "session": "mcu1",
   "phase": "m14c batch4 part2: converted to real C (INC1P imm3 pin), full build 19791 MATCHED",
-  "status": "MATCHED"
+  "session": "mcu1",
+  "status": "MATCHED",
+  "ts": 1798612522.2774868
  },
  "FUN_000bda84": {
   "agent": "opencode-m14e",
@@ -25013,10 +25151,10 @@
  "FUN_000bdd86": {
   "agent": "opencode-m15c",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
   "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
   "status": "MATCHED",
-  "heartbeat": "2026-12-30T05:26:22+00:00",
   "ts": 1798608382.446966
  },
  "FUN_000be0d4": {
@@ -25261,13 +25399,13 @@
  },
  "FUN_000bfe9c": {
   "agent": "opencode-m15c",
+  "file": "src/arm/mcu_nat_039.c",
   "heartbeat": "2026-12-30T05:26:22+00:00",
   "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798608382.4470549,
-  "wave": "m14c",
   "status": "MATCHED",
-  "file": "src/arm/mcu_nat_039.c"
+  "ts": 1798608382.4470549,
+  "wave": "m14c"
  },
  "FUN_000bffc8": {
   "agent": "opencode-m14e",
@@ -25341,8 +25479,8 @@
   "heartbeat": "2026-12-30T06:27:44.026533+00:00",
   "phase": "real C wave m15c batch 3: natural C body (harness-proven), full build 19791 MATCHED, image identical",
   "session": "mcu1",
-  "ts": 1798612064.0265567,
   "status": "MATCHED",
+  "ts": 1798612064.0265567,
   "wave": "m15c-real-C-b3"
  },
  "FUN_000c0770": {
@@ -25391,13 +25529,13 @@
  },
  "FUN_000c195a": {
   "agent": "opencode-m14c",
+  "file": "src/arm/mcu_nat_039.c",
   "heartbeat": "2026-12-29T23:32:05",
   "phase": "nat wave m11b: converted, commit 46e9192, 19791 MATCHED",
   "session": "mcu1",
-  "ts": 1798591951.965285,
-  "wave": "m14c",
   "status": "MATCHED",
-  "file": "src/arm/mcu_nat_039.c"
+  "ts": 1798591951.965285,
+  "wave": "m14c"
  },
  "FUN_000c19b2": {
   "agent": "opencode-m16c",
@@ -25412,8 +25550,8 @@
   "heartbeat": "2026-12-30T06:27:44.026533+00:00",
   "phase": "real C wave m15c batch 3: natural C body (harness-proven), full build 19791 MATCHED, image identical",
   "session": "mcu1",
-  "ts": 1798612064.0265543,
   "status": "MATCHED",
+  "ts": 1798612064.0265543,
   "wave": "m15c-real-C-b3"
  },
  "FUN_000c1b6c": {
@@ -25552,13 +25690,13 @@
  },
  "FUN_000c289a": {
   "agent": "opencode-m15c",
+  "file": "src/arm/mcu_nat_039.c",
   "heartbeat": "2026-12-30T05:26:22+00:00",
   "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798608382.4470806,
-  "wave": "m14c",
   "status": "MATCHED",
-  "file": "src/arm/mcu_nat_039.c"
+  "ts": 1798608382.4470806,
+  "wave": "m14c"
  },
  "FUN_000c290a": {
   "agent": "opencode-m9a",
@@ -25579,9 +25717,9 @@
   "heartbeat": "2026-12-30T06:27:44.026533+00:00",
   "phase": "real C wave m15c batch 3: natural C body (harness-proven), full build 19791 MATCHED, image identical",
   "session": "mcu1",
+  "status": "MATCHED",
   "ts": 1798612064.0265505,
-  "wave": "m15c-real-C-b3",
-  "status": "MATCHED"
+  "wave": "m15c-real-C-b3"
  },
  "FUN_000c2ae4": {
   "agent": "opencode-m14d",
@@ -25687,10 +25825,10 @@
  "FUN_000c305a": {
   "agent": "opencode-m15c",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
   "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
   "status": "MATCHED",
-  "heartbeat": "2026-12-30T05:26:22+00:00",
   "ts": 1798608382.446972
  },
  "FUN_000c309a": {
@@ -25762,13 +25900,13 @@
  },
  "FUN_000c3628": {
   "agent": "opencode-m15c",
+  "file": "src/arm/mcu_nat_039.c",
   "heartbeat": "2026-12-30T05:26:22+00:00",
   "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798608382.4470587,
-  "wave": "m14c",
   "status": "MATCHED",
-  "file": "src/arm/mcu_nat_039.c"
+  "ts": 1798608382.4470587,
+  "wave": "m14c"
  },
  "FUN_000c368c": {
   "agent": "opencode-m14e",
@@ -25837,13 +25975,13 @@
  },
  "FUN_000c3c4e": {
   "agent": "opencode-m15c",
+  "file": "src/arm/mcu_nat_039.c",
   "heartbeat": "2026-12-30T05:26:22+00:00",
   "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798608382.4471126,
-  "wave": "m14c",
   "status": "MATCHED",
-  "file": "src/arm/mcu_nat_039.c"
+  "ts": 1798608382.4471126,
+  "wave": "m14c"
  },
  "FUN_000c3c7e": {
   "agent": "opencode-m16c",
@@ -25856,10 +25994,10 @@
  "FUN_000c3d92": {
   "agent": "opencode-m15c",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
   "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
   "status": "MATCHED",
-  "heartbeat": "2026-12-30T05:26:22+00:00",
   "ts": 1798608382.4470024
  },
  "FUN_000c3dfa": {
@@ -25994,13 +26132,13 @@
  },
  "FUN_000c5b66": {
   "agent": "opencode-m15c",
+  "file": "src/arm/mcu_nat_039.c",
   "heartbeat": "2026-12-30T05:26:22+00:00",
   "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798608382.4470253,
-  "wave": "m14c",
   "status": "MATCHED",
-  "file": "src/arm/mcu_nat_039.c"
+  "ts": 1798608382.4470253,
+  "wave": "m14c"
  },
  "FUN_000c5c08": {
   "agent": "opencode-m15c",
@@ -26047,13 +26185,13 @@
  },
  "FUN_000c623a": {
   "agent": "opencode-m15c",
+  "file": "src/arm/mcu_nat_039.c",
   "heartbeat": "2026-12-30T05:26:22+00:00",
   "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798608382.4471116,
-  "wave": "m14c",
   "status": "MATCHED",
-  "file": "src/arm/mcu_nat_039.c"
+  "ts": 1798608382.4471116,
+  "wave": "m14c"
  },
  "FUN_000c62dc": {
   "agent": "opencode-m16c",
@@ -26231,10 +26369,10 @@
  "FUN_000c7aa8": {
   "agent": "opencode-m15c",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
   "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
   "status": "MATCHED",
-  "heartbeat": "2026-12-30T05:26:22+00:00",
   "ts": 1798608382.447128
  },
  "FUN_000c7b1a": {
@@ -26248,10 +26386,10 @@
  "FUN_000c7bde": {
   "agent": "opencode-m15c",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
   "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
   "status": "MATCHED",
-  "heartbeat": "2026-12-30T05:26:22+00:00",
   "ts": 1798608382.447014
  },
  "FUN_000c7e2c": {
@@ -26265,66 +26403,66 @@
  "FUN_000c7f66": {
   "agent": "opencode-m15c",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
   "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
   "status": "MATCHED",
-  "heartbeat": "2026-12-30T05:26:22+00:00",
   "ts": 1798608382.4470477
  },
  "FUN_000c7fc0": {
   "agent": "opencode-m15c",
+  "file": "src/arm/mcu_nat_039.c",
   "heartbeat": "2026-12-30T05:26:22+00:00",
   "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798608382.4471478,
-  "wave": "m14c",
   "status": "MATCHED",
-  "file": "src/arm/mcu_nat_039.c"
+  "ts": 1798608382.4471478,
+  "wave": "m14c"
  },
  "FUN_000c8060": {
   "agent": "opencode-m15c",
+  "file": "src/arm/mcu_nat_039.c",
   "heartbeat": "2026-12-30T05:26:22+00:00",
   "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798608382.4470415,
-  "wave": "m14c",
   "status": "MATCHED",
-  "file": "src/arm/mcu_nat_039.c"
+  "ts": 1798608382.4470415,
+  "wave": "m14c"
  },
  "FUN_000c8100": {
   "agent": "opencode-m15c",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
   "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
   "status": "MATCHED",
-  "heartbeat": "2026-12-30T05:26:22+00:00",
   "ts": 1798608382.4469845
  },
  "FUN_000c816e": {
   "agent": "opencode-m15c",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
   "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
   "status": "MATCHED",
-  "heartbeat": "2026-12-30T05:26:22+00:00",
   "ts": 1798608382.4470756
  },
  "FUN_000c824c": {
   "agent": "opencode-m15c",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
   "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
   "status": "MATCHED",
-  "heartbeat": "2026-12-30T05:26:22+00:00",
   "ts": 1798608382.4471107
  },
  "FUN_000c82fa": {
   "agent": "opencode-m15c",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
   "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
   "status": "MATCHED",
-  "heartbeat": "2026-12-30T05:26:22+00:00",
   "ts": 1798608382.4471207
  },
  "FUN_000c8320": {
@@ -26351,10 +26489,10 @@
  "FUN_000c8ae0": {
   "agent": "opencode-m15c",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
   "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
   "status": "MATCHED",
-  "heartbeat": "2026-12-30T05:26:22+00:00",
   "ts": 1798608382.4471438
  },
  "FUN_000c8c54": {
@@ -26797,10 +26935,10 @@
  "FUN_000cc3ee": {
   "agent": "opencode-m15c",
   "file": "targets/starfire-6000-mcu/src/arm/mcu_nat_039.c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
   "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
   "status": "MATCHED",
-  "heartbeat": "2026-12-30T05:26:22+00:00",
   "ts": 1798608382.44702
  },
  "FUN_000cc4c6": {
@@ -26879,13 +27017,13 @@
  },
  "FUN_000cd37e": {
   "agent": "opencode-m15c",
+  "file": "src/arm/mcu_nat_039.c",
   "heartbeat": "2026-12-30T05:26:22+00:00",
   "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798608382.447064,
-  "wave": "m14c",
   "status": "MATCHED",
-  "file": "src/arm/mcu_nat_039.c"
+  "ts": 1798608382.447064,
+  "wave": "m14c"
  },
  "FUN_000cd54c": {
   "agent": "opencode-m15c",
@@ -26921,9 +27059,9 @@
   "heartbeat": "2026-12-30T06:27:44.026533+00:00",
   "phase": "real C wave m15c batch 3: natural C body (harness-proven), full build 19791 MATCHED, image identical",
   "session": "mcu1",
+  "status": "MATCHED",
   "ts": 1798612064.0265536,
-  "wave": "m15c-real-C-b3",
-  "status": "MATCHED"
+  "wave": "m15c-real-C-b3"
  },
  "FUN_000cdbc0": {
   "agent": "opencode-m14e",
@@ -26934,13 +27072,13 @@
  },
  "FUN_000cdcc0": {
   "agent": "opencode-m15c",
+  "file": "src/arm/mcu_nat_039.c",
   "heartbeat": "2026-12-30T05:26:22+00:00",
   "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798608382.4470627,
-  "wave": "m14c",
   "status": "MATCHED",
-  "file": "src/arm/mcu_nat_039.c"
+  "ts": 1798608382.4470627,
+  "wave": "m14c"
  },
  "FUN_000cde8a": {
   "agent": "opencode-m16c",
@@ -27057,13 +27195,13 @@
  },
  "FUN_000cf5ec": {
   "agent": "opencode-m15c",
+  "file": "src/arm/mcu_nat_039.c",
   "heartbeat": "2026-12-30T05:26:22+00:00",
   "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
-  "ts": 1798608382.4470267,
-  "wave": "m14c",
   "status": "MATCHED",
-  "file": "src/arm/mcu_nat_039.c"
+  "ts": 1798608382.4470267,
+  "wave": "m14c"
  },
  "FUN_000cf822": {
   "agent": "opencode-m14d",
@@ -27077,9 +27215,9 @@
   "heartbeat": "2026-12-30T06:27:44.026533+00:00",
   "phase": "real C wave m15c batch 3: natural C body (harness-proven), full build 19791 MATCHED, image identical",
   "session": "mcu1",
+  "status": "MATCHED",
   "ts": 1798612064.026555,
-  "wave": "m15c-real-C-b3",
-  "status": "MATCHED"
+  "wave": "m15c-real-C-b3"
  },
  "FUN_000cfabe": {
   "agent": "opencode-m15c",
@@ -27109,9 +27247,9 @@
   "heartbeat": "2026-12-30T06:27:44.026533+00:00",
   "phase": "real C wave m15c batch 3: natural C body (harness-proven), full build 19791 MATCHED, image identical",
   "session": "mcu1",
+  "status": "MATCHED",
   "ts": 1798612064.026556,
-  "wave": "m15c-real-C-b3",
-  "status": "MATCHED"
+  "wave": "m15c-real-C-b3"
  },
  "FUN_000d0188": {
   "agent": "opencode-m7a",
@@ -28188,6 +28326,13 @@
   "session": "mcu1",
   "ts": 1798608382.4469981
  },
+ "FUN_000d96a4": {
+  "agent": "opencode-m15c",
+  "heartbeat": "2026-12-30T05:26:22+00:00",
+  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
+  "session": "mcu1",
+  "ts": 1798608382.4470599
+ },
  "FUN_000d9966": {
   "agent": "opencode-m14d",
   "heartbeat": "2026-12-30T04:19:51+00:00",
@@ -28236,6 +28381,12 @@
   "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)",
   "session": "mcu1",
   "ts": 1798608382.447047
+ },
+ "FUN_000da342": {
+  "agent": "opencode-m14e",
+  "file": "r09",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
  },
  "FUN_000da35a": {
   "agent": "opencode-m15c",
@@ -30759,6 +30910,12 @@
   "session": "mcu1",
   "ts": 1798613603.293217
  },
+ "FUN_000f0cee": {
+  "agent": "opencode-m14e",
+  "file": "r13",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
+ },
  "FUN_000f0d24": {
   "agent": "opencode-m17b",
   "heartbeat": "2026-12-29T23:46:59+00:00",
@@ -30800,6 +30957,12 @@
   "phase": "real C wave m14e (naked -> genuine C, 19791 MATCHED clean worktree)",
   "session": "mcu1",
   "ts": 1798604512.47024
+ },
+ "FUN_000f11e4": {
+  "agent": "opencode-m14e",
+  "file": "r13",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
  },
  "FUN_000f137a": {
   "agent": "opencode-m14e",
@@ -31204,11 +31367,11 @@
   "ts": 1798588019.4268079
  },
  "FUN_000f5e28": {
-  "agent": "opencode-m9d",
-  "heartbeat": "2026-12-29T23:46:59+00:00",
-  "phase": "nat wave m9d: converted (verified standalone)",
+  "agent": "opencode-m17a",
+  "heartbeat": 1798614957,
+  "phase": "MATCHED",
   "session": "mcu1",
-  "ts": 1798588019.4268086
+  "ts": 1798614957
  },
  "FUN_000f5fa4": {
   "agent": "opencode-m6d",
@@ -31670,6 +31833,12 @@
   "phase": "m16a real C (non-naked) applied, 19791/19791 MATCHED",
   "session": "mcu1",
   "ts": 1798613603.2932298
+ },
+ "FUN_000f9246": {
+  "agent": "opencode-m14e",
+  "file": "r09",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
  },
  "FUN_000f92c4": {
   "agent": "opencode-m14e",
@@ -32476,6 +32645,12 @@
   "session": "mcu1",
   "ts": 1798588019.4268568
  },
+ "FUN_000ffa0c": {
+  "agent": "opencode-m14e",
+  "file": "r09",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
+ },
  "FUN_000ffafc": {
   "agent": "opencode-m14d",
   "heartbeat": "2026-12-30T04:19:51+00:00",
@@ -32641,6 +32816,12 @@
   "phase": "real-C wave m13c (non-naked C, mcu_nat_023/026/032)",
   "session": "mcu1",
   "ts": 1798600552.3756366
+ },
+ "FUN_00101440": {
+  "agent": "opencode-m14e",
+  "file": "r09",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
  },
  "FUN_0010148c": {
   "agent": "opencode-m15b",
@@ -32948,6 +33129,12 @@
   "session": "mcu1",
   "ts": 1798607628.1150517
  },
+ "FUN_001043a6": {
+  "agent": "opencode-m14e",
+  "file": "r13",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
+ },
  "FUN_001043c0": {
   "agent": "opencode-m13c",
   "heartbeat": "2026-12-30T03:15:52+00:00",
@@ -33069,6 +33256,12 @@
   "session": "mcu1",
   "ts": 1798604391.222086
  },
+ "FUN_001053c0": {
+  "agent": "opencode-m14e",
+  "file": "r13",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
+ },
  "FUN_001054cc": {
   "agent": "opencode-m14e",
   "heartbeat": "2026-12-30T04:21:52.470240",
@@ -33153,6 +33346,12 @@
   "session": "mcu1",
   "ts": 1798586563.617455
  },
+ "FUN_00106a0c": {
+  "agent": "opencode-m14e",
+  "file": "028",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
+ },
  "FUN_00106a20": {
   "agent": "opencode-m15a",
   "heartbeat": "2026-12-30T05:49:18.016355+00:00",
@@ -33173,6 +33372,12 @@
   "phase": "nat wave m9d: converted (verified standalone)",
   "session": "mcu1",
   "ts": 1798588019.4268832
+ },
+ "FUN_00106a98": {
+  "agent": "opencode-m14e",
+  "file": "028",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
  },
  "FUN_00106ab2": {
   "agent": "opencode-m9d",
@@ -33584,6 +33789,12 @@
   "session": "mcu1",
   "ts": 1798588019.426898
  },
+ "FUN_001096b0": {
+  "agent": "opencode-m14e",
+  "file": "r09",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
+ },
  "FUN_001096c2": {
   "agent": "opencode-m15b",
   "heartbeat": "2026-12-30T05:39:32+00:00",
@@ -33793,6 +34004,12 @@
   "phase": "nat wave m9d: converted (verified standalone)",
   "session": "mcu1",
   "ts": 1798588019.4269073
+ },
+ "FUN_0010b350": {
+  "agent": "opencode-m14e",
+  "file": "r13",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
  },
  "FUN_0010b390": {
   "agent": "opencode-m17b",
@@ -34018,6 +34235,12 @@
   "session": "mcu1",
   "ts": 1798588019.4269168
  },
+ "FUN_0010ccfa": {
+  "agent": "opencode-m14e",
+  "file": "r09",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
+ },
  "FUN_0010cd1c": {
   "agent": "opencode-m14e",
   "heartbeat": "2026-12-30T04:21:52.470240",
@@ -34207,6 +34430,12 @@
   "phase": "nat wave m8a: pool getters hybrid C (mcu_nat_023.c)",
   "session": "mcu1",
   "ts": 1798586563.617455
+ },
+ "FUN_0010e888": {
+  "agent": "opencode-m14e",
+  "file": "r09",
+  "status": "real-C m14e converted (iso-verified 353/353)",
+  "ts": "2026-12-29T23:21:45"
  },
  "FUN_0010e9d0": {
   "agent": "opencode-m17b",
@@ -38849,11 +39078,11 @@
   "ts": 1798588019.4270055
  },
  "FUN_001243c8": {
-  "agent": "opencode-m17b",
-  "heartbeat": "2026-12-29T23:46:59+00:00",
-  "phase": "nat wave m9d: converted (verified standalone)",
+  "agent": "opencode-m17a",
+  "heartbeat": 1798614957,
+  "phase": "MATCHED",
   "session": "mcu1",
-  "ts": 1798588019.427006
+  "ts": 1798614957
  },
  "FUN_00124840": {
   "agent": "opencode-m17b",
@@ -39564,234 +39793,5 @@
   "phase": "nat wave m9d: converted (verified standalone)",
   "session": "mcu1",
   "ts": 1798588019.4270465
- },
- "FUN_0001e560": {
-  "agent": "opencode-m14e",
-  "file": "029",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_0004b7aa": {
-  "agent": "opencode-m14e",
-  "file": "r09",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_0004dab8": {
-  "agent": "opencode-m14e",
-  "file": "r09",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_0007190e": {
-  "agent": "opencode-m14e",
-  "file": "028",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_00072c14": {
-  "agent": "opencode-m14e",
-  "file": "r09",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_0007cc00": {
-  "agent": "opencode-m14e",
-  "file": "r09",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_0007cd32": {
-  "agent": "opencode-m14e",
-  "file": "r09",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_000861f2": {
-  "agent": "opencode-m14e",
-  "file": "r09",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_0008aad6": {
-  "agent": "opencode-m14e",
-  "file": "r27",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_000956ac": {
-  "agent": "opencode-m14e",
-  "file": "r09",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_00096870": {
-  "agent": "opencode-m14e",
-  "file": "r13",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_00096966": {
-  "agent": "opencode-m14e",
-  "file": "r13",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_00097684": {
-  "agent": "opencode-m14e",
-  "file": "r13",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_00098ad4": {
-  "agent": "opencode-m14e",
-  "file": "r13",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_00099e16": {
-  "agent": "opencode-m14e",
-  "file": "r13",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_000a3cfe": {
-  "agent": "opencode-m14e",
-  "file": "r09",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_000a60c8": {
-  "agent": "opencode-m14e",
-  "file": "r09",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_000a6836": {
-  "agent": "opencode-m14e",
-  "file": "r13",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_000a775a": {
-  "agent": "opencode-m14e",
-  "file": "r09",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_000a98b2": {
-  "agent": "opencode-m14e",
-  "file": "r09",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_000a9d28": {
-  "agent": "opencode-m14e",
-  "file": "r09",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_000ac1ac": {
-  "agent": "opencode-m14e",
-  "file": "r13",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_000b1520": {
-  "agent": "opencode-m14e",
-  "file": "r09",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_000da342": {
-  "agent": "opencode-m14e",
-  "file": "r09",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_000f0cee": {
-  "agent": "opencode-m14e",
-  "file": "r13",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_000f11e4": {
-  "agent": "opencode-m14e",
-  "file": "r13",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_000f9246": {
-  "agent": "opencode-m14e",
-  "file": "r09",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_000ffa0c": {
-  "agent": "opencode-m14e",
-  "file": "r09",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_00101440": {
-  "agent": "opencode-m14e",
-  "file": "r09",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_001043a6": {
-  "agent": "opencode-m14e",
-  "file": "r13",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_001053c0": {
-  "agent": "opencode-m14e",
-  "file": "r13",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_00106a0c": {
-  "agent": "opencode-m14e",
-  "file": "028",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_00106a98": {
-  "agent": "opencode-m14e",
-  "file": "028",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_001096b0": {
-  "agent": "opencode-m14e",
-  "file": "r09",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_0010b350": {
-  "agent": "opencode-m14e",
-  "file": "r13",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_0010ccfa": {
-  "agent": "opencode-m14e",
-  "file": "r09",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_0010e888": {
-  "agent": "opencode-m14e",
-  "file": "r09",
-  "status": "real-C m14e converted (iso-verified 353/353)",
-  "ts": "2026-12-29T23:21:45"
- },
- "FUN_000d96a4": {
-  "agent": "opencode-m15c",
-  "session": "mcu1",
-  "heartbeat": "2026-12-30T05:26:22+00:00",
-  "ts": 1798608382.4470599,
-  "phase": "real C wave m15c: owned file, full build MATCHED (asm-text naked, pending)"
  }
 }

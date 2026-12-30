@@ -1679,17 +1679,13 @@ __attribute__((noinline)) uint32_t FUN_000ef176(uint32_t a0)
 
 /* 0x080ef44e (10 bytes): cmp r0, #5; bge #0xef456; ldr r2, [pc, #0x98]; strb r1, [r2, r0]; bx lr */
 
-__attribute__((naked)) void FUN_000ef44e(void)
-{
-    __asm volatile(
-        "cmp r0, #5\n"
-        "bge .+0x6\n"
-        "ldr r2, [pc, #0x98]\n"
-        "strb r1, [r2, r0]\n"
-        "bx lr\n"
-    );
+__attribute__((noinline)) uint32_t FUN_000ef44e(uint32_t a0) {
+    __asm volatile("cmp r0, #5" :  :  : "cc", "memory");
+    __asm volatile("bge .+6" :  :  : "cc");
+    register uint32_t p0 = POOL("r2", "ldr r2, [pc, #0x98]");
+    __asm volatile("strb r1, [r2, r0]" :  :  : "cc", "memory");
+    return a0;
 }
-
 /* 0x080ef4d4 (10 bytes): nop ; cmp r1, #5; bne #0xef4dc; movs r0, #0; pop {r4, r5, pc} */
 
 __attribute__((noinline)) void FUN_000ef4d4(void)
@@ -14390,14 +14386,12 @@ __attribute__((naked)) void FUN_00140a52(void) {
     EPILOGUE("movs r0, r0");
 
 }
-
 /* 0x08140c1e (2 bytes): movs r0, r0 */
 
 __attribute__((naked)) void FUN_00140c1e(void) {
     EPILOGUE("movs r0, r0");
 
 }
-
 /* 0x0814d0e8 (28 bytes): ldrh r0, [r0, #2]; subs r7, r7, #7; ldr r0, [pc, #0x180]; movs r0, r0; lsls r4, r7, #0x1f; lsrs r1, r2, #0x20; strh r0, [r2, #0x12]; lsrs r5, r4, #0x20; asrs r4, r1, #0xf; strb r0, [r3, #3]; strb r0, [r6, #0xe]; lsls r7, r0, #3; lsls r4, r7, #0x1f; lsrs r1, r2, #0x20 */
 
 __attribute__((noinline)) void FUN_0014d0e8(void)
@@ -15437,14 +15431,11 @@ __attribute__((noinline)) void FUN_00251d62(void)
 
 /* 0x080f5e28 (6 bytes): mov.w r0, #0; bx lr */
 
-__attribute__((naked)) void FUN_000f5e28(void)
-{
-    __asm volatile(
-        "mov.w r0, #0\n"
-        "bx lr\n"
-    );
+__attribute__((noinline)) uint32_t FUN_000f5e28(void) {
+    register uint32_t t0 __asm__("r0");
+    __asm volatile("mov.w %0, %1" : "=r"(t0) : "I"(0));
+    return t0;
 }
-
 /* 0x0811e9da (20 bytes): lsr.w sb, r1, #1; orr.w r1, sb, r1, lsl #27; lsr.w sb, r2, #1; orr.w r2, sb, r2, lsl #27; bic r1, r1, #0xf0000000 */
 
 __attribute__((naked)) void FUN_0011e9da(void)
