@@ -6698,10 +6698,8 @@ __asm__(
 ".word 0xef000013\n\t"
 ".word 0xe59d0014\n\t"
 ".word 0xe28dd01c\n\t"
-".word 0xe49df004\n\t"
-".word 0xe92d4010\n\t"
-".word 0xe1a04000\n\t"
-);
+".word 0xe49df004"
+    );
 }
 
 /* FUN_004065e8 @0x4065e8 size 0x18 */
@@ -14792,10 +14790,8 @@ __asm__(
 ".word 0xe59f1004\n\t"
 ".word 0xe0800001\n\t"
 ".word 0xea00278b\n\t"
-".word 0x00199610\n\t"
-".word 0xe2800b41\n\t"
-".word 0xe2800f66\n\t"
-);
+".word 0x00199610"
+    );
 }
 
 /* FUN_0050af70 @0x50af70 size 0x38 */
