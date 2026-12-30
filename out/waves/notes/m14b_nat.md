@@ -56,3 +56,4 @@ apply.py -> isolated build + check-mcu.py.
 - FUN_000d9088: pool pointer passed raw as arg0 (POOL, no deref), ldrb of it as arg2. FUN_000dade8: block1 arg = raw pool ptr (`ldr r4,[pc]; mov r0,r4`); blocks 2/3 deref (`ldr r0,[pc]; ldr r0,[r0]; add.w r4,r0,#imm`).
 - Rule (y): pool `ldr` directly before `bl` as an arg = the pointer itself -> pass POOL() result raw, no deref.
 - Full build: 19777 MATCHED; 6 DIFF + 8 MISSING all in mcu_nat_031.c (other agent); head 3281536/3281640. bak5ok saved.
+- Remaining candidates left as verified hybrids (resistant): FUN_000d4ce4 (armcc if-else tiers), FUN_000d924c/FUN_000deeae (sp-relative struct args), FUN_000da35a/FUN_000e12c8 (r4-struct loops + .inst.n), FUN_000de9fc, FUN_000e50e8. Tiny naked fns (d3fb6, da338, e3102, d4232, d1648, d9358) must stay naked (sp-rel loads / callee-saved pops / cbz tails).
