@@ -27052,8 +27052,8 @@
  },
  "FUN_000d0d4c": {
   "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:41:25+00:00",
-  "phase": "m13e real-C wave: applying verified natural-C hybrids",
+  "heartbeat": "2026-12-30T03:48:31+00:00",
+  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
   "session": "mcu1",
   "ts": 1798602085.2204342
  },
@@ -27082,8 +27082,8 @@
  },
  "FUN_000d1648": {
   "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:41:25+00:00",
-  "phase": "m13e real-C wave: applying verified natural-C hybrids",
+  "heartbeat": "2026-12-30T03:48:31+00:00",
+  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
   "session": "mcu1",
   "ts": 1798602085.2204373
  },
@@ -27201,8 +27201,8 @@
  },
  "FUN_000d21b2": {
   "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:41:25+00:00",
-  "phase": "m13e real-C wave: applying verified natural-C hybrids",
+  "heartbeat": "2026-12-30T03:48:31+00:00",
+  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
   "session": "mcu1",
   "ts": 1798602085.22044
  },
@@ -27693,8 +27693,8 @@
  },
  "FUN_000d63ee": {
   "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:41:25+00:00",
-  "phase": "m13e real-C wave: applying verified natural-C hybrids",
+  "heartbeat": "2026-12-30T03:48:31+00:00",
+  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
   "session": "mcu1",
   "ts": 1798602085.2204404
  },
@@ -27742,8 +27742,8 @@
  },
  "FUN_000d6794": {
   "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:41:25+00:00",
-  "phase": "m13e real-C wave: applying verified natural-C hybrids",
+  "heartbeat": "2026-12-30T03:48:31+00:00",
+  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
   "session": "mcu1",
   "ts": 1798602085.2204368
  },
@@ -27770,8 +27770,8 @@
  },
  "FUN_000d6948": {
   "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:41:25+00:00",
-  "phase": "m13e real-C wave: applying verified natural-C hybrids",
+  "heartbeat": "2026-12-30T03:48:31+00:00",
+  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
   "session": "mcu1",
   "ts": 1798602085.2204452
  },
@@ -28071,8 +28071,8 @@
  },
  "FUN_000d9358": {
   "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:41:25+00:00",
-  "phase": "m13e real-C wave: applying verified natural-C hybrids",
+  "heartbeat": "2026-12-30T03:48:31+00:00",
+  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
   "session": "mcu1",
   "ts": 1798602085.220441
  },
@@ -28337,8 +28337,8 @@
  },
  "FUN_000db21c": {
   "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:41:25+00:00",
-  "phase": "m13e real-C wave: applying verified natural-C hybrids",
+  "heartbeat": "2026-12-30T03:48:31+00:00",
+  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
   "session": "mcu1",
   "ts": 1798602085.2204359
  },
@@ -28358,8 +28358,8 @@
  },
  "FUN_000db540": {
   "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:41:25+00:00",
-  "phase": "m13e real-C wave: applying verified natural-C hybrids",
+  "heartbeat": "2026-12-30T03:48:31+00:00",
+  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
   "session": "mcu1",
   "ts": 1798602085.2204437
  },
@@ -28386,8 +28386,8 @@
  },
  "FUN_000db73a": {
   "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:41:25+00:00",
-  "phase": "m13e real-C wave: applying verified natural-C hybrids",
+  "heartbeat": "2026-12-30T03:48:31+00:00",
+  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
   "session": "mcu1",
   "ts": 1798602085.2204418
  },
@@ -28498,8 +28498,8 @@
  },
  "FUN_000dc640": {
   "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:41:25+00:00",
-  "phase": "m13e real-C wave: applying verified natural-C hybrids",
+  "heartbeat": "2026-12-30T03:48:31+00:00",
+  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
   "session": "mcu1",
   "ts": 1798602085.2204385
  },
@@ -28554,8 +28554,8 @@
  },
  "FUN_000de992": {
   "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:41:25+00:00",
-  "phase": "m13e real-C wave: applying verified natural-C hybrids",
+  "heartbeat": "2026-12-30T03:48:31+00:00",
+  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
   "session": "mcu1",
   "ts": 1798602085.2204428
  },
@@ -28750,8 +28750,8 @@
  },
  "FUN_000e14f8": {
   "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:41:25+00:00",
-  "phase": "m13e real-C wave: applying verified natural-C hybrids",
+  "heartbeat": "2026-12-30T03:48:31+00:00",
+  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
   "session": "mcu1",
   "ts": 1798602085.2204394
  },
@@ -28983,8 +28983,8 @@
  },
  "FUN_000e3102": {
   "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:41:25+00:00",
-  "phase": "m13e real-C wave: applying verified natural-C hybrids",
+  "heartbeat": "2026-12-30T03:48:31+00:00",
+  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
   "session": "mcu1",
   "ts": 1798602085.220438
  },
@@ -29153,8 +29153,8 @@
  },
  "FUN_000e4faa": {
   "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:41:25+00:00",
-  "phase": "m13e real-C wave: applying verified natural-C hybrids",
+  "heartbeat": "2026-12-30T03:48:31+00:00",
+  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
   "session": "mcu1",
   "ts": 1798602085.2204423
  },
@@ -29176,8 +29176,8 @@
  },
  "FUN_000e5384": {
   "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:41:25+00:00",
-  "phase": "m13e real-C wave: applying verified natural-C hybrids",
+  "heartbeat": "2026-12-30T03:48:31+00:00",
+  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
   "session": "mcu1",
   "ts": 1798602085.2204447
  },
@@ -29197,8 +29197,8 @@
  },
  "FUN_000e5a3e": {
   "agent": "opencode-m13e",
-  "heartbeat": "2026-12-30T03:41:25+00:00",
-  "phase": "m13e real-C wave: applying verified natural-C hybrids",
+  "heartbeat": "2026-12-30T03:48:31+00:00",
+  "phase": "m13e real-C wave done: 17 converted, 19791 MATCHED, head identical (commit cec5efc)",
   "session": "mcu1",
   "ts": 1798602085.2204442
  },
